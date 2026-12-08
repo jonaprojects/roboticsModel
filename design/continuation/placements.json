@@ -1,0 +1,9587 @@
+[
+ {
+  "id": "RAIL-L",
+  "file": "32278.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   44.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "01 Start the left lower rail",
+  "moving": false
+ },
+ {
+  "id": "TOWER-L--88",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   52.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "02 Fit the left rear upright",
+  "moving": false
+ },
+ {
+  "id": "CORNER-L--88",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   -56.0,
+   60.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  ],
+  "group": "02 Fit the left rear upright",
+  "moving": false
+ },
+ {
+  "id": "CORNER-PIN-L--88",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -88.0,
+   56.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "02 Fit the left rear upright",
+  "moving": false
+ },
+ {
+  "id": "TOWER-L--48",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   -48.0,
+   52.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "03 Fit the left front upright",
+  "moving": false
+ },
+ {
+  "id": "CORNER-L--48",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   -16.0,
+   60.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  ],
+  "group": "03 Fit the left front upright",
+  "moving": false
+ },
+ {
+  "id": "CORNER-PIN-L--48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -48.0,
+   56.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "03 Fit the left front upright",
+  "moving": false
+ },
+ {
+  "id": "BASE-PIN-L--48--48",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -48.0,
+   52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "04 Lock the left front corner",
+  "moving": false
+ },
+ {
+  "id": "FRONT-CORNER-AXLE-L",
+  "file": "32073.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "04 Lock the left front corner"
+ },
+ {
+  "id": "FRONT-CORNER-SPACER-L",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "04 Lock the left front corner"
+ },
+ {
+  "id": "FRONT-CORNER-STOP-L-36",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   36.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "04 Lock the left front corner"
+ },
+ {
+  "id": "FRONT-CORNER-STOP-L-68",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   68.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "04 Lock the left front corner"
+ },
+ {
+  "id": "BRICK-RAIL-L",
+  "file": "32278.dat",
+  "color": 71,
+  "position": [
+   -96.0,
+   44.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "05 Attach the left upper rail",
+  "moving": false
+ },
+ {
+  "id": "TOP-PIN-L--88",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -88.0,
+   48.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "05 Attach the left upper rail",
+  "moving": false
+ },
+ {
+  "id": "TOP-PIN-L--48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -24,
+   56,
+   76
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "05 Attach the left upper rail"
+ },
+ {
+  "id": "DRIVE-L",
+  "file": "95658.dat",
+  "color": 15,
+  "position": [
+   64.0,
+   28.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Attach the left drive motor",
+  "moving": false,
+  "port": "B"
+ },
+ {
+  "id": "DRIVE-PIN-L--8",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -8.0,
+   40.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Attach the left drive motor",
+  "moving": false
+ },
+ {
+  "id": "DRIVE-PIN-L-8",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   8.0,
+   40.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Attach the left drive motor",
+  "moving": false
+ },
+ {
+  "id": "RAIL-R",
+  "file": "32278.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   -44.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "07 Start the right lower rail",
+  "moving": false
+ },
+ {
+  "id": "TOWER-R--88",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   -52.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "08 Fit the right rear upright",
+  "moving": false
+ },
+ {
+  "id": "CORNER-R--88",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   -56.0,
+   -60.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  ],
+  "group": "08 Fit the right rear upright",
+  "moving": false
+ },
+ {
+  "id": "CORNER-PIN-R--88",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -88.0,
+   -56.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "08 Fit the right rear upright",
+  "moving": false
+ },
+ {
+  "id": "TOWER-R--48",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   -48.0,
+   -52.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "09 Fit the right front upright",
+  "moving": false
+ },
+ {
+  "id": "CORNER-R--48",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   -16.0,
+   -60.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  ],
+  "group": "09 Fit the right front upright",
+  "moving": false
+ },
+ {
+  "id": "CORNER-PIN-R--48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -48.0,
+   -56.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "09 Fit the right front upright",
+  "moving": false
+ },
+ {
+  "id": "BASE-PIN-R--48--48",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -48.0,
+   -52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  ],
+  "group": "10 Lock the right front corner",
+  "moving": false
+ },
+ {
+  "id": "FRONT-CORNER-AXLE-R",
+  "file": "32073.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   -52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "10 Lock the right front corner"
+ },
+ {
+  "id": "FRONT-CORNER-SPACER-R",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   -52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "10 Lock the right front corner"
+ },
+ {
+  "id": "FRONT-CORNER-STOP-R-36",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   -36.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "10 Lock the right front corner"
+ },
+ {
+  "id": "FRONT-CORNER-STOP-R-68",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -40.0,
+   -68.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "10 Lock the right front corner"
+ },
+ {
+  "id": "BRICK-RAIL-R",
+  "file": "32278.dat",
+  "color": 71,
+  "position": [
+   -96.0,
+   -44.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "11 Attach the right upper rail",
+  "moving": false
+ },
+ {
+  "id": "TOP-PIN-R--88",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -88.0,
+   -48.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "11 Attach the right upper rail",
+  "moving": false
+ },
+ {
+  "id": "TOP-PIN-R--48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -24,
+   -56,
+   76
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "11 Attach the right upper rail"
+ },
+ {
+  "id": "DRIVE-R",
+  "file": "95658.dat",
+  "color": 15,
+  "position": [
+   64.0,
+   -28.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "12 Attach the right drive motor",
+  "moving": false,
+  "port": "C"
+ },
+ {
+  "id": "DRIVE-PIN-R--8",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -8.0,
+   -40.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "12 Attach the right drive motor",
+  "moving": false
+ },
+ {
+  "id": "DRIVE-PIN-R-8",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   8.0,
+   -40.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "12 Attach the right drive motor",
+  "moving": false
+ },
+ {
+  "id": "CASTER-SOCKET",
+  "file": "92911.dat",
+  "color": 72,
+  "position": [
+   -80.0,
+   0.0,
+   12.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "13 Prepare the rear ball caster",
+  "moving": false
+ },
+ {
+  "id": "CASTER-BALL",
+  "file": "99948.dat",
+  "color": 71,
+  "position": [
+   -80.0,
+   0.0,
+   12.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "13 Prepare the rear ball caster",
+  "moving": false
+ },
+ {
+  "id": "CASTER-CENTER--88",
+  "file": "3707.dat",
+  "color": 0,
+  "position": [
+   -88.0,
+   0.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "14 Build rear cross shaft 2"
+ },
+ {
+  "id": "CASTER--88-L-8",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   8.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "14 Build rear cross shaft 2"
+ },
+ {
+  "id": "CASTER--88-R-8",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   -8.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "14 Build rear cross shaft 2"
+ },
+ {
+  "id": "CASTER--88-L-14",
+  "file": "4265c.dat",
+  "color": 14,
+  "position": [
+   -88.0,
+   14.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "14 Build rear cross shaft 2"
+ },
+ {
+  "id": "CASTER--88-R-14",
+  "file": "4265c.dat",
+  "color": 14,
+  "position": [
+   -88.0,
+   -14.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "14 Build rear cross shaft 2"
+ },
+ {
+  "id": "CASTER--88-L-20",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   20.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "14 Build rear cross shaft 2"
+ },
+ {
+  "id": "CASTER--88-R-20",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   -20.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "14 Build rear cross shaft 2"
+ },
+ {
+  "id": "CASTER--88-L-32",
+  "file": "59443.dat",
+  "color": 4,
+  "position": [
+   -88.0,
+   32.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "14 Build rear cross shaft 2"
+ },
+ {
+  "id": "CASTER--88-R-32",
+  "file": "59443.dat",
+  "color": 4,
+  "position": [
+   -88.0,
+   -32.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "14 Build rear cross shaft 2"
+ },
+ {
+  "id": "CASTER--88-L-OUTER",
+  "file": "32073.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "15 Lock shaft 2 at the left rail"
+ },
+ {
+  "id": "CASTER--88-L-68",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   68.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "15 Lock shaft 2 at the left rail"
+ },
+ {
+  "id": "CASTER--88-R-OUTER",
+  "file": "32073.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   -52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "16 Lock shaft 2 at the right rail"
+ },
+ {
+  "id": "CASTER--88-R-68",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -88.0,
+   -68.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "16 Lock shaft 2 at the right rail"
+ },
+ {
+  "id": "CASTER-CENTER--72",
+  "file": "3707.dat",
+  "color": 0,
+  "position": [
+   -72.0,
+   0.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "17 Build rear cross shaft 4"
+ },
+ {
+  "id": "CASTER--72-L-8",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   8.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "17 Build rear cross shaft 4"
+ },
+ {
+  "id": "CASTER--72-R-8",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   -8.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "17 Build rear cross shaft 4"
+ },
+ {
+  "id": "CASTER--72-L-14",
+  "file": "4265c.dat",
+  "color": 14,
+  "position": [
+   -72.0,
+   14.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "17 Build rear cross shaft 4"
+ },
+ {
+  "id": "CASTER--72-R-14",
+  "file": "4265c.dat",
+  "color": 14,
+  "position": [
+   -72.0,
+   -14.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "17 Build rear cross shaft 4"
+ },
+ {
+  "id": "CASTER--72-L-20",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   20.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "17 Build rear cross shaft 4"
+ },
+ {
+  "id": "CASTER--72-R-20",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   -20.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "17 Build rear cross shaft 4"
+ },
+ {
+  "id": "CASTER--72-L-32",
+  "file": "59443.dat",
+  "color": 4,
+  "position": [
+   -72.0,
+   32.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "17 Build rear cross shaft 4"
+ },
+ {
+  "id": "CASTER--72-R-32",
+  "file": "59443.dat",
+  "color": 4,
+  "position": [
+   -72.0,
+   -32.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "17 Build rear cross shaft 4"
+ },
+ {
+  "id": "CASTER--72-L-OUTER",
+  "file": "32073.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "18 Lock shaft 4 at the left rail"
+ },
+ {
+  "id": "CASTER--72-L-68",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   68.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "18 Lock shaft 4 at the left rail"
+ },
+ {
+  "id": "CASTER--72-L-52",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "18 Lock shaft 4 at the left rail"
+ },
+ {
+  "id": "CASTER--72-R-OUTER",
+  "file": "32073.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   -52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "19 Lock shaft 4 at the right rail"
+ },
+ {
+  "id": "CASTER--72-R-68",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   -68.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "19 Lock shaft 4 at the right rail"
+ },
+ {
+  "id": "CASTER--72-R-52",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   -72.0,
+   -52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "19 Lock shaft 4 at the right rail"
+ },
+ {
+  "id": "EV3",
+  "file": "95646.dat",
+  "color": 15,
+  "position": [
+   -96.0,
+   0.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "20 Fit the EV3 brick and four spacers",
+  "moving": false
+ },
+ {
+  "id": "BRICK-SHIM-L--128",
+  "file": "99773.dat",
+  "color": 71,
+  "position": [
+   -128.0,
+   38.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "20 Fit the EV3 brick and four spacers"
+ },
+ {
+  "id": "BRICK-SHIM-L--64",
+  "file": "99773.dat",
+  "color": 71,
+  "position": [
+   -64.0,
+   38.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "20 Fit the EV3 brick and four spacers"
+ },
+ {
+  "id": "BRICK-SHIM-R--128",
+  "file": "99773.dat",
+  "color": 71,
+  "position": [
+   -128.0,
+   -38.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "20 Fit the EV3 brick and four spacers"
+ },
+ {
+  "id": "BRICK-SHIM-R--64",
+  "file": "99773.dat",
+  "color": 71,
+  "position": [
+   -64.0,
+   -38.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "20 Fit the EV3 brick and four spacers"
+ },
+ {
+  "id": "BRICK-PIN-L--128",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -128.0,
+   40.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "21 Lock the EV3 on the left",
+  "moving": false
+ },
+ {
+  "id": "BRICK-PIN-L--64",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -64.0,
+   40.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "21 Lock the EV3 on the left",
+  "moving": false
+ },
+ {
+  "id": "BRICK-PIN-R--128",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -128.0,
+   -40.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  ],
+  "group": "22 Lock the EV3 on the right",
+  "moving": false
+ },
+ {
+  "id": "BRICK-PIN-R--64",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -64.0,
+   -40.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  ],
+  "group": "22 Lock the EV3 on the right",
+  "moving": false
+ },
+ {
+  "id": "TIRE-L",
+  "file": "41897.dat",
+  "color": 0,
+  "position": [
+   64.0,
+   64.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "23 Build the left wheel",
+  "moving": false
+ },
+ {
+  "id": "HUB-L",
+  "file": "56908.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   64.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "23 Build the left wheel",
+  "moving": false
+ },
+ {
+  "id": "DRIVE-AXLE-L",
+  "file": "60485.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "23 Build the left wheel",
+  "moving": false
+ },
+ {
+  "id": "WHEEL-BUSH-L",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   82.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "23 Build the left wheel",
+  "moving": false
+ },
+ {
+  "id": "TIRE-R",
+  "file": "41897.dat",
+  "color": 0,
+  "position": [
+   64.0,
+   -64.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "24 Build the right wheel",
+  "moving": false
+ },
+ {
+  "id": "HUB-R",
+  "file": "56908.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   -64.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "24 Build the right wheel",
+  "moving": false
+ },
+ {
+  "id": "DRIVE-AXLE-R",
+  "file": "60485.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   -52.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "24 Build the right wheel",
+  "moving": false
+ },
+ {
+  "id": "WHEEL-BUSH-R",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   -82.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "24 Build the right wheel",
+  "moving": false
+ },
+ {
+  "id": "UPPER-BRIDGE-L",
+  "file": "32278.dat",
+  "color": 71,
+  "position": [
+   0.0,
+   60.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "UPPER-BRIDGE-PIN-L--48",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -48.0,
+   52.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "UPPER-BRIDGE-PIN-L--40",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -40.0,
+   52.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-SIDE-BRIDGE-L-76",
+  "file": "32525.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   68.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-AXLE-L-76",
+  "file": "60485.dat",
+  "color": 71,
+  "position": [
+   104,
+   64,
+   76
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TUBE-L-76",
+  "file": "62462.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   52,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-HALF-L-76",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   62.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-BUSH-L-76-24",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   32,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-BUSH-L-76-76",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   76.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-SIDE-BRIDGE-L-92",
+  "file": "32525.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   68.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-AXLE-L-92",
+  "file": "60485.dat",
+  "color": 71,
+  "position": [
+   104,
+   64,
+   92
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TUBE-L-92",
+  "file": "62462.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   52,
+   92.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-HALF-L-92",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   62.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-BUSH-L-92-24",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   32,
+   92.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-BUSH-L-92-76",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   76.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-REAR-PIN-L-40",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   40.0,
+   64.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-REAR-PIN-L-56",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   56.0,
+   64.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-L-56",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   64,
+   76.0,
+   84.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-PIN-L-56-76",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   64,
+   72.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-PIN-L-56-92",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   64,
+   72.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-L-104",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   88,
+   76.0,
+   84.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-PIN-L-104-76",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   88,
+   72.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-PIN-L-104-92",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   88,
+   72.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "UPPER-BRIDGE-R",
+  "file": "32278.dat",
+  "color": 71,
+  "position": [
+   0.0,
+   -60.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "UPPER-BRIDGE-PIN-R--48",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -48.0,
+   -52.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "UPPER-BRIDGE-PIN-R--40",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   -40.0,
+   -52.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-SIDE-BRIDGE-R-76",
+  "file": "32525.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   -68.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-AXLE-R-76",
+  "file": "60485.dat",
+  "color": 71,
+  "position": [
+   104,
+   -64,
+   76
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TUBE-R-76",
+  "file": "62462.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -52,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-HALF-R-76",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -62.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-BUSH-R-76-24",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -32,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-BUSH-R-76-76",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -76.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-SIDE-BRIDGE-R-92",
+  "file": "32525.dat",
+  "color": 71,
+  "position": [
+   64.0,
+   -68.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-AXLE-R-92",
+  "file": "60485.dat",
+  "color": 71,
+  "position": [
+   104,
+   -64,
+   92
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TUBE-R-92",
+  "file": "62462.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -52,
+   92.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-HALF-R-92",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -62.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-BUSH-R-92-24",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -32,
+   92.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-BUSH-R-92-76",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -76.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-REAR-PIN-R-40",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   40.0,
+   -64.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-REAR-PIN-R-56",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   56.0,
+   -64.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-R-56",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   64,
+   -76.0,
+   84.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-PIN-R-56-76",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   64,
+   -72.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-PIN-R-56-92",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   64,
+   -72.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-R-104",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   88,
+   -76.0,
+   84.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-PIN-R-104-76",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   88,
+   -72.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-BRIDGE-TIE-PIN-R-104-92",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   88,
+   -72.0,
+   92.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "MAST-L",
+  "file": "32278.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   40,
+   100.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "02 Mast",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-L",
+  "file": "3708.dat",
+  "color": 0,
+  "position": [
+   96,
+   24,
+   88
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-ANCHOR-L-48",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   96.0,
+   24.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-ANCHOR-PIN-L-48",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   104,
+   32,
+   52
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-ANCHOR-L-112",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   96.0,
+   24.0,
+   124
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-ANCHOR-PIN-L-112",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   104,
+   32,
+   124
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-RETAINER-L-42",
+  "file": "4265c.dat",
+  "color": 14,
+  "position": [
+   96.0,
+   24.0,
+   46.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "LOWER-STOP-L",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   96.0,
+   24.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "CARRIAGE-L",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   16.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDER-L-64",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   104,
+   24,
+   68
+  ],
+  "rotation": [
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDER-PIN-L-64",
+  "file": "4519.dat",
+  "color": 71,
+  "position": [
+   104,
+   16,
+   68
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDER-L-80",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   104,
+   24,
+   84
+  ],
+  "rotation": [
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDER-PIN-L-80",
+  "file": "4519.dat",
+  "color": 71,
+  "position": [
+   104,
+   16,
+   84
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "MAST-R",
+  "file": "32278.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -40,
+   100.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "02 Mast",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-R",
+  "file": "3708.dat",
+  "color": 0,
+  "position": [
+   96,
+   -24,
+   88
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-ANCHOR-R-48",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   96.0,
+   -24.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-ANCHOR-PIN-R-48",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   104,
+   -32,
+   52
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-ANCHOR-R-112",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   96.0,
+   -24.0,
+   124
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-ANCHOR-PIN-R-112",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   104,
+   -32,
+   124
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "GUIDE-RETAINER-R-42",
+  "file": "4265c.dat",
+  "color": 14,
+  "position": [
+   96.0,
+   -24.0,
+   46.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "LOWER-STOP-R",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   96.0,
+   -24.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "CARRIAGE-R",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -16.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDER-R-64",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   104,
+   -24,
+   68
+  ],
+  "rotation": [
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDER-PIN-R-64",
+  "file": "4519.dat",
+  "color": 71,
+  "position": [
+   104,
+   -16,
+   68
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDER-R-80",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   104,
+   -24,
+   84
+  ],
+  "rotation": [
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDER-PIN-R-80",
+  "file": "4519.dat",
+  "color": 71,
+  "position": [
+   104,
+   -16,
+   84
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "JAW-BEARING-40",
+  "file": "32316.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   0.0,
+   36.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "JAW-BEARING-48",
+  "file": "32524.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   0.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-BRIDGE-L-L",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   8.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CARRIAGE-PIN-L-48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   12.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CARRIAGE-PIN-L-64",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   12.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-BRIDGE-BEAM-L-48",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   152.0,
+   32.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-BRIDGE-BEAM-L-56",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   152.0,
+   32.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-AXLE-L-112",
+  "file": "3706.dat",
+  "color": 0,
+  "position": [
+   120.0,
+   28,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-SPACER-L-112-16",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   120.0,
+   16.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-SPACER-L-112-24",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   120.0,
+   24.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-SPACER-L-112-40",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   120.0,
+   40.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-RETAINER-L-112-46",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   120.0,
+   46.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-AXLE-L-128",
+  "file": "3706.dat",
+  "color": 0,
+  "position": [
+   136.0,
+   24.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-SPACER-L-128-16",
+  "file": "62462.dat",
+  "color": 71,
+  "position": [
+   136,
+   20,
+   44
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-RETAINER-L-128-2",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   2.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-RETAINER-L-128-46",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   46.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-TIE-L-128",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   40.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-TIE-PIN-L-128-56",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   136.0,
+   36.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-TIE-L-160",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   168.0,
+   40.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-TIE-PIN-L-160-48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   168.0,
+   36.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-TIE-PIN-L-160-56",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   168.0,
+   36.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-L",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   24.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    -0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-PIN-L",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   152.0,
+   28.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-AXLE-L",
+  "file": "3705.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   24.0,
+   52
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-HALF-L-34",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   24.0,
+   38
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-HALF-L-70",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   24.0,
+   66.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-BRIDGE-L-R",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   -8.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CARRIAGE-PIN-R-48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   -12.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CARRIAGE-PIN-R-64",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   -12.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-BRIDGE-BEAM-R-48",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   152.0,
+   -32.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-BRIDGE-BEAM-R-56",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   152.0,
+   -32.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-AXLE-R-112",
+  "file": "3706.dat",
+  "color": 0,
+  "position": [
+   120.0,
+   -28,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-SPACER-R-112-16",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   120.0,
+   -16.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-SPACER-R-112-24",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   120.0,
+   -24.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-SPACER-R-112-40",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   120.0,
+   -40.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-RETAINER-R-112-46",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   120.0,
+   -46.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-AXLE-R-128",
+  "file": "3706.dat",
+  "color": 0,
+  "position": [
+   136.0,
+   -24.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-SPACER-R-128-16",
+  "file": "62462.dat",
+  "color": 71,
+  "position": [
+   136,
+   -20,
+   44
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-RETAINER-R-128-2",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   -2.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-L-RETAINER-R-128-46",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   -46.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-TIE-R-128",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   -40.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-TIE-R-160",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   168.0,
+   -40.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-TIE-PIN-R-160-48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   168.0,
+   -36.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-TIE-PIN-R-160-56",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   168.0,
+   -36.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-R",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -24.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    -0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-PIN-R",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   152.0,
+   -28.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-AXLE-R",
+  "file": "3705.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -24.0,
+   52
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-HALF-R-34",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -24.0,
+   38
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-CROSSBLOCK-HALF-R-70",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -24.0,
+   66.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-MOTOR-CARRIER",
+  "file": "32524.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   0.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-MOTOR-PLATE",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   192,
+   16,
+   68
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-MOTOR-LONG-PIN",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   160.0,
+   8.0,
+   68.0
+  ],
+  "rotation": [
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-MOTOR-SECOND-PIN",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   168.0,
+   16.0,
+   72.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "GRIP-MOTOR-PLATE-PIN",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   160.0,
+   0.0,
+   64.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "JAW-GEAR-L",
+  "file": "3648.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   16.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.99407489,
+    0.10869738,
+    0.0
+   ],
+   [
+    -0.10869738,
+    0.99407489,
+    0.0
+   ],
+   [
+    -0.0,
+    -0.0,
+    1.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "L",
+  "pivot": [
+   160.0,
+   16.0,
+   3.0
+  ]
+ },
+ {
+  "id": "JAW-AXLE-L",
+  "file": "3737.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   16.0,
+   41.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.99407489,
+    0.10869738
+   ],
+   [
+    0.0,
+    -0.10869738,
+    0.99407489
+   ],
+   [
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "L",
+  "pivot": [
+   160.0,
+   16.0,
+   3.0
+  ]
+ },
+ {
+  "id": "JAW-LOWER-RETAINER-L",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   16.0,
+   4.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true
+ },
+ {
+  "id": "JAW-KEY-L",
+  "file": "60483.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   16.0,
+   18.0
+  ],
+  "rotation": [
+   [
+    0.10869738,
+    0.0,
+    0.99407489
+   ],
+   [
+    0.99407489,
+    0.0,
+    -0.10869738
+   ],
+   [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "L",
+  "pivot": [
+   160.0,
+   16.0,
+   3.0
+  ]
+ },
+ {
+  "id": "JAW-L",
+  "file": "32316.dat",
+  "color": 71,
+  "position": [
+   175.90519817,
+   14.26084186,
+   10.0
+  ],
+  "rotation": [
+   [
+    0.10869738,
+    0.0,
+    0.99407489
+   ],
+   [
+    0.99407489,
+    0.0,
+    -0.10869738
+   ],
+   [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "L",
+  "pivot": [
+   160.0,
+   16.0,
+   3.0
+  ]
+ },
+ {
+  "id": "JAW-KEY-PIN-L",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   167.95259909,
+   15.13042093,
+   14.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "L",
+  "pivot": [
+   160.0,
+   16.0,
+   3.0
+  ]
+ },
+ {
+  "id": "RUBBER-L",
+  "file": "45590.dat",
+  "color": 0,
+  "position": [
+   175.90519817,
+   14.26084186,
+   2.0
+  ],
+  "rotation": [
+   [
+    0.99407489,
+    0.10869738,
+    0.0
+   ],
+   [
+    -0.10869738,
+    0.99407489,
+    0.0
+   ],
+   [
+    -0.0,
+    -0.0,
+    1.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "L",
+  "pivot": [
+   160.0,
+   16.0,
+   3.0
+  ]
+ },
+ {
+  "id": "RUBBER-AXLE-L-16",
+  "file": "32062.dat",
+  "color": 4,
+  "position": [
+   175.90519817,
+   14.26084186,
+   6.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "L",
+  "pivot": [
+   160.0,
+   16.0,
+   3.0
+  ]
+ },
+ {
+  "id": "RUBBER-AXLE-L-24",
+  "file": "32062.dat",
+  "color": 4,
+  "position": [
+   183.85779726,
+   13.39126279,
+   6.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "L",
+  "pivot": [
+   160.0,
+   16.0,
+   3.0
+  ]
+ },
+ {
+  "id": "JAW-GEAR-R",
+  "file": "3648.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -8.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.97138258,
+    -0.23752027,
+    0.0
+   ],
+   [
+    0.23752027,
+    0.97138258,
+    0.0
+   ],
+   [
+    -0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "R",
+  "pivot": [
+   160.0,
+   -8.0,
+   3.0
+  ]
+ },
+ {
+  "id": "JAW-AXLE-R",
+  "file": "60485.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -8.0,
+   37.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.97138258,
+    -0.23752027
+   ],
+   [
+    0.0,
+    0.23752027,
+    0.97138258
+   ],
+   [
+    1.0,
+    -0.0,
+    0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "R",
+  "pivot": [
+   160.0,
+   -8.0,
+   3.0
+  ]
+ },
+ {
+  "id": "JAW-LOWER-RETAINER-R",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -8.0,
+   4.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true
+ },
+ {
+  "id": "JAW-PASSIVE-UPPER-BUSH",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -8.0,
+   68.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true
+ },
+ {
+  "id": "JAW-KEY-R",
+  "file": "60483.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -8.0,
+   18.0
+  ],
+  "rotation": [
+   [
+    -0.23752027,
+    0.0,
+    0.97138258
+   ],
+   [
+    0.97138258,
+    0.0,
+    0.23752027
+   ],
+   [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "R",
+  "pivot": [
+   160.0,
+   -8.0,
+   3.0
+  ]
+ },
+ {
+  "id": "JAW-R",
+  "file": "32316.dat",
+  "color": 71,
+  "position": [
+   175.54212131,
+   -4.19967565,
+   10.0
+  ],
+  "rotation": [
+   [
+    -0.23752027,
+    0.0,
+    0.97138258
+   ],
+   [
+    0.97138258,
+    0.0,
+    0.23752027
+   ],
+   [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "R",
+  "pivot": [
+   160.0,
+   -8.0,
+   3.0
+  ]
+ },
+ {
+  "id": "JAW-KEY-PIN-R",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   167.77106065,
+   -6.09983782,
+   14.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "R",
+  "pivot": [
+   160.0,
+   -8.0,
+   3.0
+  ]
+ },
+ {
+  "id": "RUBBER-R",
+  "file": "45590.dat",
+  "color": 0,
+  "position": [
+   175.54212131,
+   -4.19967565,
+   2.0
+  ],
+  "rotation": [
+   [
+    0.97138258,
+    -0.23752027,
+    0.0
+   ],
+   [
+    0.23752027,
+    0.97138258,
+    0.0
+   ],
+   [
+    -0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "R",
+  "pivot": [
+   160.0,
+   -8.0,
+   3.0
+  ]
+ },
+ {
+  "id": "RUBBER-AXLE-R-16",
+  "file": "32062.dat",
+  "color": 4,
+  "position": [
+   175.54212131,
+   -4.19967565,
+   6.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "R",
+  "pivot": [
+   160.0,
+   -8.0,
+   3.0
+  ]
+ },
+ {
+  "id": "RUBBER-AXLE-R-24",
+  "file": "32062.dat",
+  "color": 4,
+  "position": [
+   183.31318196,
+   -2.29951347,
+   6.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "07 Jaws",
+  "moving": true,
+  "jaw": "R",
+  "pivot": [
+   160.0,
+   -8.0,
+   3.0
+  ]
+ },
+ {
+  "id": "GRIP-MOTOR",
+  "file": "99455.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   16.0,
+   72.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true,
+  "port": "D"
+ },
+ {
+  "id": "GYRO",
+  "file": "99380.dat",
+  "color": 71,
+  "position": [
+   -144,
+   0,
+   28
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false,
+  "port": "S2",
+  "provisional": "Flat-lid socket depth, cable and battery access require a bench check"
+ },
+ {
+  "id": "ULTRASONIC",
+  "file": "95652.dat",
+  "color": 71,
+  "position": [
+   128,
+   -64,
+   156
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false,
+  "port": "S4",
+  "provisional": "Bracket geometry modeled; confirm view, cable and actual target return"
+ },
+ {
+  "id": "TOUCH",
+  "file": "95648.dat",
+  "color": 71,
+  "position": [
+   104,
+   -64,
+   20
+  ],
+  "rotation": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false,
+  "port": "S3",
+  "provisional": "Bracket geometry modeled; real trip, release and available overtravel unverified"
+ },
+ {
+  "id": "SWITCH-CAM",
+  "file": "32316.dat",
+  "color": 4,
+  "position": [
+   128.0,
+   -48.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SWITCH-CAM-PIN-112",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   120.0,
+   -40.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SWITCH-CAM-PIN-128",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   136.0,
+   -40.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "BRIDGE-PACKER-L",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   -32.0,
+   52.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "ANCHOR-PACKER-L-48",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   32.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "ANCHOR-PACKER-PIN-L-48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   36.0,
+   68.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "ANCHOR-PACKER-L-112",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   32.0,
+   116
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "ANCHOR-PACKER-PIN-L-112",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   36.0,
+   108
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "BRIDGE-PACKER-R",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   -32.0,
+   -52.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "01 Chassis",
+  "moving": false
+ },
+ {
+  "id": "ANCHOR-PACKER-R-48",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -32.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "ANCHOR-PACKER-PIN-R-48",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   -36.0,
+   68.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "ANCHOR-PACKER-R-112",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -32.0,
+   116
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "ANCHOR-PACKER-PIN-R-112",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   -36.0,
+   108
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "03 Guides",
+  "moving": false
+ },
+ {
+  "id": "SONAR-BRACKET",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   -56.0,
+   156.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "SONAR-PIN-104-140",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   104,
+   -48,
+   140
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "SONAR-PIN-104-156",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   104,
+   -48,
+   156
+  ],
+  "rotation": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "SONAR-PIN-120-156",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   120.0,
+   -60.0,
+   156.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "SONAR-PIN-136-156",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   136.0,
+   -60.0,
+   156.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "GYRO-PLATE",
+  "file": "32524.dat",
+  "color": 71,
+  "position": [
+   -144.0,
+   0.0,
+   36.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "GYRO-PIN--16-40",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -144.0,
+   -16.0,
+   40.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "GYRO-PIN-16-40",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -144.0,
+   16.0,
+   40.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "GYRO-PIN--8-32",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -144.0,
+   -8.0,
+   32.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "GYRO-PIN-8-32",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   -144.0,
+   8.0,
+   32.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "TOUCH-POST",
+  "file": "32524.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -48.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "TOUCH-PACKER",
+  "file": "60483.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -56.0,
+   20.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "TOUCH-AXLE",
+  "file": "32073.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -56.0,
+   20.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "TOUCH-BUSH--72",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -72.0,
+   20.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "TOUCH-BUSH--40",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -40.0,
+   20.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "TOUCH-POST-PIN-44",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   -44.0,
+   44.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "TOUCH-POST-PIN-60",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   -44.0,
+   60.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "TOUCH-TAB-PIN",
+  "file": "6558.dat",
+  "color": 1,
+  "position": [
+   104.0,
+   -56.0,
+   28.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "08 Sensors",
+  "moving": false
+ },
+ {
+  "id": "TRIP-PAD",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   120.0,
+   -56.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "TRIP-PAD-PIN-112",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   112.0,
+   -52.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "TRIP-PAD-PIN-128",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   128.0,
+   -52.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "JAW-BEARING-LINK--16",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   160.0,
+   -16.0,
+   40.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "JAW-BEARING-LINK-0",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   160.0,
+   0.0,
+   40.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "06 Gripper frame",
+  "moving": true
+ },
+ {
+  "id": "CAM-PACKER",
+  "file": "60483.dat",
+  "color": 71,
+  "position": [
+   112.0,
+   -40.0,
+   52.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDE-LOCK-L-64",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   8.0,
+   68.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDE-LOCK-L-80",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   8.0,
+   84.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDE-LOCK-R-64",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -8.0,
+   68.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "SLIDE-LOCK-R-80",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -8.0,
+   84.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "04 Carriage",
+  "moving": true
+ },
+ {
+  "id": "LIFT-CROSS",
+  "file": "44294.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   0.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive",
+  "moving": true
+ },
+ {
+  "id": "LIFT-CROSS-BUSH--24",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -24.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive",
+  "moving": true
+ },
+ {
+  "id": "LIFT-CROSS-BUSH--8",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -8.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive",
+  "moving": true
+ },
+ {
+  "id": "LIFT-CROSS-BUSH-8",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   8.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive",
+  "moving": true
+ },
+ {
+  "id": "LIFT-CROSS-BUSH-24",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   24.0,
+   76.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive",
+  "moving": true
+ },
+ {
+  "id": "LIFT-LINK",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   102.91759884261334,
+   0.0,
+   107.98168863169184
+  ],
+  "rotation": [
+   [
+    0.9994277697403705,
+    0.0,
+    -0.03382503616833301
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.03382503616833301,
+    0.0,
+    0.9994277697403705
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-BRACKET",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   72.0,
+   32.0,
+   148.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-BRACKET-PIN-132",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   36.0,
+   132.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-BRACKET-PIN-148",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   36.0,
+   148.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-MOTOR",
+  "file": "99455.dat",
+  "color": 15,
+  "position": [
+   88.0,
+   36.0,
+   148.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive",
+  "port": "A"
+ },
+ {
+  "id": "LIFT-MOTOR-PIN-80",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   80.0,
+   36.0,
+   148.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-MOTOR-PIN-96",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   96.0,
+   36.0,
+   148.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-CRANK",
+  "file": "32523.dat",
+  "color": 71,
+  "position": [
+   94.91759884261334,
+   8,
+   143.98168863169184
+  ],
+  "rotation": [
+   [
+    -0.5022889210385193,
+    0.0,
+    0.8646998553266677
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -0.8646998553266677,
+    0.0,
+    -0.5022889210385193
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-KEY",
+  "file": "60483.dat",
+  "color": 71,
+  "position": [
+   88.0,
+   16,
+   148.0
+  ],
+  "rotation": [
+   [
+    -0.5022889210385193,
+    0.0,
+    0.8646998553266677
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -0.8646998553266677,
+    0.0,
+    -0.5022889210385193
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-OUTPUT",
+  "file": "3706.dat",
+  "color": 71,
+  "position": [
+   88.0,
+   20,
+   148.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.5022889210385193,
+    -0.8646998553266677
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.8646998553266677,
+    0.5022889210385193
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-BUSH",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   88.0,
+   0,
+   148.0
+  ],
+  "rotation": [
+   [
+    0.8646998553266677,
+    -0.5022889210385193,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -0.5022889210385193,
+    -0.8646998553266677,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-SPACER",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   88.0,
+   24,
+   148.0
+  ],
+  "rotation": [
+   [
+    0.8646998553266677,
+    -0.5022889210385193,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -0.5022889210385193,
+    -0.8646998553266677,
+    0.0
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-KEY-PIN",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   94.91759884261334,
+   12,
+   143.98168863169184
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.5022889210385193,
+    -0.8646998553266677
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.8646998553266677,
+    0.5022889210385193
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "LIFT-PIVOT",
+  "file": "3673.dat",
+  "color": 7,
+  "position": [
+   101.83519768522669,
+   4,
+   139.96337726338368
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.5022889210385193,
+    -0.8646998553266677
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.8646998553266677,
+    0.5022889210385193
+   ]
+  ],
+  "group": "05 Lift drive"
+ },
+ {
+  "id": "CAM-POST-L",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   48.0,
+   172.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-POST-PIN-140",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   44.0,
+   140.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-POST-PIN-156",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   44.0,
+   156.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ELBOW-L",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   40.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ELBOW-PIN-L-180",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   44.0,
+   180.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ELBOW-PIN-L-196",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   44.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ARM-L",
+  "file": "32525.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   32.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ARM-PIN-L-120",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   120.0,
+   36.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ARM-PIN-L-136",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   136.0,
+   36.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-HINGE-L",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   200.0,
+   24.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.6,
+    0.8
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.8,
+    -0.6
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-PLATE-PIN-L",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   208.0,
+   24.0,
+   200.0
+  ],
+  "rotation": [
+   [
+    0.8,
+    0.0,
+    0.6
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -0.6,
+    0.0,
+    0.8
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-STUD-L",
+  "file": "32073.dat",
+  "color": 71,
+  "position": [
+   217.60000000000002,
+   16.0,
+   192.8
+  ],
+  "rotation": [
+   [
+    0.8,
+    0.0,
+    0.6
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -0.6,
+    0.0,
+    0.8
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-CLIP-L-0",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   204.8,
+   16.0,
+   202.4
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.6,
+    0.8
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.8,
+    -0.6
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-CLIP-L-28",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   227.20000000000002,
+   16.0,
+   185.6
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.6,
+    0.8
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.8,
+    -0.6
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-POST-R",
+  "file": "40490.dat",
+  "color": 71,
+  "position": [
+   104.0,
+   -48.0,
+   172.0
+  ],
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ELBOW-R",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   136.0,
+   -40.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ELBOW-PIN-R-180",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   -44.0,
+   180.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ELBOW-PIN-R-196",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   104.0,
+   -44.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ARM-R",
+  "file": "32525.dat",
+  "color": 71,
+  "position": [
+   160.0,
+   -32.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ARM-PIN-R-120",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   120.0,
+   -36.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ARM-PIN-R-136",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   136.0,
+   -36.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-HINGE-R",
+  "file": "6536.dat",
+  "color": 71,
+  "position": [
+   200.0,
+   -24.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.6,
+    0.8
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.8,
+    -0.6
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-PLATE-PIN-R",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   208.0,
+   -24.0,
+   200.0
+  ],
+  "rotation": [
+   [
+    0.8,
+    0.0,
+    0.6
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -0.6,
+    0.0,
+    0.8
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-STUD-R",
+  "file": "32073.dat",
+  "color": 71,
+  "position": [
+   217.60000000000002,
+   -16.0,
+   192.8
+  ],
+  "rotation": [
+   [
+    0.8,
+    0.0,
+    0.6
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -0.6,
+    0.0,
+    0.8
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-CLIP-R-0",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   204.8,
+   -16.0,
+   202.4
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.6,
+    0.8
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.8,
+    -0.6
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-CLIP-R-28",
+  "file": "3713.dat",
+  "color": 71,
+  "position": [
+   227.20000000000002,
+   -16.0,
+   185.6
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.6,
+    0.8
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.8,
+    -0.6
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-SHAFT",
+  "file": "3708.dat",
+  "color": 71,
+  "position": [
+   200.0,
+   8.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    -0.6,
+    -0.8
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.8,
+    0.6
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-ANGLE-KEY",
+  "file": "60483.dat",
+  "color": 71,
+  "position": [
+   200.0,
+   40.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    -0.8,
+    0.0,
+    -0.6
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.6,
+    0.0,
+    -0.8
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-BRACE",
+  "file": "32524.dat",
+  "color": 71,
+  "position": [
+   185.6,
+   48.0,
+   176.8
+  ],
+  "rotation": [
+   [
+    0.8,
+    0.0,
+    0.6
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -0.6,
+    0.0,
+    0.8
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-DROP",
+  "file": "32526.dat",
+  "color": 71,
+  "position": [
+   176.0,
+   40.0,
+   164.0
+  ],
+  "rotation": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-DROP-PIN-160",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   160.0,
+   36.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-DROP-PIN-176",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   176.0,
+   36.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-LOW-PIN",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   176.0,
+   44.0,
+   164.0
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-KEY-PIN",
+  "file": "2780.dat",
+  "color": 0,
+  "position": [
+   195.2,
+   44.0,
+   189.6
+  ],
+  "rotation": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-CAP--38",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   200.0,
+   -38.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.8,
+    -0.6,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -0.6,
+    -0.8,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-CAP-54",
+  "file": "4265c.dat",
+  "color": 71,
+  "position": [
+   200.0,
+   54.0,
+   196.0
+  ],
+  "rotation": [
+   [
+    0.8,
+    -0.6,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -0.6,
+    -0.8,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAM-PLATE",
+  "file": "32524.dat",
+  "color": 71,
+  "position": [
+   211.20000000000002,
+   0.0,
+   197.6
+  ],
+  "rotation": [
+   [
+    0.6,
+    0.8,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.8,
+    -0.6,
+    0.0
+   ]
+  ],
+  "group": "09 Camera mount"
+ },
+ {
+  "id": "CAMERA",
+  "file": "mindsensors-nxtcam-v5.dat",
+  "color": 0,
+  "position": [
+   214.4,
+   0.0,
+   195.20000000000002
+  ],
+  "rotation": [
+   [
+    0.8,
+    0.0,
+    0.6
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -0.6,
+    0.0,
+    0.8
+   ]
+  ],
+  "group": "09 Camera mount",
+  "port": "S1",
+  "external": true,
+  "provisional": "Mindsensors NXTCam-v5 reference shape. Confirm hole pitch and thickness before fitting."
+ }
+]

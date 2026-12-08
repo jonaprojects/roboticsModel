@@ -1,0 +1,1213 @@
+{
+ "mast": [
+  {
+   "title": "Lay out the two side bridges",
+   "ids": [
+    "MAST-SIDE-BRIDGE-L-76",
+    "MAST-SIDE-BRIDGE-L-92",
+    "MAST-SIDE-BRIDGE-R-76",
+    "MAST-SIDE-BRIDGE-R-92",
+    "MAST-BRIDGE-TIE-L-56",
+    "MAST-BRIDGE-TIE-L-104",
+    "MAST-BRIDGE-TIE-R-56",
+    "MAST-BRIDGE-TIE-R-104",
+    "MAST-BRIDGE-TIE-PIN-L-56-76",
+    "MAST-BRIDGE-TIE-PIN-L-56-92",
+    "MAST-BRIDGE-TIE-PIN-L-104-76",
+    "MAST-BRIDGE-TIE-PIN-L-104-92",
+    "MAST-BRIDGE-TIE-PIN-R-56-76",
+    "MAST-BRIDGE-TIE-PIN-R-56-92",
+    "MAST-BRIDGE-TIE-PIN-R-104-76",
+    "MAST-BRIDGE-TIE-PIN-R-104-92"
+   ],
+   "context": [],
+   "actions": [
+    "For each side lay two 11-hole beams parallel, one above the other. Leave one empty hole height between their centerlines.",
+    "Stand a 3-hole tie on the outside at hole 6, counting both beams from the rear. Push a black 2L pin through each end of the tie into its matching rail. Seat both pins flush.",
+    "Repeat at hole 9. Flip the layout for the other side so its ties also face out."
+   ],
+   "check": "Both bridges have open holes 3, 5 and 11. These holes must stay free for the extension and mast.",
+   "marks": [
+    [
+     64,
+     -68,
+     92,
+     "6"
+    ],
+    [
+     88,
+     -68,
+     92,
+     "9"
+    ]
+   ],
+   "view": [
+    12,
+    -79
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Add the two 15-hole extensions",
+   "ids": [
+    "UPPER-BRIDGE-L",
+    "UPPER-BRIDGE-R",
+    "MAST-BRIDGE-REAR-PIN-L-40",
+    "MAST-BRIDGE-REAR-PIN-L-56",
+    "MAST-BRIDGE-REAR-PIN-R-40",
+    "MAST-BRIDGE-REAR-PIN-R-56"
+   ],
+   "context": [
+    "MAST-SIDE-BRIDGE-L-76",
+    "MAST-SIDE-BRIDGE-L-92",
+    "MAST-SIDE-BRIDGE-R-76",
+    "MAST-SIDE-BRIDGE-R-92"
+   ],
+   "actions": [
+    "Place a 15-hole beam against the inside of each lower 11-hole rail. The long extension points back toward the caster.",
+    "Count both from their rear ends. Match extension holes 13 and 15 to lower rail holes 3 and 5. Push two black pins through the rail into the extension until flush."
+   ],
+   "check": "The first three extension holes at the rear are still accessible. Both extensions point the same way.",
+   "marks": [
+    [
+     40,
+     -68,
+     76,
+     "3"
+    ],
+    [
+     56,
+     -68,
+     76,
+     "5"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Fit the mast uprights",
+   "ids": [
+    "MAST-L",
+    "MAST-R",
+    "MAST-BRIDGE-AXLE-L-76",
+    "MAST-BRIDGE-AXLE-L-92",
+    "MAST-BRIDGE-AXLE-R-76",
+    "MAST-BRIDGE-AXLE-R-92",
+    "MAST-BRIDGE-TUBE-L-76",
+    "MAST-BRIDGE-TUBE-L-92",
+    "MAST-BRIDGE-TUBE-R-76",
+    "MAST-BRIDGE-TUBE-R-92",
+    "MAST-BRIDGE-HALF-L-76",
+    "MAST-BRIDGE-HALF-L-92",
+    "MAST-BRIDGE-HALF-R-76",
+    "MAST-BRIDGE-HALF-R-92",
+    "MAST-BRIDGE-BUSH-L-76-24",
+    "MAST-BRIDGE-BUSH-L-76-76",
+    "MAST-BRIDGE-BUSH-L-92-24",
+    "MAST-BRIDGE-BUSH-L-92-76",
+    "MAST-BRIDGE-BUSH-R-76-24",
+    "MAST-BRIDGE-BUSH-R-76-76",
+    "MAST-BRIDGE-BUSH-R-92-24",
+    "MAST-BRIDGE-BUSH-R-92-76"
+   ],
+   "context": [
+    "MAST-SIDE-BRIDGE-L-76",
+    "MAST-SIDE-BRIDGE-L-92",
+    "MAST-SIDE-BRIDGE-R-76",
+    "MAST-SIDE-BRIDGE-R-92"
+   ],
+   "actions": [
+    "Count each upright from the bottom. Align holes 5 and 7 with the front end holes (11) of the lower and upper rails.",
+    "Work one shaft at a time. Start a 9L axle from outside through rail hole 11. Between rail and upright thread a half bush and the round 2L tube, in that order. Pass through the upright.",
+    "Fit a full bush inside the upright and one outside the rail. Set the inner axle tip flush with the inner bush. About 20 mm of axle remains outside the outer bush. Repeat for all four shafts."
+   ],
+   "check": "Compare both inner tips with a fingertip. Neither should project toward the moving carriage. Gently tug both rails and keep the mast supported.",
+   "marks": [
+    [
+     104,
+     -40,
+     76,
+     "5"
+    ],
+    [
+     104,
+     -40,
+     92,
+     "7"
+    ]
+   ],
+   "view": [
+    16,
+    -42
+   ],
+   "status": "Bench build"
+  }
+ ],
+ "carriage": [
+  {
+   "title": "Pin the fixed guide blocks",
+   "ids": [
+    "GUIDE-ANCHOR-L-48",
+    "GUIDE-ANCHOR-PIN-L-48",
+    "GUIDE-ANCHOR-L-112",
+    "GUIDE-ANCHOR-PIN-L-112",
+    "GUIDE-ANCHOR-R-48",
+    "GUIDE-ANCHOR-PIN-R-48",
+    "GUIDE-ANCHOR-R-112",
+    "GUIDE-ANCHOR-PIN-R-112",
+    "ANCHOR-PACKER-L-48",
+    "ANCHOR-PACKER-PIN-L-48",
+    "ANCHOR-PACKER-L-112",
+    "ANCHOR-PACKER-PIN-L-112",
+    "ANCHOR-PACKER-R-48",
+    "ANCHOR-PACKER-PIN-R-48",
+    "ANCHOR-PACKER-R-112",
+    "ANCHOR-PACKER-PIN-R-112"
+   ],
+   "context": [
+    "MAST-L",
+    "MAST-R"
+   ],
+   "actions": [
+    "On the inside of each mast upright place two vertical 3-hole packing beams. Count from the mast bottom. Pin the top of the lower packer to mast hole 4. Pin the bottom of the upper packer to mast hole 9. Use black 2L pins. The free ends now line up with mast holes 2 and 11.",
+    "From the inside fit the long end of a blue 3L pin through each free packer end and its mast hole. Press the round hole of a 6536 block onto the short end. Point its cross hole upward, one pitch behind the mast."
+   ],
+   "check": "Look down through both cross holes. You should see a straight path for one axle.",
+   "marks": [
+    [
+     104,
+     -40,
+     52,
+     "2"
+    ],
+    [
+     104,
+     -40,
+     124,
+     "11"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Fit the moving blocks",
+   "ids": [
+    "CARRIAGE-L",
+    "CARRIAGE-R",
+    "SLIDER-L-64",
+    "SLIDER-PIN-L-64",
+    "SLIDER-L-80",
+    "SLIDER-PIN-L-80",
+    "SLIDER-R-64",
+    "SLIDER-PIN-R-64",
+    "SLIDER-R-80",
+    "SLIDER-PIN-R-80",
+    "SLIDE-LOCK-L-64",
+    "SLIDE-LOCK-L-80",
+    "SLIDE-LOCK-R-64",
+    "SLIDE-LOCK-R-80"
+   ],
+   "context": [],
+   "actions": [
+    "Stand the two 9-hole beams upright. The wheel end is forward. Count holes 4 and 6 from the bottom.",
+    "At each hole put a 6536 block outside the beam. Turn its round hole upward and one pitch behind the beam. Its cross hole faces sideways.",
+    "Push a 3L axle from outside through the block\u2019s cross hole and the beam. Fit a full bush inside, flush with the tip. Repeat on the other side."
+   ],
+   "check": "The fixed blocks have vertical cross holes. The moving blocks have vertical round holes, so the rods can slide freely.",
+   "marks": [
+    [
+     104,
+     -16,
+     68,
+     "4"
+    ],
+    [
+     104,
+     -16,
+     84,
+     "6"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Capture the connecting rod",
+   "ids": [
+    "LIFT-CROSS",
+    "LIFT-CROSS-BUSH--24",
+    "LIFT-CROSS-BUSH--8",
+    "LIFT-CROSS-BUSH-8",
+    "LIFT-CROSS-BUSH-24",
+    "LIFT-LINK"
+   ],
+   "context": [
+    "CARRIAGE-L",
+    "CARRIAGE-R"
+   ],
+   "actions": [
+    "Do this before fitting the guide rods. Stand the two 9-hole beams parallel with their sliders on the outside. Take a third 9-hole beam for the center connecting rod.",
+    "Feed a 7L axle through hole 5 of the right beam. Working toward the left, add a full bush, the bottom hole of the connecting rod, another full bush and hole 5 of the left beam.",
+    "Add a full bush at each outer end. Center the shaft so the tips are flush. Leave just enough play for the central rod to pivot."
+   ],
+   "check": "Swing the rod upward between the two beams. Both ends of the cross axle must be retained and the rod must turn freely.",
+   "marks": [
+    [
+     104,
+     -16,
+     76,
+     "5"
+    ],
+    [
+     104,
+     16,
+     76,
+     "5"
+    ]
+   ],
+   "view": [
+    18,
+    -35
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Thread both guides",
+   "ids": [
+    "GUIDE-L",
+    "GUIDE-R",
+    "GUIDE-RETAINER-L-42",
+    "GUIDE-RETAINER-R-42",
+    "LOWER-STOP-L",
+    "LOWER-STOP-R"
+   ],
+   "context": [
+    "MAST-L",
+    "MAST-R",
+    "GUIDE-ANCHOR-L-48",
+    "GUIDE-ANCHOR-R-48",
+    "GUIDE-ANCHOR-L-112",
+    "GUIDE-ANCHOR-R-112",
+    "CARRIAGE-L",
+    "CARRIAGE-R",
+    "SLIDER-L-64",
+    "SLIDER-R-64",
+    "SLIDER-L-80",
+    "SLIDER-R-80",
+    "LIFT-CROSS"
+   ],
+   "actions": [
+    "Support the mast sides on the table. Place each pair of moving blocks between its fixed anchors. Keep the connecting rod pointing up.",
+    "From below pass a 12L axle through the lower fixed block, a full bush, both moving round holes and the upper fixed block. Put a half bush immediately below the bottom anchor. Leave about 4 mm showing below it. Repeat on the opposite side."
+   ],
+   "check": "Support both sides, slide the empty carriage 20 mm and lower it again. Stop if either slider binds. Leave the upper clearance unused.",
+   "marks": [
+    [
+     96,
+     -24,
+     60,
+     "stop"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  }
+ ],
+ "frame": [
+  {
+   "title": "Join each lower rail to a bent beam",
+   "ids": [
+    "GRIP-BRIDGE-L-L",
+    "GRIP-BRIDGE-L-R",
+    "GRIP-BRIDGE-BEAM-L-48",
+    "GRIP-BRIDGE-BEAM-R-48",
+    "GRIP-L-AXLE-L-112",
+    "GRIP-L-SPACER-L-112-16",
+    "GRIP-L-SPACER-L-112-24",
+    "GRIP-L-SPACER-L-112-40",
+    "GRIP-L-RETAINER-L-112-46",
+    "GRIP-L-AXLE-L-128",
+    "GRIP-L-SPACER-L-128-16",
+    "GRIP-L-RETAINER-L-128-2",
+    "GRIP-L-RETAINER-L-128-46",
+    "GRIP-L-AXLE-R-112",
+    "GRIP-L-SPACER-R-112-16",
+    "GRIP-L-SPACER-R-112-24",
+    "GRIP-L-SPACER-R-112-40",
+    "GRIP-L-RETAINER-R-112-46",
+    "GRIP-L-AXLE-R-128",
+    "GRIP-L-SPACER-R-128-16",
+    "GRIP-L-RETAINER-R-128-2",
+    "GRIP-L-RETAINER-R-128-46",
+    "GRIP-TIE-L-128",
+    "GRIP-TIE-R-128"
+   ],
+   "context": [],
+   "actions": [
+    "On each side lay a 9-hole rail beside the long leg of a 3 \u00d7 5 bent beam. Its corner is at the rear and the short leg points up.",
+    "Counting along the bent beam from its corner, line up holes 3 and 5 with rail holes 1 and 3 from the rear. At each joint feed a 6L axle from inside through the bent beam, the spacer stack, then the rail. Fill the gap at rail hole 1 with two full bushes. At rail hole 3 use one round 2L tube instead.",
+    "At rail hole 1 add a full bush outside the rail. At rail hole 3 use the bottom hole of a 3-hole upright tie instead. At hole 3 cap both ends with half bushes. At hole 1 cap the outside only and set the inner tip flush with the bent beam. This leaves the middle clear. Repeat mirrored."
+   ],
+   "check": "The tubes and paired bushes give equal spacing. Check that the fully retained forward shafts hold the bent beams and that no rear axle tip sticks into the center gap.",
+   "marks": [
+    [
+     120,
+     -32,
+     44,
+     "1"
+    ],
+    [
+     136,
+     -32,
+     44,
+     "3"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Fasten the upper rails and switch lever",
+   "ids": [
+    "GRIP-BRIDGE-BEAM-L-56",
+    "GRIP-BRIDGE-BEAM-R-56",
+    "GRIP-TIE-L-160",
+    "GRIP-TIE-R-160",
+    "GRIP-TIE-PIN-L-128-56",
+    "GRIP-TIE-PIN-L-160-48",
+    "GRIP-TIE-PIN-L-160-56",
+    "GRIP-TIE-PIN-R-160-48",
+    "GRIP-TIE-PIN-R-160-56",
+    "SWITCH-CAM",
+    "SWITCH-CAM-PIN-112",
+    "SWITCH-CAM-PIN-128",
+    "CAM-PACKER"
+   ],
+   "context": [
+    "GRIP-BRIDGE-BEAM-L-48",
+    "GRIP-BRIDGE-BEAM-R-48",
+    "GRIP-TIE-L-128",
+    "GRIP-TIE-R-128"
+   ],
+   "actions": [
+    "Place a second 9-hole rail directly above each lower rail. Its rear end lines up with the lower rail. At rail hole 7 join both rails to a vertical 3-hole tie using two black pins in its bottom and middle holes.",
+    "At rail hole 3 pin the left upper rail to the existing tie. On the right insert a blue pin\u2019s long end from outside through the tie and upper rail hole 3. Leave its short end facing out for lever hole 4, counting from the rear.",
+    "Put the second blue pin\u2019s long end through the spacer\u2019s round hole and upper rail hole 1. Point its spare cross hole rearward. Press lever holes 2 and 4 onto the two short ends."
+   ],
+   "check": "All tie pins sit flush. The right-hand lever is rigid and travels with the frame. Its two fastening points are two holes apart.",
+   "marks": [
+    [
+     120,
+     -48,
+     52,
+     "2"
+    ],
+    [
+     136,
+     -48,
+     52,
+     "4"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Connect the left and right frames",
+   "ids": [
+    "GRIP-CROSSBLOCK-L",
+    "GRIP-CROSSBLOCK-R",
+    "GRIP-CROSSBLOCK-PIN-L",
+    "GRIP-CROSSBLOCK-PIN-R",
+    "GRIP-CROSSBLOCK-AXLE-L",
+    "GRIP-CROSSBLOCK-AXLE-R",
+    "GRIP-CROSSBLOCK-HALF-L-34",
+    "GRIP-CROSSBLOCK-HALF-L-70",
+    "GRIP-CROSSBLOCK-HALF-R-34",
+    "GRIP-CROSSBLOCK-HALF-R-70",
+    "JAW-BEARING-40",
+    "JAW-BEARING-48",
+    "JAW-BEARING-LINK--16",
+    "JAW-BEARING-LINK-0",
+    "GRIP-MOTOR-CARRIER"
+   ],
+   "context": [
+    "GRIP-BRIDGE-BEAM-L-56",
+    "GRIP-BRIDGE-BEAM-R-56"
+   ],
+   "actions": [
+    "At hole 5 from the rear of each upper rail, pin a 6536 block on the inside with a black pin. Point its cross hole up and one pitch forward.",
+    "Center a 5-hole beam under a 7-hole beam, both running left to right with holes vertical. Counting the top beam from the robot\u2019s right, pin its holes 2 and 4 to lower holes 1 and 3. Push both 2L pins flush.",
+    "Place this pair under the cross blocks, 7-hole beam against them. Place another 7-hole beam above the blocks. At each end thread a 4L axle vertically through the two 7-hole end holes and the cross block. Fit a half bush at top and bottom."
+   ],
+   "check": "The lower 5-hole beam ends short of the side axles. Right-to-left holes 2 and 5 of this lower beam remain free for the jaws.",
+   "marks": [
+    [
+     160,
+     -24,
+     60,
+     "1"
+    ],
+    [
+     160,
+     24,
+     60,
+     "7"
+    ]
+   ],
+   "view": [
+    32,
+    -43
+   ],
+   "status": "Bench build"
+  }
+ ],
+ "jaws": [
+  {
+   "title": "Build the two fingers",
+   "ids": [
+    "JAW-L",
+    "JAW-R",
+    "JAW-KEY-L",
+    "JAW-KEY-R",
+    "JAW-KEY-PIN-L",
+    "JAW-KEY-PIN-R",
+    "RUBBER-L",
+    "RUBBER-AXLE-L-16",
+    "RUBBER-AXLE-L-24",
+    "RUBBER-R",
+    "RUBBER-AXLE-R-16",
+    "RUBBER-AXLE-R-24"
+   ],
+   "context": [],
+   "actions": [
+    "Lay a 5-hole beam flat. Count from the pivot end. Place a 2-hole liftarm above it with its cross hole over hole 1 and its round hole over hole 2. Pin hole 2 with a black 2L pin, flush on both faces.",
+    "Under the beam place a flexible rubber joiner at holes 3 and 4. Push a 2L notched axle up through each rubber bore and its beam hole until the ends are flush. Leave hole 5 empty. Make two matching fingers."
+   ],
+   "check": "Rubber sits below both tips. Hold the key and tug each pad gently to check that it stays on.",
+   "marks": [
+    [
+     160,
+     16,
+     10,
+     "1"
+    ],
+    [
+     176,
+     14,
+     10,
+     "3"
+    ]
+   ],
+   "view": [
+    34,
+    -48
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Mesh the two jaw gears",
+   "ids": [
+    "JAW-AXLE-L",
+    "JAW-AXLE-R",
+    "JAW-GEAR-L",
+    "JAW-GEAR-R",
+    "JAW-LOWER-RETAINER-L",
+    "JAW-LOWER-RETAINER-R",
+    "JAW-PASSIVE-UPPER-BUSH"
+   ],
+   "context": [
+    "JAW-BEARING-40",
+    "JAW-BEARING-48",
+    "GRIP-MOTOR-CARRIER",
+    "JAW-L",
+    "JAW-R",
+    "JAW-KEY-L",
+    "JAW-KEY-R",
+    "RUBBER-L",
+    "RUBBER-R"
+   ],
+   "actions": [
+    "Count across the lower 5-hole bearing beam from the robot\u2019s right. Use hole 2 for the right 9L axle and hole 5 for the left 10L axle. On the 7-hole beams above these are holes 3 and 6.",
+    "Start each shaft from below through a finger\u2019s pivot hole and keyed liftarm, then a 24-tooth gear and the aligned bearing holes. The rubber faces down and both fingers point forward. Retain each finger with a half bush underneath. Fit a full bush above the top beam on the right shaft.",
+    "Bring the gears into mesh so the fingers approach the center together. If one finger leads, disengage one gear and turn that finger, axle and gear together by one tooth before meshing again."
+   ],
+   "check": "With motor D off the frame, turn the left shaft gently. Both fingers must move oppositely without a tight spot. Try the measured cube on the table and check release without squeezing the gears together.",
+   "marks": [
+    [
+     160,
+     -8,
+     36,
+     "2"
+    ],
+    [
+     160,
+     16,
+     36,
+     "5"
+    ]
+   ],
+   "view": [
+    15,
+    -55
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Fit the gripper motor",
+   "ids": [
+    "GRIP-MOTOR",
+    "GRIP-MOTOR-PLATE",
+    "GRIP-MOTOR-LONG-PIN",
+    "GRIP-MOTOR-SECOND-PIN",
+    "GRIP-MOTOR-PLATE-PIN"
+   ],
+   "context": [
+    "GRIP-MOTOR-CARRIER",
+    "JAW-AXLE-L",
+    "JAW-AXLE-R",
+    "JAW-PASSIVE-UPPER-BUSH"
+   ],
+   "actions": [
+    "Lay the bent motor plate over the left pivot. Its corner goes over the 10L axle, its long leg points forward and its short leg toward the robot\u2019s right. Pin the end of the short leg to the center of the top 7-hole beam with a black pin.",
+    "At the middle of the short leg insert the long end of the blue 3L pin downward through plate and carrier. Seat a black 2L pin halfway into the first hole forward of the corner. Lower the unplugged motor\u2019s cross socket onto the left shaft and press its two flange holes onto the exposed pins."
+   ],
+   "check": "The right shaft\u2019s full bush stays uncovered. The motor must sit flat without pushing the jaws down. Leave D unplugged until the fingers pass the hand test.",
+   "marks": [
+    [
+     160,
+     8,
+     68,
+     "3L"
+    ],
+    [
+     168,
+     16,
+     68,
+     "2L"
+    ]
+   ],
+   "view": [
+    32,
+    -45
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Test the gripper on the table",
+   "ids": [],
+   "context": [],
+   "actions": [
+    "Support the finished gripper by its frame with the jaws clear of the table. With the brick off, plug only this medium motor into D for this test. Leave A disconnected.",
+    "Keep fingers clear and jog D briefly at the lowest setting that turns the jaws. Start with no cube. Check that one direction opens both fingers and the other closes them. Release the control before either end stop.",
+    "Try a measured cube resting on the table. Stop as soon as both pads touch, then open and check that it releases. Switch off and unplug D before docking."
+   ],
+   "check": "Stop immediately if a gear skips, one finger jams or the shaft shifts. This checks grip and release only. It does not establish lifting capacity.",
+   "marks": [],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench test"
+  }
+ ],
+ "lift": [
+  {
+   "title": "Mount motor A on the left",
+   "ids": [
+    "LIFT-BRACKET",
+    "LIFT-BRACKET-PIN-132",
+    "LIFT-BRACKET-PIN-148",
+    "LIFT-MOTOR",
+    "LIFT-MOTOR-PIN-80",
+    "LIFT-MOTOR-PIN-96"
+   ],
+   "context": [
+    "MAST-L"
+   ],
+   "actions": [
+    "Count from the bottom of the left 15-hole mast. Place the bent beam inside the mast with its corner at hole 14 and the end of the short leg at hole 12. Its long leg points back toward the caster. Join both holes with black 2L pins.",
+    "Count backward from the corner along the long leg. Put pins halfway into holes 2 and 4 on the outside. Point the motor socket inward through hole 3 and the cable end outward. Align the motor\u2019s two side flange holes with the pins and press it flush."
+   ],
+   "check": "The motor is fixed at two flange holes and the center is free for the output shaft. Keep A unplugged.",
+   "marks": [
+    [
+     104,
+     40,
+     132,
+     "12"
+    ],
+    [
+     104,
+     40,
+     148,
+     "14"
+    ],
+    [
+     88,
+     32,
+     148,
+     "3"
+    ]
+   ],
+   "view": [
+    19,
+    65
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Make the keyed crank",
+   "ids": [
+    "LIFT-CRANK",
+    "LIFT-KEY",
+    "LIFT-KEY-PIN"
+   ],
+   "context": [],
+   "actions": [
+    "Lay a 3-hole beam flat. Call the motor end hole 1. On the motor side lay a short 60483 liftarm with its cross hole over hole 1 and round hole over hole 2. Join hole 2 with a black pin.",
+    "Check that the two holes at the motor end coincide. Leave the shaft out until you attach the rod."
+   ],
+   "check": "The short key and the long arm share their middle pin. Hole 3 remains open for the smooth pin.",
+   "marks": [
+    [
+     88,
+     8,
+     148,
+     "1"
+    ],
+    [
+     102,
+     8,
+     140,
+     "3"
+    ]
+   ],
+   "view": [
+    26,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Connect the crank to the lift link",
+   "ids": [
+    "LIFT-PIVOT",
+    "LIFT-OUTPUT",
+    "LIFT-SPACER",
+    "LIFT-BUSH"
+   ],
+   "context": [
+    "LIFT-KEY",
+    "LIFT-CRANK",
+    "LIFT-BRACKET",
+    "LIFT-LINK",
+    "LIFT-CROSS",
+    "CARRIAGE-L",
+    "CARRIAGE-R"
+   ],
+   "actions": [
+    "Support the carriage at the bottom of its travel. From the left, put a smooth gray 2L pivot pin halfway into the top hole of the central 9-hole connecting rod.",
+    "Press the free end into hole 3 of the crank. Its short keyed liftarm faces the left motor. The crank points forward and about 30\u00b0 down from horizontal at the low position.",
+    "From the robot\u2019s right feed the 6L shaft through a full bush, crank hole 1 and the key\u2019s cross hole. Add the second full bush between key and motor bracket. Continue through bracket hole 3 into the motor. Turn the unpowered output gently to align the cross. Seat the shaft one stud into the motor and set the inner bush flush with its tip. Leave the bearing faces free to turn."
+   ],
+   "check": "The gray pin must pivot freely. With the carriage supported, follow the short rising arc only. The crank approaches 47\u00b0 above horizontal at 20 mm of lift. Never command a full turn.",
+   "marks": [
+    [
+     102,
+     4,
+     140,
+     "3"
+    ],
+    [
+     104,
+     0,
+     76,
+     "1"
+    ]
+   ],
+   "view": [
+    14,
+    -76
+   ],
+   "status": "Bench build"
+  }
+ ],
+ "camera": [
+  {
+   "title": "Extend both masts",
+   "ids": [
+    "CAM-POST-L",
+    "CAM-POST-R",
+    "CAM-POST-PIN-140",
+    "CAM-POST-PIN-156",
+    "SONAR-PIN-104-140",
+    "SONAR-PIN-104-156"
+   ],
+   "context": [
+    "MAST-L",
+    "MAST-R"
+   ],
+   "actions": [
+    "Place a vertical 9-hole post outside each mast. Count upward. Post holes 1 and 3 align with mast holes 13 and 15.",
+    "On the left join these two pairs with black 2L pins. On the right put the long ends of two blue 3L pins inward through post and mast. Leave the short ends pointing outside for the sonar bracket."
+   ],
+   "check": "Both posts extend six pitches above their masts. Keep the two blue tips exposed.",
+   "marks": [
+    [
+     104,
+     -48,
+     140,
+     "1"
+    ],
+    [
+     104,
+     -48,
+     156,
+     "3"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Build the overhead arms",
+   "ids": [
+    "CAM-ELBOW-L",
+    "CAM-ELBOW-PIN-L-180",
+    "CAM-ELBOW-PIN-L-196",
+    "CAM-ELBOW-R",
+    "CAM-ELBOW-PIN-R-180",
+    "CAM-ELBOW-PIN-R-196",
+    "CAM-ARM-L",
+    "CAM-ARM-PIN-L-120",
+    "CAM-ARM-PIN-L-136",
+    "CAM-ARM-R",
+    "CAM-ARM-PIN-R-120",
+    "CAM-ARM-PIN-R-136"
+   ],
+   "context": [
+    "CAM-POST-L",
+    "CAM-POST-R"
+   ],
+   "actions": [
+    "On the inside of each new post pin a bent 3 \u00d7 5 beam at post holes 6 and 8, counted from below. The corner sits at hole 8 and the long leg points forward.",
+    "Attach an 11-hole arm inside each long leg. Match arm holes 1 and 3 from the rear to long-leg holes 3 and 5 from the corner. Seat each pair of black pins halfway into one piece before pressing on the other."
+   ],
+   "check": "The two arms are level and point toward the jaws. Their front end holes must line up across the robot.",
+   "marks": [
+    [
+     104,
+     -48,
+     196,
+     "8"
+    ],
+    [
+     120,
+     -32,
+     196,
+     "1"
+    ],
+    [
+     136,
+     -32,
+     196,
+     "3"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Set the camera angle",
+   "ids": [
+    "CAM-DROP",
+    "CAM-DROP-PIN-160",
+    "CAM-DROP-PIN-176",
+    "CAM-ANGLE-KEY",
+    "CAM-BRACE",
+    "CAM-LOW-PIN",
+    "CAM-KEY-PIN"
+   ],
+   "context": [
+    "CAM-ARM-L"
+   ],
+   "actions": [
+    "On the outside of the left arm place a bent beam with its corner at arm hole 8 from the rear. The short leg runs back to hole 6. Pin both holes. Its long leg hangs down.",
+    "Count a 7-hole diagonal brace from the high end. Join hole 6 to the bottom of the hanging leg with a black pin. Swing the top toward the front of the robot.",
+    "Place a 60483 liftarm inside the brace. Its cross hole lines up with brace hole 1 and arm hole 11. Pin its round hole to brace hole 2."
+   ],
+   "check": "Sight through the three aligned holes. The brace fixes the lens angle about 37\u00b0 below horizontal. Hold the assembly in place for the shaft.",
+   "marks": [
+    [
+     176,
+     48,
+     164,
+     "6"
+    ],
+    [
+     200,
+     48,
+     196,
+     "1"
+    ]
+   ],
+   "view": [
+    12,
+    73
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Lock the cross shaft and plate",
+   "ids": [
+    "CAM-SHAFT",
+    "CAM-HINGE-L",
+    "CAM-HINGE-R",
+    "CAM-CAP--38",
+    "CAM-CAP-54",
+    "CAM-PLATE",
+    "CAM-PLATE-PIN-L",
+    "CAM-PLATE-PIN-R"
+   ],
+   "context": [
+    "CAM-ARM-L",
+    "CAM-ARM-R",
+    "CAM-BRACE",
+    "CAM-ANGLE-KEY"
+   ],
+   "actions": [
+    "From the left slide a 12L axle through the diagonal brace, keyed liftarm and left arm. Add two 6536 blocks by their cross bores, then pass through the right arm. Fit a half bush outside each end, flush with the tips.",
+    "Place one block just inside each arm. Their round holes must sit above and toward the front of the shaft, opposite the direction of the diagonal brace. Match the same quarter-turn on both blocks.",
+    "Pin the ends of a horizontal 7-hole beam to these round holes with two black pins. The beam\u2019s holes face forward and down. Press both pins fully home."
+   ],
+   "check": "The plate should hold its angle without relying on friction. Its front face points toward the floor ahead of the jaws.",
+   "marks": [
+    [
+     200,
+     -32,
+     196,
+     "11"
+    ],
+    [
+     200,
+     32,
+     196,
+     "11"
+    ]
+   ],
+   "view": [
+    32,
+    -18
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Mount the Mindsensors NXTCam-v5",
+   "ids": [
+    "CAM-STUD-L",
+    "CAM-STUD-R",
+    "CAM-CLIP-L-0",
+    "CAM-CLIP-L-28",
+    "CAM-CLIP-R-0",
+    "CAM-CLIP-R-28",
+    "CAMERA"
+   ],
+   "context": [
+    "CAM-PLATE",
+    "CAM-HINGE-L",
+    "CAM-HINGE-R",
+    "CAM-SHAFT"
+   ],
+   "actions": [
+    "Keep the lens at the top and the gray socket at the bottom, facing forward. Hold the lower pair of mounting ears against the plate. Count from the robot\u2019s right. The modeled spacing is 32 mm, matching holes 2 and 6. Compare both holes and the thickness with your camera before inserting either axle.",
+    "On each 5L axle seat a full bush flush at the rear. Pass the axle from behind through the beam and the matching camera ear. Slide a full bush onto the front until it just touches the ear. Do not squeeze the board or cover the lens, socket or card slot.",
+    "Use a standard EV3 sensor lead to S1 with power off. Route the lead over the plate and back along the arm, clear of the crank. Leave slack at the socket. Remove the PC USB cable before running on the brick."
+   ],
+   "check": "The illustrated housing and hole dimensions are estimates from the vendor photo. If the axles do not slip through freely, stop and measure the actual housing. In NXTCamView5 set the cube color under lab lighting. Check the reported object box moves left and right as you move the cube ahead of the robot.",
+   "marks": [
+    [
+     215,
+     -16,
+     195,
+     "2"
+    ],
+    [
+     215,
+     16,
+     195,
+     "6"
+    ]
+   ],
+   "view": [
+    10,
+    -25
+   ],
+   "status": "Bench build"
+  }
+ ],
+ "sensors": [
+  {
+   "title": "Fit the ultrasonic bracket",
+   "ids": [
+    "SONAR-BRACKET",
+    "SONAR-PIN-120-156",
+    "SONAR-PIN-136-156",
+    "ULTRASONIC"
+   ],
+   "context": [
+    "MAST-R",
+    "CAM-POST-R",
+    "SONAR-PIN-104-140",
+    "SONAR-PIN-104-156"
+   ],
+   "actions": [
+    "On the outside of the right mast count holes 13 and 15 from its bottom. Put the corner of the 3 \u00d7 5 bent beam at hole 15. Its short leg points down and its long leg forward. Press the short leg\u2019s end and the corner onto the two exposed blue pin ends outside the camera post.",
+    "Face the ultrasonic eyes forward. Put its mounting tab outside the long leg. Pin the two round holes to long-leg holes 3 and 5 counted from the corner. Press both pins flush."
+   ],
+   "check": "Connect S4 with power off. Later compare a near and a far broad target on the brick. Check separately whether the mounted sensor sees the small cube at floor level.",
+   "marks": [
+    [
+     104,
+     -40,
+     140,
+     "13"
+    ],
+    [
+     104,
+     -40,
+     156,
+     "15"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Mount the gyro below the brick",
+   "ids": [
+    "GYRO",
+    "GYRO-PLATE",
+    "GYRO-PIN--16-40",
+    "GYRO-PIN-16-40",
+    "GYRO-PIN--8-32",
+    "GYRO-PIN-8-32"
+   ],
+   "context": [
+    "EV3"
+   ],
+   "actions": [
+    "Support the base so the caster is off the table. Check the underside of the EV3 at the caster end. Use the transverse row of round pin sockets, with the flat battery lid shown. If your battery covers these sockets, leave the gyro off.",
+    "Lay a 7-hole beam across this row. Count from the robot\u2019s right. Put a black 2L pin halfway into holes 2 and 6. Press both protruding ends upward into the matching EV3 sockets. Put pins halfway into beam holes 3 and 5 from below.",
+    "Press the gyro\u2019s two round tab holes onto those pins. The body extends toward the rear, below the brick. Plug into S2 with power off."
+   ],
+   "check": "Check ground clearance, battery removal and lead access. Set it still on the table for startup, then turn the chassis a quarter turn about vertical and check that the heading reading changes.",
+   "marks": [
+    [
+     -144,
+     -16,
+     40,
+     "2"
+    ],
+    [
+     -144,
+     16,
+     40,
+     "6"
+    ]
+   ],
+   "view": [
+    -23,
+    -110
+   ],
+   "status": "Trial fit"
+  },
+  {
+   "title": "Fit the lower switch to the right mast",
+   "ids": [
+    "TOUCH",
+    "TOUCH-POST",
+    "TOUCH-PACKER",
+    "TOUCH-AXLE",
+    "TOUCH-BUSH--72",
+    "TOUCH-BUSH--40",
+    "TOUCH-POST-PIN-44",
+    "TOUCH-POST-PIN-60",
+    "TOUCH-TAB-PIN",
+    "TRIP-PAD",
+    "TRIP-PAD-PIN-112",
+    "TRIP-PAD-PIN-128"
+   ],
+   "context": [
+    "MAST-R",
+    "SWITCH-CAM"
+   ],
+   "actions": [
+    "Stand a 7-hole post outside the right mast. Count both from the bottom. Pin post holes 4 and 6 to mast holes 1 and 3 with black 2L pins. The post hangs downward.",
+    "At the bottom two post holes put a 2-hole liftarm on the outside, cross hole below round hole. At post hole 2 insert the long section of a blue 3L pin from outside through liftarm and post. Press the upper round tab hole of the switch onto the short end. Its red button faces up and its body points forward.",
+    "At post hole 1 thread a 5L axle sideways through switch cross hole, spacer cross hole and post. Fit a full bush on each end. On the moving 5-hole switch lever, pin an extra 3-hole beam on the outside at lever holes 1 and 3 from the rear. Use black 2L pins and keep the pad parallel to the lever."
+   ],
+   "check": "With A unplugged, connect S3 and manually check released, pressed and released again. In the final assembly guide, support the joined carriage and lower it only until the sensor reads pressed. Stop if it bottoms out, stays pressed on raising or the lever hits the gray housing. The trip point must be measured on your actual switch.",
+   "marks": [
+    [
+     104,
+     -48,
+     44,
+     "4"
+    ],
+    [
+     104,
+     -48,
+     60,
+     "6"
+    ],
+    [
+     120,
+     -56,
+     52,
+     "pad"
+    ]
+   ],
+   "view": [
+    16,
+    -70
+   ],
+   "status": "Trial fit"
+  }
+ ],
+ "combine": [
+  {
+   "title": "Join the gripper frame to the carriage",
+   "ids": [
+    "GRIP-CARRIAGE-PIN-L-48",
+    "GRIP-CARRIAGE-PIN-L-64",
+    "GRIP-CARRIAGE-PIN-R-48",
+    "GRIP-CARRIAGE-PIN-R-64"
+   ],
+   "context": [
+    "GRIP-BRIDGE-L-L",
+    "GRIP-BRIDGE-L-R",
+    "CARRIAGE-L",
+    "CARRIAGE-R",
+    "GRIP-BRIDGE-BEAM-L-48",
+    "GRIP-BRIDGE-BEAM-R-48"
+   ],
+   "actions": [
+    "On the table support the jaw frame at its front and keep motor D unplugged. Put the short leg of each bent frame beam inside its 9-hole carriage beam. The jaws face away from the caster.",
+    "On each side match the corner and the end of the short leg to carriage holes 1 and 3 from the bottom. Push two black 2L pins sideways through the matching round holes until flush."
+   ],
+   "check": "Both sides must sit flat without twisting the carriage. Support its weight and move only by hand. Stop at the first contact between a slider and a mast collar. Check the central crank pin and both outer bushes on the carriage axle.",
+   "marks": [
+    [
+     104,
+     -16,
+     44,
+     "1"
+    ],
+    [
+     104,
+     -16,
+     60,
+     "3"
+    ]
+   ],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Bench build"
+  },
+  {
+   "title": "Dock one mast side at a time",
+   "ids": [
+    "BRIDGE-PACKER-L",
+    "BRIDGE-PACKER-R",
+    "UPPER-BRIDGE-PIN-L--48",
+    "UPPER-BRIDGE-PIN-L--40",
+    "UPPER-BRIDGE-PIN-R--48",
+    "UPPER-BRIDGE-PIN-R--40"
+   ],
+   "context": [
+    "UPPER-BRIDGE-L",
+    "UPPER-BRIDGE-R",
+    "BRICK-RAIL-L",
+    "BRICK-RAIL-R",
+    "TOWER-L--48",
+    "TOWER-R--48",
+    "TOP-PIN-L--48",
+    "TOP-PIN-R--48"
+   ],
+   "actions": [
+    "With the brick off, support its upper rail and one mast side. Count the base\u2019s upper rail from the caster. Remove only the black pin at hole 14 (front upright). Keep it for this step. If it will not release with gentle pressure, leave the base intact.",
+    "Put the 15-hole extension outside that upright. Match its holes 2 and 3, counted from its rear, to upper rail holes 14 and 15. Place a horizontal 3-hole packing beam in the gap at hole 15, extending forward.",
+    "Take the extension aside. Insert a blue 3L pin\u2019s long section from outside through the upright into base rail hole 14. Do the same through the packer into rail hole 15. Seat the removed black pin halfway into the packer\u2019s front hole. Press extension holes 2, 3 and 5 onto the exposed pins. Repeat on the other side."
+   ],
+   "check": "The brick and uprights must still be rigid. Spin both wheels, check battery and cable access and check both tires and caster contact the table. If it rocks or the pins will not seat, undo one side at a time and restore the original black pins at hole 14.",
+   "marks": [
+    [
+     -48,
+     -44,
+     76,
+     "14"
+    ],
+    [
+     -40,
+     -44,
+     76,
+     "15"
+    ]
+   ],
+   "view": [
+    19,
+    -70
+   ],
+   "status": "Unloaded trial fit"
+  },
+  {
+   "title": "Check all four motors and four inputs",
+   "ids": [],
+   "context": [],
+   "actions": [
+    "Support the carriage on a block before moving cables. With power off, connect all eight leads using the table below. Leave enough slack at D for 20 mm of travel. Turn each wheel by hand and check that no lead can reach a tire or the crank.",
+    "With the lift supported, verify that S3 changes from released to pressed just before the lower stop. Raise slightly and verify release. Stop if it bottoms out or rubs the sensor housing.",
+    "Check gyro heading, camera object position and ultrasonic distance before running the unloaded tests below."
+   ],
+   "check": "The direct crank can back-drive with power off. Keep a support under the carriage when setting up or unplugging the motor. Keep fingers clear of the jaws and linkage.",
+   "marks": [],
+   "view": [
+    20,
+    -62
+   ],
+   "status": "Final assembly"
+  }
+ ]
+}

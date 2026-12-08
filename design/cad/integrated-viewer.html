@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EV3 G1 · Integrated model</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#163747;font:16px/1.5 system-ui,sans-serif}
+header,aside{background:#fff;padding:18px 24px}header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid #dbe6eb}
+h1{font-size:1.4rem;margin:0}h2{font-size:1.15rem;margin:0}p{margin:10px 0}main{display:grid;grid-template-columns:minmax(0,1fr) 330px;min-height:650px;height:calc(100vh - 78px)}
+#stage{position:relative;min-width:0}canvas{width:100%;height:100%;display:block;touch-action:none}aside{overflow:auto}label{display:block;font-weight:650;margin:16px 0 5px}
+input[type=range],select{width:100%;accent-color:#007973}select,button,a.btn{padding:8px 11px;border:1px solid #c1d2d8;background:#f3f8fa;border-radius:6px;color:#175769;cursor:pointer;font:inherit}a.btn{display:inline-block;text-decoration:none}button{margin:2px 0}a{color:#005e79}a:hover,button:hover{background:#cfe8ec}
+.note{padding:12px 14px;border-left:3px solid #b37927;background:#fff4dd;font-size:.87rem}.small,#status{font-size:.85rem;color:#46616c}#status{position:absolute;bottom:14px;left:15px;padding:7px 12px;background:#fff;border-radius:5px;pointer-events:none}#metrics{font-size:.9rem;font-variant-numeric:tabular-nums;padding:9px 0}
+@media(max-width:800px){main{display:block;height:auto}#stage{height:56vh}header,aside{padding:16px}h1{font-size:1.1rem}#status{bottom:5px}}
+</style></head><body>
+<header><h1>EV3 G1 · Crank lift and gripper</h1><nav><a href="index.html">Build guides</a> · <a href="camera.html">NXTCam-v5</a> · <a href="combine.html">Final assembly</a></nav></header>
+<main><section id="stage"><canvas id="view" tabindex="0" aria-label="Robot model. Arrow keys rotate. Plus and minus zoom."></canvas><div id="status">Loading geometry…</div></section>
+<aside><h2>Inspect the robot</h2>
+<label for="module">Show an assembly</label><select id="module"><option value="all">Whole robot</option><option value="Mindsensors NXTCam-v5">Mindsensors NXTCam-v5</option></select>
+<label for="lift">Lift height · A</label><input id="lift" type="range" min="0" max="6" value="0">
+<label for="jaw">Jaw opening · D</label><input id="jaw" type="range" min="0" max="8" value="0"><div id="metrics"></div>
+<label for="explode">Separate layers</label><input id="explode" type="range" min="0" max="30" value="0">
+<button id="front">Front</button> <button id="side">Side</button> <button id="top">Top</button> <button id="reset">Reset</button>
+<p class="small">Drag to orbit, scroll to zoom, Shift-drag to pan. Focus the model for arrow keys and + / −.</p>
+<p class="note">The camera shape and hole pitch are estimates. Confirm the fit on the real unit. The lift can back-drive. Support it before switching off.</p>
+<p class="small">A lift · B left · C right · D jaws<br>S1 Mindsensors NXTCam-v5 · S2 gyro<br>S3 lower switch · S4 ultrasonic</p>
+<p><a class="btn" href="gripper-g1.glb" download>GLB</a> <a class="btn" href="gripper-g1.mpd" download>LDraw</a> <a class="btn" href="parts.csv">Parts</a></p>
+<p class="small">Nominal kinematics. Wiring routes, friction and load response are outside the mesh. <a href="checks.json">Checks</a> · <a href="credits.txt">LDraw credits</a></p></aside></main>
+<script>'use strict';const D=__DATA__;
+const canvas=document.getElementById('view'),statusEl=document.getElementById('status');
+const gl=canvas.getContext('webgl',{antialias:true,alpha:false,preserveDrawingBuffer:true});
+if(!gl){statusEl.textContent='WebGL unavailable. Open the illustrated build guides instead.';document.body.dataset.render='failed';throw Error('WebGL unavailable');}
+function shader(type,text){const s=gl.createShader(type);gl.shaderSource(s,text);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s;}
+const vs=shader(gl.VERTEX_SHADER,`attribute vec3 position;attribute vec3 normal;attribute vec3 color;uniform mat4 vp;uniform mat4 model;uniform vec3 partColor;varying vec3 vColor;varying vec3 vNormal;void main(){gl_Position=vp*model*vec4(position,1.0);vNormal=mat3(model)*normal;vColor=color.r<0.0?partColor:color;}`);
+const fs=shader(gl.FRAGMENT_SHADER,`precision mediump float;varying vec3 vColor;varying vec3 vNormal;void main(){float shade=.57+.43*abs(dot(normalize(vNormal),normalize(vec3(.3,-.4,.866))));gl_FragColor=vec4(vColor*shade,1.0);}`);
+const program=gl.createProgram();gl.attachShader(program,vs);gl.attachShader(program,fs);gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);
+const uniforms={};for(const n of ['vp','model','partColor'])uniforms[n]=gl.getUniformLocation(program,n);
+const attrs={};for(const n of ['position','normal','color'])attrs[n]=gl.getAttribLocation(program,n);
+function unpack(s){const b=atob(s);const a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return new Float32Array(a.buffer);}
+const buffers={};for(const [name,g] of Object.entries(D.geometries)){buffers[name]={count:g.count};for(const [attr,key] of [['position','v'],['normal','n'],['color','c']]){let b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,unpack(g[key]),gl.STATIC_DRAW);buffers[name][attr]=b;}}
+function multiply(a,b){let o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++)for(let k=0;k<4;k++)o[c*4+r]+=a[k*4+r]*b[c*4+k];return o;}
+function norm(a){let n=Math.hypot(...a);return a.map(v=>v/n);}function cross(a,b){return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];}function dot(a,b){return a.reduce((s,v,i)=>s+v*b[i],0);}
+let yaw=-1.02,pitch=.34,distance=680;const target=[38,0,116];
+const groups={'05 Lift drive':[96,10,116,330],'09 Camera mount':[178,0,198,305],'Mindsensors NXTCam-v5':[230,0,211,162],'07 Jaws':[172,0,22,180],'06 Gripper frame':[150,0,70,320],'03 Guides':[96,0,92,300],'04 Carriage':[114,0,93,350],'02 Mast':[104,0,100,340],'Drive base':[-26,0,50,570]};
+function recenter(){const a=groups[document.getElementById('module').value]||[38,0,116,680];target.splice(0,3,...a.slice(0,3));distance=a[3]*Math.max(1,canvas.clientHeight/canvas.clientWidth*.96);}
+canvas.onkeydown=e=>{const k=e.key;if(['ArrowRight','ArrowLeft','ArrowUp','ArrowDown','+','=','-'].includes(k)){e.preventDefault();if(k==='ArrowLeft')yaw-=.12;if(k==='ArrowRight')yaw+=.12;if(k==='ArrowUp')pitch=Math.min(1.55,pitch+.1);if(k==='ArrowDown')pitch=Math.max(-1.45,pitch-.1);if(k==='+'||k==='=')distance=Math.max(80,distance*.87);if(k==='-')distance=Math.min(1650,distance*1.15);redraw()}};
+
+function draw(){
+const w=canvas.clientWidth,h=canvas.clientHeight,dpr=Math.min(devicePixelRatio||1,2);canvas.width=w*dpr;canvas.height=h*dpr;gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(.953,.965,.98,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);
+const eye=[target[0]+distance*Math.cos(pitch)*Math.cos(yaw),target[1]+distance*Math.cos(pitch)*Math.sin(yaw),target[2]+distance*Math.sin(pitch)];
+const z=norm(eye.map((v,i)=>v-target[i])),x=norm(cross([0,0,1],z)),y=cross(z,x);
+const view=new Float32Array([x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dot(x,eye),-dot(y,eye),-dot(z,eye),1]);
+const f=1/Math.tan(.65/2),aspect=w/h,near=1,far=3300;
+const projection=new Float32Array([f/aspect,0,0,0,0,f,0,0,0,0,(far+near)/(near-far),-1,0,0,2*far*near/(near-far),0]);gl.uniformMatrix4fv(uniforms.vp,false,multiply(projection,view));
+const lh=Number(document.getElementById('lift').value),ja=Number(document.getElementById('jaw').value),explode=Number(document.getElementById('explode').value),placements=D.grid[lh][ja];
+for(let i=0;i<D.parts.length;i++){const p=D.parts[i];const group=document.getElementById('module').value;if(group==='Mindsensors NXTCam-v5'?p.id!=='CAMERA':group!=='all'&&p.group!==group)continue;const a=placements[i],g=buffers[p.file],off=Math.sign(a[10])*explode;
+const m=new Float32Array([a[0],a[3],a[6],0,a[1],a[4],a[7],0,a[2],a[5],a[8],0,a[9],a[10]+off,a[11],1]);gl.uniformMatrix4fv(uniforms.model,false,m);gl.uniform3fv(uniforms.partColor,D.palette[String(p.color)]||D.palette['71']);
+for(const name of ['position','normal','color']){gl.bindBuffer(gl.ARRAY_BUFFER,g[name]);gl.enableVertexAttribArray(attrs[name]);gl.vertexAttribPointer(attrs[name],3,gl.FLOAT,false,0,0);}gl.drawArrays(gl.TRIANGLES,0,g.count);}
+document.getElementById('metrics').textContent='Lift '+(lh*D.stroke/6).toFixed(1)+' mm · crank '+D.crank[lh]+'° · jaw '+(D.close+(20-D.close)*ja/8).toFixed(1)+'°';statusEl.textContent=document.getElementById('module').value==='Mindsensors NXTCam-v5'?'NXTCam-v5 · estimated housing':(D.parts.length-1)+' LEGO pieces + Mindsensors NXTCam-v5';document.body.dataset.render='ok';document.body.dataset.lift=lh;document.body.dataset.jaw=ja;document.body.dataset.glError=String(gl.getError());}
+
+function redraw(){requestAnimationFrame(draw);}let pointer=null;canvas.onpointerdown=e=>{pointer=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};canvas.onpointermove=e=>{if(pointer){const dx=e.clientX-pointer[0],dy=e.clientY-pointer[1];if(e.shiftKey){const k=distance*.65/canvas.clientHeight;const r=[-Math.sin(yaw),Math.cos(yaw),0],u=[-Math.sin(pitch)*Math.cos(yaw),-Math.sin(pitch)*Math.sin(yaw),Math.cos(pitch)];for(let z=0;z<3;z++)target[z]+=-r[z]*dx*k+u[z]*dy*k;}else{yaw-=dx*.008;pitch=Math.max(-1.2,Math.min(1.4,pitch+dy*.008));}pointer=[e.clientX,e.clientY];redraw()}};canvas.onpointerup=()=>pointer=null;canvas.onwheel=e=>{e.preventDefault();distance=Math.max(110,Math.min(1400,distance*Math.exp(e.deltaY*.001)));redraw()};
+for(const g of [...new Set(D.parts.map(p=>p.group))]){const o=document.createElement('option');o.value=g;o.textContent=g;document.getElementById('module').appendChild(o)}
+for(const id of ['lift','jaw','module','explode'])document.getElementById(id).oninput=redraw;
+document.getElementById('front').onclick=()=>{yaw=0;pitch=.1;redraw()};document.getElementById('side').onclick=()=>{yaw=-Math.PI/2;pitch=.1;redraw()};document.getElementById('top').onclick=()=>{yaw=0;pitch=1.55;redraw()};function inspect(){const choice=document.getElementById('module').value;const camera=['09 Camera mount','Mindsensors NXTCam-v5'].includes(choice);yaw=camera?-.46:-1.02;pitch=camera?-.39:.34;recenter();redraw()}
+document.getElementById('module').oninput=inspect;
+document.getElementById('reset').onclick=()=>{yaw=-1.02;pitch=.34;document.getElementById('module').value='all';for(const k of ['lift','jaw','explode'])document.getElementById(k).value=0;recenter();redraw()};
+const params=new URLSearchParams(location.search);for(const k of ['lift','jaw'])if(params.has(k))document.getElementById(k).value=params.get(k);if(params.has('module'))document.getElementById('module').value=params.get('module');window.onresize=()=>{recenter();redraw()};inspect();</script></body></html>

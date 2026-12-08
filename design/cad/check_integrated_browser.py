@@ -1,0 +1,81 @@
+"""Exercise the extracted offline guide with a dedicated headless Chrome profile."""
+from make_continuation_guide import DESIGN, OUT, package
+from pathlib import Path
+from zipfile import ZipFile
+from tempfile import TemporaryDirectory, gettempdir
+import hashlib,json,os,subprocess,time,urllib.request,base64
+import websocket
+archive=DESIGN/'EV3-G1-Continuation-Guide.zip'
+chrome=os.environ.get('CHROME',r'C:\Program Files\Google\Chrome\Application\chrome.exe')
+evidence={'viewports': [390,1280], 'height':850, 'pages':[], 'WebGL':[]}
+with TemporaryDirectory(prefix='g1-pages-') as tmp:
+ root=Path(tmp)
+ extracted=root/'guide'
+ with ZipFile(archive) as z:
+  names=sorted(set(z.namelist())-{'browser-checks.json'})
+  assert z.testzip() is None and all(z.read(n)==(OUT/n).read_bytes() for n in names)
+  evidence['sha256']={n:hashlib.sha256(z.read(n)).hexdigest() for n in names}
+  z.extractall(extracted)
+ profile=root/'chrome'
+ proc=subprocess.Popen([chrome,'--headless=new','--enable-unsafe-swiftshader','--use-angle=swiftshader','--enable-webgl','--no-first-run','--remote-debugging-port=0','--user-data-dir='+str(profile),'about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+ try:
+  for i in range(125):
+   if (profile/'DevToolsActivePort').exists():break
+   time.sleep(.1)
+  port=(profile/'DevToolsActivePort').read_text().splitlines()[0]
+  tabs=json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json/list'))
+  sock=websocket.create_connection(tabs[0]['webSocketDebuggerUrl'],suppress_origin=True,timeout=15)
+  seq=0
+  def call(method,params={}):
+   global seq
+   seq+=1;sock.send(json.dumps(dict(id=seq,method=method,params=params)))
+   while True:
+    res=json.loads(sock.recv())
+    if res.get('id')==seq:
+     assert 'error' not in res,res
+     return res.get('result',{})
+  def ev(s):return call('Runtime.evaluate',{'expression':s,'returnByValue':True})['result'].get('value')
+  call('Page.enable')
+  evidence['browser']=call('Browser.getVersion')['product']
+  for width in evidence['viewports']:
+   call('Emulation.setDeviceMetricsOverride',{'width':width,'height':850,'deviceScaleFactor':1,'mobile':False})
+   for page in sorted(extracted.glob('*.html')):
+    uri=page.as_uri()
+    call('Page.navigate',{'url':uri})
+    for i in range(150):
+     if ev('location.href==='+json.dumps(uri)+' && document.readyState==="complete"'):break
+     time.sleep(.04)
+    report=ev('''(()=>{document.querySelectorAll("details").forEach(d=>d.open=true);return {title:document.querySelector("h1")?.innerText,overflow:document.documentElement.scrollWidth>innerWidth,imgs:[...document.images].filter(i=>!i.complete||!i.naturalWidth).map(i=>i.src),anchors:[...document.querySelectorAll('a[href^="#"]')].filter(a=>!document.getElementById(a.hash.slice(1))).map(a=>a.hash),styles:document.styleSheets.length}})()''')
+    assert report and report['title'] and not report['overflow'] and not report['imgs'] and not report['anchors'] and report['styles'],(page,width,report)
+    if page.name=='model.html':
+     assert ev('document.body.dataset.render')=='ok',ev('document.querySelector("#status").textContent')
+     for pos,(lh,ja,group) in enumerate([(0,0,'all'),(6,8,'all'),(3,4,'05 Lift drive'),(4,6,'09 Camera mount'),(0,0,'Mindsensors NXTCam-v5')]):
+      ev(f"document.getElementById('lift').value={lh};document.getElementById('jaw').value={ja};document.getElementById('module').value='{group}';document.getElementById('module').dispatchEvent(new Event('input'));")
+      time.sleep(.38)
+      data=ev('({...document.body.dataset})'); assert data['glError']=='0' and data['lift']==str(lh) and data['jaw']==str(ja),data
+      assert ev("document.getElementById('module').value")==group
+      evidence['WebGL'].append(dict(width=width,group=group,lift=lh,jaw=ja,glError=data['glError']))
+      snap=call('Page.captureScreenshot',{'format':'png'})
+      (Path(gettempdir())/f'g1-{width}-{pos}.png').write_bytes(base64.b64decode(snap['data']))
+     assert ev("document.getElementById('reset').click();document.getElementById('module').value")=='all'
+     ev("document.getElementById('view').focus()")
+     before=ev('[yaw,distance]')
+     for k in ['ArrowLeft','+']:
+      call('Input.dispatchKeyEvent',dict(type='keyDown',key=k))
+      call('Input.dispatchKeyEvent',dict(type='keyUp',key=k))
+     time.sleep(.25)
+     after=ev('[yaw,distance]')
+     assert after[0]<before[0] and after[1]<before[1]
+     assert ev("document.body.dataset.glError")=='0'
+    evidence['pages'].append(dict(width=width,page=page.name))
+    print(width,page.name,'OK')
+ finally:
+  try:call('Browser.close')
+  except Exception:pass
+  try:proc.wait(timeout=10)
+  except subprocess.TimeoutExpired:proc.terminate();proc.wait()
+
+evidence['passed']=['Offline ZIP content','All images loaded','Local anchor targets','No horizontal overflow','Lift and jaw positions','Module isolation and reset','Keyboard orbit and zoom','WebGL error checks']
+(OUT/'browser-checks.json').write_text(json.dumps(evidence,indent=2),encoding='utf-8')
+package(names+['browser-checks.json'])
+print('Browser evidence saved and ZIP verified.')

@@ -49,7 +49,13 @@ The first command checks geometry, renders the drawings and exports the base ass
 
 For a change confined to the interactive viewer, run the last two commands. For inventory changes, regenerate the parts page too. During verification, compare `parts.csv`, `steps.json` and `assembly.json` and check the interactive HTML from the extracted archive as well as from the checkout.
 
-## Rebuild the full G1 draft
+## Rebuild the integrated G1 and guides
+
+For the current [integrated build guides](../design/continuation/index.html), run `python design/cad/make_continuation_guide.py` from the repository root. It reads the released base, earlier draft and combined kit ledger. It creates nominal camera geometry with `nxtcam_v5.py`, applies the current placements in `continuation_model.py` and `integrated_g1.py`, allocates the steps in `continuation_steps.py`, runs `verify_continuation.py`, renders the figures and verifies the offline ZIP against the generated files. The publisher in `publish_integrated_g1.py` writes the animated viewer, GLB, installed assembly and MPD to `design/continuation/`. It leaves the two original releases intact. The companion placements and callouts are in unpitched construction coordinates. Open `index.html` after extracting the entire continuation ZIP.
+
+After generation, run `python design/cad/check_integrated_browser.py` with Chrome and the Python package `websocket-client` installed. Set `CHROME` to the executable if it is outside the default Windows location. The test opens a temporary profile and an extracted copy of the ZIP. It checks every page at 390 and 1280 pixels, saves preview screenshots in the system temporary directory and adds `browser-checks.json` with the tested file hashes to the guide and ZIP. Regeneration clears this evidence until the next browser test.
+
+## Rebuild the historical full G1 draft
 
 Only use this workflow when changing the full model or its engineering review. The current base has a separate generator.
 

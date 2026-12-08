@@ -1,0 +1,267 @@
+{
+  "viewports": [
+    390,
+    1280
+  ],
+  "height": 850,
+  "pages": [
+    {
+      "width": 390,
+      "page": "camera.html"
+    },
+    {
+      "width": 390,
+      "page": "carriage.html"
+    },
+    {
+      "width": 390,
+      "page": "combine.html"
+    },
+    {
+      "width": 390,
+      "page": "frame.html"
+    },
+    {
+      "width": 390,
+      "page": "index.html"
+    },
+    {
+      "width": 390,
+      "page": "jaws.html"
+    },
+    {
+      "width": 390,
+      "page": "lift.html"
+    },
+    {
+      "width": 390,
+      "page": "mast.html"
+    },
+    {
+      "width": 390,
+      "page": "model.html"
+    },
+    {
+      "width": 390,
+      "page": "sensors.html"
+    },
+    {
+      "width": 1280,
+      "page": "camera.html"
+    },
+    {
+      "width": 1280,
+      "page": "carriage.html"
+    },
+    {
+      "width": 1280,
+      "page": "combine.html"
+    },
+    {
+      "width": 1280,
+      "page": "frame.html"
+    },
+    {
+      "width": 1280,
+      "page": "index.html"
+    },
+    {
+      "width": 1280,
+      "page": "jaws.html"
+    },
+    {
+      "width": 1280,
+      "page": "lift.html"
+    },
+    {
+      "width": 1280,
+      "page": "mast.html"
+    },
+    {
+      "width": 1280,
+      "page": "model.html"
+    },
+    {
+      "width": 1280,
+      "page": "sensors.html"
+    }
+  ],
+  "WebGL": [
+    {
+      "width": 390,
+      "group": "all",
+      "lift": 0,
+      "jaw": 0,
+      "glError": "0"
+    },
+    {
+      "width": 390,
+      "group": "all",
+      "lift": 6,
+      "jaw": 8,
+      "glError": "0"
+    },
+    {
+      "width": 390,
+      "group": "05 Lift drive",
+      "lift": 3,
+      "jaw": 4,
+      "glError": "0"
+    },
+    {
+      "width": 390,
+      "group": "09 Camera mount",
+      "lift": 4,
+      "jaw": 6,
+      "glError": "0"
+    },
+    {
+      "width": 390,
+      "group": "Mindsensors NXTCam-v5",
+      "lift": 0,
+      "jaw": 0,
+      "glError": "0"
+    },
+    {
+      "width": 1280,
+      "group": "all",
+      "lift": 0,
+      "jaw": 0,
+      "glError": "0"
+    },
+    {
+      "width": 1280,
+      "group": "all",
+      "lift": 6,
+      "jaw": 8,
+      "glError": "0"
+    },
+    {
+      "width": 1280,
+      "group": "05 Lift drive",
+      "lift": 3,
+      "jaw": 4,
+      "glError": "0"
+    },
+    {
+      "width": 1280,
+      "group": "09 Camera mount",
+      "lift": 4,
+      "jaw": 6,
+      "glError": "0"
+    },
+    {
+      "width": 1280,
+      "group": "Mindsensors NXTCam-v5",
+      "lift": 0,
+      "jaw": 0,
+      "glError": "0"
+    }
+  ],
+  "sha256": {
+    "assembly.json": "9f198b5a510a5a531ffcf70ab0b68affd83ce61261a0b01dfc4c2f909fdb9cd3",
+    "camera.html": "a59fe3020b05b22be5fe6a620925374f032ebe364a6ed11fbd1fd645ed12913e",
+    "carriage.html": "f3abb002d2910c0ade6f90ab581fc229cb06529ff2d4040dbe64fc907c0bc66d",
+    "checks.json": "f3148a1881c1164b69e3d4fea9383187f3c5e9fc6d89229f4c60e34d6f7cf6ae",
+    "combine.html": "81553aaded229bd26bb02730b0d0d01d2d4e8d2d6ebc3b5e8111a45731f5af13",
+    "credits.txt": "48541ca7e7535976e1ee10975178f05318fa21d8b853c67d94efb595881c881e",
+    "drawings/camera-1.png": "9196b58d93c9f80ccc568a11795ccab0b9c70b719b79962d066459f648e4a0a2",
+    "drawings/camera-2-so-far.png": "67d291abd6110122e1ff6735a43ec5e3c36708b1df32aa66f6de63c6bed9f5d4",
+    "drawings/camera-2.png": "2ae62999fff4b67408bc5ae595397aac7f4456710f57f1558a29213012c34633",
+    "drawings/camera-3-so-far.png": "f02af13aaa09bbdb79355de567cb4540f12c29cb1a134e87072da1e0eeec9b73",
+    "drawings/camera-3.png": "3bd59fa8935012ba71b22046ba2dfa96f75472c4cd39237f1c312abb1bcc236d",
+    "drawings/camera-4-so-far.png": "cd239b51f613c4e46e4625e1df630c847ffb7918a5e08d750fcb083591fd52e9",
+    "drawings/camera-4.png": "54f25781605471f1f9da18a8e1d2d832d874bac8a858da4bff801d3f02ee0fb9",
+    "drawings/camera-5-so-far.png": "5f4150051317eceafa9537abdf402f70de36495880c7b0b0f1dce2c7c3677891",
+    "drawings/camera-5.png": "72a920a00f318344f1477ea09e11cc099ccea8ee5d9e860786254d98065172bb",
+    "drawings/carriage-1.png": "1d8b5cde2f2f21c65dd7e5040951aa5d89794fed96bd30f653e63b871032a04c",
+    "drawings/carriage-2-so-far.png": "514bf7c01302ffc83e5ecc8e1b69ac2965de162b1c359a333f8ea4a7c8ddb3dc",
+    "drawings/carriage-2.png": "2e696aecc26131d097705d3b81bbf3cd1cd4743cd1d1ef0b64c75113d284f38a",
+    "drawings/carriage-3-so-far.png": "7da3b62a424c8f644d135fc73d1d8e53a96bcc0abf427e1b48b09ed9f70be7a7",
+    "drawings/carriage-3.png": "51b64255bd329666d74abbf6be42950715ae53095246133e0fc2f0e3ddd45d25",
+    "drawings/carriage-4-so-far.png": "47d2fd6b5a3bee8dd7322eb7a78a4fcdf490704c4db025acd4babb9c75ae5525",
+    "drawings/carriage-4.png": "fa4ee66de11825b96e19ec792a3656d5cd317d17f295126156fbeaf3819a578a",
+    "drawings/combine-1.png": "9257974ddbfdaaa24bced5a77a1490ec4d113181d3b3fb12910e01fd59dbcc31",
+    "drawings/combine-2.png": "26c4d20980b06e2525a06017f1b5ccf50552cde544f7cc1ed98e8295376262ba",
+    "drawings/frame-1.png": "8183a2783e07a9a6958820aab66db2240c5ff2a42b6f218a5d74db33766b8290",
+    "drawings/frame-2-so-far.png": "f3132202d1db44497391a839e175d8be75da394c707ab79077b1472ea97d06c7",
+    "drawings/frame-2.png": "dd66173411c62298e1616b797a9a716eb14ac8ce01d6c41e3b602e2f8bdb8350",
+    "drawings/frame-3-so-far.png": "bb8d8e660f4fa7655bfcface6366b0170838001750dbc0ebf87d103eb785e74c",
+    "drawings/frame-3.png": "f9a12ccd85cdf49430b9486e859b126433bd63f6a9894c186b5c28b531e7762a",
+    "drawings/jaws-1.png": "6418a56e4757490516954b231b27e6d0316196b0ecabba7c22defdb7721c6131",
+    "drawings/jaws-2-so-far.png": "211983155358cbf2383234fbc103862237921e609fcabe0ddee007ba525b51cd",
+    "drawings/jaws-2.png": "fc0622c75ca15fd86a89d635345b1b127aeb0ad2e651fe178e3d59f43cc60b4c",
+    "drawings/jaws-3-so-far.png": "f164f5e3e7c69aeef4d397b52d93718943334fb72b2bf0ffbb3a5d2f8a7cfb8d",
+    "drawings/jaws-3.png": "dfd134a4ffb935e88014e1d49d474878796c2e23991dcbfbc2230bd72dc5b2fa",
+    "drawings/layout.png": "ba9382b6c8e27fb002397f1d08973b6fcc84a07a42acfa118a0336327e05fd1c",
+    "drawings/lift-1.png": "8220d9113f1b3c6b14bd71c21f5f770b4bd8a3653fc887100962e73b5b656849",
+    "drawings/lift-2-so-far.png": "1012e11621d1899c29d7974018f07c63bcb77eb9010172d88856a52bdc980088",
+    "drawings/lift-2.png": "049366422e6e6eee4602c4f0354016f175911e7dbf37e419ca746ace4f09a2cb",
+    "drawings/lift-3-so-far.png": "4db27f07e0fc9c96eed396a4e8248acffb590529c14b83b19e3eabf918f215fb",
+    "drawings/lift-3.png": "c578b3bb946ec02285df5cadca4b79572d1c0c95c62e68f9e887b5384102cfb7",
+    "drawings/mast-1.png": "437111c8fbc8f423f46b9b52896983b2465bbb4115809d2b2a5e45f4ca6fa965",
+    "drawings/mast-2-so-far.png": "080ee4def2a08449df175bd111835ce61f406a9f99cd7863843a78984f22cbc2",
+    "drawings/mast-2.png": "037ac1356a720232439d5b5bd47bdb07817f1573ef997d15e7e2e289d0f28991",
+    "drawings/mast-3-so-far.png": "fc2dd0822310004be7aef437c9242a38a756fc233f0d37bceae51ee9c1448f7b",
+    "drawings/mast-3.png": "7a4625d4f8ed858ff488a4305c4202a89b4fea9119e6bb916facab60d0d454cd",
+    "drawings/part-2780.png": "595581dd2ed6773c8b7435638b3617aae43543680bd363749da50171c3d9d2ad",
+    "drawings/part-32062.png": "f8642870b6fee3ab0d1c7410c0df6ba90483602e5ddd8f1244bdee1a1d77ea0f",
+    "drawings/part-32073.png": "424bfb477b251ce541185881c9a7bb83b567797ec89efc4a1dbdb7bfba389abe",
+    "drawings/part-32278.png": "198904210a6b172fd9ed2e276456346d0e9bd164fd7514cc4e77fab237b01fd3",
+    "drawings/part-32316.png": "09121a16240ba8d08dfd030968fea3c535fe0bdbc5093b8c45c228bc13c0fd4b",
+    "drawings/part-32523.png": "bafb4de5b194fd421d9818648861f3d9adcc1a400c18fe3e31573efbf731e099",
+    "drawings/part-32524.png": "ba8ad32773bf6c0a9b8ab9ef54826bc2aeee7467a7366bafc6a80e46266d48bc",
+    "drawings/part-32525.png": "ff6e43909e0cb64d08066c24f7323905151d1341cbf068f1b107a5ce880add7b",
+    "drawings/part-32526.png": "89292097157f9db8c85b0eca3321b4fd140aec36933b7ae5ddd8ca87800e1931",
+    "drawings/part-3648.png": "1b7ef7d2829f3aff0abffdf67c649d9193ce3fac723de212d87bcd7db2d5536d",
+    "drawings/part-3673.png": "4bc606b49e8ac05693d294d8c6ade05e991aff785411c7a5cc71b5b1d36946c2",
+    "drawings/part-3705.png": "df8fcd5b458878099ab7e7fc477a0128b7332bc87db0425be4ad08eb0812c354",
+    "drawings/part-3706.png": "c7f6a9f62fcb7488cae722d1823551d08262c07b8c51329bf4babaf5a3e238d7",
+    "drawings/part-3708.png": "e71704f26182e0821a45978bcf17e633ccbc43d4733cab5f096e65eb1bb54174",
+    "drawings/part-3713.png": "5870c2fe506e22243c2fb6fcb8bf6b6bc456d4c0eb138ed394b2fdb596274c73",
+    "drawings/part-3737.png": "9ced8c2cb86ec57fe022032a9be141e80575179fef0c3d3166f98070f2d29d8f",
+    "drawings/part-40490.png": "7113fbf2f988f6181a7acff3c6ae6889e386d0a7e6028df218430edf86bc047d",
+    "drawings/part-4265c.png": "45a3a645882793c9721c0a3f939e97606dea5af0735c507e44e9789e7bcea6ec",
+    "drawings/part-44294.png": "b2ee03f9bb22d6b4221f9b227b7c0cd6f373ac6cc270a922ac75f75c17031420",
+    "drawings/part-4519.png": "ee7e276bb3cf9c127709334e57a2e476b80e27f01f691a033cc6e6e8b38e4c51",
+    "drawings/part-45590.png": "c5ddbbc44fc71bd5324524e150316c9fa55d840098c2898c305b4b48cd8eb463",
+    "drawings/part-60483.png": "cc4a54a279a973f4a39dac213172a9740a8a072116460ba9e9e196089addbfe6",
+    "drawings/part-60485.png": "190409600e84228c9352647507bb5c0e6720d42d4feb63754004428ec2896616",
+    "drawings/part-62462.png": "0b56138ab06241dcfe769ca2eb0ad8bb28fd4a73962d9785b2b846f00339b69e",
+    "drawings/part-6536.png": "d655a2095e76029784c41c18056ee12a1707bb7e848c17d21ba48112461655d0",
+    "drawings/part-6558.png": "2d935b1ddb02480db06361b41a6fe8f87e9206eed2c452ce5f053c67bb755aae",
+    "drawings/part-95648.png": "962ec2d699ff39cdf57c2da229da3cc3ac26bce6b94e76a5b37b63d50d1ff688",
+    "drawings/part-95652.png": "76515e54eaec7b03755df961b7b8ea0abc36026adc9376879973d93aa301df2d",
+    "drawings/part-99380.png": "5874ac4b2799b25ed393497eb4bc1f5c11530a3b7ed3d5ccae018453ef875a76",
+    "drawings/part-99455.png": "a8e0261248897f19f45e1dafa4c8334a1d9a2b856f42260f641473cff419d80c",
+    "drawings/sensors-1.png": "e4b586f0613b0f82afd1ca5dd863f7935782e78137bf6788eaf7338d9aed05fa",
+    "drawings/sensors-2.png": "b8a816d1120c46df951d4ef9a52b968e64443ac56a0892a5f51cb7151a9f3c18",
+    "drawings/sensors-3.png": "ea482dd7116170825123c24e623afd358f9ad329b60cb4249a98007a05c7be9b",
+    "export-checks.json": "66dd04a261a2ececc300800fdac974212b6d039ac87e9b07113a545beb4f5457",
+    "frame.html": "457235d718239cc4cb90950dbba4843deb5f45affb5c64dbc8b88c9de116ed98",
+    "gripper-g1.glb": "98256cf0db69a6866740e5d0d1d509e3d6cc425ef5756bf1cc7df1671837b612",
+    "gripper-g1.ldr": "7597bbb8a8177ab7648ee031fd59387d74e39ac9e011c8c582747143c98fe7c2",
+    "gripper-g1.mpd": "0fe92f8252d2178e982ef6a9e794da1bb0335ec00809492842e3419a8bee1800",
+    "guide.css": "e8e87b7be98dbdb21d1fdba4b118555a3c8a0b590893bcb8e3d0013ffa9630de",
+    "index.html": "51f222d8a704ec289cacf5145118ef1dd36d9ec52042ae3e764a755f5db02397",
+    "jaws.html": "b655f4d565f38b8358cc04179b3ca1577f604305626dcf7c0963eb6b6aa64e7d",
+    "lift.html": "42a44582e69b314e48c0ebda1307d808c263021b7b6bb35951e6ad8df5f2d017",
+    "mast.html": "4ec2ddf7b0cb1d972484390eeebb1f42d8b79fcc6e97dd47a18d8c9ba18bdc52",
+    "model.html": "b5a240b52a119ee46ce186f0a7b6a3205edc38d302913817f5f98e8b28f84068",
+    "parts.csv": "df12b8eb18ec50f023d7f35c573d18448aff65c6084d3d592e651dc04941de57",
+    "placements.json": "dd82ad9b7cc4469716945974867c0820d718aa5ace03320623bcf62bda1a444f",
+    "sensors.html": "b29e2927806a677f07c5e3ff44875bc56006e4cc0436e455fe36c730dc295e01",
+    "steps.json": "3050cc13523f82b034c4989f842e7e3e6e576b03aaf4e4fbb2b686fd3ad212a5"
+  },
+  "browser": "Chrome/158.0.8127.108",
+  "passed": [
+    "Offline ZIP content",
+    "All images loaded",
+    "Local anchor targets",
+    "No horizontal overflow",
+    "Lift and jaw positions",
+    "Module isolation and reset",
+    "Keyboard orbit and zoom",
+    "WebGL error checks"
+  ]
+}
