@@ -71,4 +71,4 @@ If the full draft's assembly or stock changes, regenerate the combined parts pag
 
 ## Git and site
 
-Use the repository copy as the handoff when your peer needs to edit generators or CAD. It includes geometry, browser guides, reference documents and earlier generations. For the B0.1 Pages preview run `python scripts/prepare_pages.py` and then `python -m http.server 8000 --directory _site`. Pushing to `main` triggers the existing Pages workflow. A local commit stays in this checkout until you explicitly share or push it.
+Use the repository copy as the handoff when your peer needs to edit generators or CAD. It includes geometry, browser guides, reference documents and earlier generations. For the G1 Pages preview run `python scripts/prepare_pages.py` and then `python -m http.server 8000 --directory _site`. Pushing to `main` triggers the existing Pages workflow. A local commit stays in this checkout until you explicitly share or push it.

@@ -2,17 +2,36 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="An EV3 LEGO forklift prototype with interactive assembly instructions, CAD files and verification results.">
-<title>EV3 Forklift · B0.1</title>
+<meta name="description" content="The LEGO EV3 G1 gripper robot with a 3D model, drive-base instructions and project parts list.">
+<title>EV3 G1 Gripper | תפסן</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#edf3f7;color:#183047;font:17px/1.65 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:50px 25px}h1{font-size:clamp(36px,6vw,64px);line-height:1.1;margin:15px 0}h2{font-size:25px}.tag{color:#99621c;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px}p{max-width:760px;color:#496277}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}a{color:#126e91}.actions a{padding:12px 20px;background:white;border:1px solid #c9d8e2;border-radius:8px;text-decoration:none}.actions .primary{background:#126e91;color:white;border-color:#126e91}section{padding:20px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.card{background:white;border:1px solid #d5e1e8;border-radius:10px;padding:20px}.card h2{margin:0 0 10px;font-size:21px}.card p{margin:0}.note{border-left:4px solid #d9a042;padding-left:18px}footer{font-size:13px;color:#526477;margin-top:30px}
+*{box-sizing:border-box}body{margin:0;background:#edf3f7;color:#183047;font:17px/1.65 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:50px 25px}h1{font-size:clamp(36px,6vw,64px);line-height:1.1;margin:15px 0}h2{font-size:25px}p{max-width:760px;color:#496277}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}a{color:#126e91}.actions a{padding:12px 20px;background:white;border:1px solid #c9d8e2;border-radius:8px;text-decoration:none}.actions .primary{background:#126e91;color:white;border-color:#126e91}section{padding:20px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.card{background:white;border:1px solid #d5e1e8;border-radius:10px;padding:20px}.card h2{margin:0 0 10px;font-size:21px}.card p{margin:0}.note{border-left:4px solid #d9a042;padding-left:18px}footer{font-size:13px;color:#526477;margin-top:30px}
 </style>
 <main>
-<div class="tag">Robotics semester project · B0.1</div>
-<h1>A small LEGO forklift.<br>A model you can explore.</h1>
-<p>One EV3 controller, two drive motors and a geared lift. Explore the mechanism, follow 21 assembly stages, and download the CAD and physical parts list.</p>
-<div class="actions"><a class="primary" href="design/build_candidate/EV3-Build-Candidate.html">Explore the 3D model</a><a href="design/build_candidate/BUILD-GUIDE.html">Assembly guide</a><a href="design/EV3-Forklift-B0.1-First-Build.zip" download>Download build package</a></div>
-<section class="grid"><div class="card"><h2>Build in stages</h2><p>Rotate each assembly and isolate new parts in the offline-capable viewer. Includes sensor brackets, adjustable stops and a camera holder.</p></div><div class="card"><h2>Inspect the evidence</h2><p>80 recorded geometry checks and five viewer checks passed. <a href="design/build_candidate/verification.json">Read the scope and results</a>.</p></div><div class="card"><h2>Get the exact files</h2><p><a href="design/build_candidate/build-candidate.mpd">Self-contained LDraw CAD</a><br><a href="design/build_candidate/parts.csv">329-piece LEGO bill</a><br><a href="design/build_candidate/placements.csv">Exact part placements</a></p></div></section>
-<section class="note"><h2>First physical build candidate</h2><p>The model has not been physically demonstrated. Actual kit stock, camera compatibility, switch calibration, structural stiffness and loaded stability require lab confirmation. The camera is an assumed 40 × 30 × 24 mm envelope. Navigation software and a measured payload rating are not included.</p></section>
-<footer>Unofficial student prototype. <a href="design/build_candidate/ATTRIBUTION.md">LDraw geometry attribution</a> · <a href="https://github.com/jonaprojects/robotics-forklift-initial-prototype">Source repository</a> · <a href="design/saved/EV3-I0.3-preserved.zip">Preserved I0.3 version</a></footer>
+<h1>EV3 G1 <span lang="he" dir="rtl">תפסן</span></h1>
+<p>Explore the gripper robot in 3D. Use the 24-step drive-base guide to start building, and check which parts to set aside for the lift, jaws, and sensors.</p>
+<nav class="actions" aria-label="Project guides">
+  <a class="primary" href="design/gripper_g1/Gripper-G1.html">Explore the 3D gripper model</a>
+  <a href="design/drive_base/interactive.html">Interactive build guide</a>
+  <a href="design/drive_base/all-parts.html">Project parts list</a>
+</nav>
+<section class="grid" aria-label="Build and download">
+  <article class="card">
+    <h2>Build the drive base</h2>
+    <p>Follow 24 illustrated steps for the 83-piece rolling base.</p>
+    <a href="design/drive_base/index.html">Printable guide</a><br>
+    <a href="design/EV3-G1-Drive-Base-Guide.zip" download>Download offline guide</a>
+  </article>
+  <article class="card">
+    <h2>Inspect the gripper design</h2>
+    <p>Move the lift and jaws independently in the viewer.</p>
+    <a href="design/gripper_g1/REVIEW.html">Engineering review</a><br>
+    <a href="design/EV3-Gripper-G1-Engineering-Draft.zip" download>Download model and CAD</a>
+  </article>
+</section>
+<section class="note">
+  <h2>Build status</h2>
+  <p>The standalone drive base is ready for bench testing. The full gripper model is an engineering draft that shows an earlier chassis layout. Lift-drive mounting, worm contact, and the sensor brackets still need work.</p>
+</section>
+<footer><a href="https://github.com/jonaprojects/roboticsModel">Source repository and local setup</a></footer>
 </main></html>

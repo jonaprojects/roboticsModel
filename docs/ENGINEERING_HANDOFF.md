@@ -38,4 +38,4 @@ Use A for the lift, B/C for left/right drive, and D for the gripper. Use S1 for 
 
 ## Historical assets
 
-The B0.1 fork prototype and I0.3 preservation archive document earlier mechanisms. The GitHub Pages deployment continues to use B0.1. The root `cartesian-ppp.html` is a separate Cartesian robot simulation and does not feed the EV3 CAD or parts list.
+The B0.1 fork prototype and I0.3 preservation archive document earlier mechanisms. The GitHub Pages deployment in `jonaprojects/roboticsModel` publishes the G1 model and its drive-base guides. The root `cartesian-ppp.html` is a separate Cartesian robot simulation and does not feed the EV3 CAD or parts list.

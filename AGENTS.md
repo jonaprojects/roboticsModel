@@ -7,7 +7,7 @@ Read [local setup and regeneration](docs/LOCAL_SETUP.md) before changing generat
 - This is a LEGO Mindstorms EV3 semester project. The current G1 concept uses two driven wheels and a rear ball caster, a straight carriage lift, and a pair of motorized rubber-faced jaws for an approximately 1 cm cube. Cube mass is unknown.
 - The rolling drive base has its own released CAD and 24-step construction guide. Use this revision for the lab build. It has 83 modeled LEGO pieces and 30 passing targeted CAD checks. Battery fit and the actual drive test still need a physical check.
 - The whole-robot G1 model is an engineering draft. It depicts the previous chassis. Its lift-drive brackets and sensor mounts still need work, and the sampled worm/gear sections flagged overlap. Confirm the NXTCam5 mounting dimensions directly on the hardware.
-- The earlier B0.1 fork design is historical. Keep its files and the GitHub Pages entry point working. The site currently serves B0.1. Publishing a new design is a separate change.
+- The public repository landing page and GitHub Pages in `jonaprojects/roboticsModel` feature G1. Keep earlier revisions as engineering references and leave them out of the Pages artifact.
 - The assignment for G1 is two large and two medium motors. Outputs A/B/C/D are lift/left drive/right drive/gripper. Inputs S1/S2/S3/S4 are NXTCam5/gyro/touch/ultrasonic. No color sensor or line following is specified for G1.
 
 ## Source map
