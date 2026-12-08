@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EV3 G1 · Interactive build instructions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eaf1f7;color:#18354b;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1380px;margin:auto;padding:20px}header{margin-bottom:18px}h1{font-size:clamp(26px,4vw,42px);line-height:1.15;margin:0 0 10px}h2{font-size:23px;line-height:1.2;margin:12px 0}
+a{color:#056b8d}.links{display:flex;gap:18px;flex-wrap:wrap}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,355px);gap:16px}
+.panel,.viewport{background:white;border:1px solid #cbdbe7;border-radius:12px;overflow:hidden}.panel{padding:18px}
+.stage{height:clamp(300px,62vh,690px);position:relative;background:#f4f8fb}canvas,.labels{width:100%;height:100%;position:absolute;inset:0}canvas{touch-action:none;cursor:grab}.labels{pointer-events:none}.labels text{font:700 13px system-ui}.toolbar,.navigation{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.toolbar{padding:12px}.navigation button{flex:1}.navigation select{width:100%}button,select{font:inherit;color:#18354b;padding:7px 10px;border:1px solid #bacfdd;border-radius:7px;background:#f7fbfd}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #146f92;outline-offset:-2px}
+.primary{background:#086e90;color:white;border-color:#086e90}.controls{margin-top:14px;display:grid;gap:8px}.meta,.hint{color:#496477;font-size:14px}.hint{padding:0 12px 12px;margin:0}ul{padding-left:22px}progress{width:100%;accent-color:#086e90}
+#parts{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:7px}#parts button{width:100%;display:grid;grid-template-columns:__THUMB_WIDTH__px minmax(0,1fr);gap:10px;align-items:center;text-align:left;background:#f3f8fb;border:1px solid #dfebf3;border-radius:8px;padding:6px}#parts button:hover,#parts button[aria-pressed="true"]{background:#e1f0fa;border-color:#1783ad}#parts img{width:__THUMB_WIDTH__px;height:__THUMB_HEIGHT__px;object-fit:contain}#parts small{display:block;color:#496477}
+.scale-key{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0;color:#496477;font-size:13px}.ruler{display:inline-block;width:20px;height:7px;border:1px solid currentColor;border-top:0}
+@media(max-width:850px){.layout{grid-template-columns:minmax(0,1fr)}.stage{height:46vh;min-height:280px}.panel{grid-row:1}}
+</style>
+<main>
+  <header><h1>Build the EV3 drive base in 3D</h1>
+    <nav class="links"><a href="index.html">Illustrated guide</a><a href="all-parts.html">Project parts list</a></nav>
+  </header>
+  <div class="layout">
+    <section class="viewport" aria-label="3D assembly">
+      <div class="stage"><canvas id="view" aria-label="Rotate the assembly with the arrow keys and zoom with plus or minus" tabindex="0"></canvas><svg id="labels" class="labels" aria-hidden="true"></svg></div>
+      <div class="toolbar"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset">Reset view</button><button id="completed">View finished base</button><button id="back-to-step" class="primary" hidden>Back to assembly step</button></div>
+      <p class="hint">Drag to rotate. Scroll or use + and − to zoom. Shift-drag to move sideways.</p>
+      <p id="status" class="hint" role="status"></p>
+    </section>
+    <section class="panel" aria-label="Building instructions">
+      <div class="navigation"><button id="previous">Previous</button><button id="next" class="primary">Next step</button><select id="step-select" aria-label="Choose assembly step"></select></div>
+      <p id="progress-text" class="meta" aria-live="polite"></p><progress id="progress" aria-label="Build progress"></progress>
+      <h2 id="title"></h2><p id="instruction"></p>
+      <strong id="parts-title">Parts for this step</strong>
+      <p id="scale-note" class="scale-key"><span class="ruler" aria-hidden="true"></span> 20 mm at thumbnail scale. Select a part to inspect it in 3D.</p><ul id="parts"></ul>
+      <div class="controls"><label><input type="checkbox" id="whole"> Show the assembly so far</label><label><input type="checkbox" id="callouts" checked> Show hole numbers and arrows</label></div>
+      <p class="meta" id="legend">Blue marks the pieces added in this step. Follow the numbered callouts and the written directions.</p>
+    </section>
+  </div>
+</main>
+<script>
+'use strict';
+const D = __ASSEMBLY_DATA__;
+__RENDERER__
+const byId = id => document.getElementById(id);
+const menu = byId('step-select');
+const finalStep = D.steps.length + 1;
+const partBounds = new Map();
+for (const p of D.parts) {
+  const {lo, hi} = D.geometries[p.file];
+  const points = [];
+  for (const x of [lo[0], hi[0]]) for (const y of [lo[1], hi[1]]) for (const z of [lo[2], hi[2]]) {
+    points.push(p.rotation.map((row, i) => dot(row, [x, y, z]) + p.position[i]));
+  }
+  partBounds.set(p.id, points);
+}
+const modelMatrices = new Map(D.parts.map(p => {
+  const [a,b,c] = p.rotation;
+  return [p.id, new Float32Array([a[0],b[0],c[0],0,a[1],b[1],c[1],0,a[2],b[2],c[2],0,...p.position,1])];
+}));
+const addOption = (name, value) => menu.add(new Option(name, value));
+D.steps.forEach((s, i) => addOption((i+1) + '. ' + s.title, i+1));
+addOption('Finished base and drive test', finalStep);
+let step = 1;
+let yaw = 0, pitch = 0, zoom = 1, centre = [0,0,0], extent = [1,1,1];
+let visible = [];
+let inspectedPart = null;
+let activeCard = null;
+const finished = () => step === finalStep;
+const current = () => D.steps[step-1];
+
+function fit(resetAngle) {
+  const stage = current();
+  const closeup = stage && !byId('whole').checked;
+  const focus = closeup ? new Set([...stage.focus, ...stage.ids]) : null;
+  visible = inspectedPart ? [inspectedPart] : D.parts.filter(p => p.step <= step && (!focus || focus.has(p.id)));
+  const points = visible.flatMap(p => partBounds.get(p.id));
+  const low = [0,1,2].map(i => Math.min(...points.map(p => p[i])));
+  const high = [0,1,2].map(i => Math.max(...points.map(p => p[i])));
+  centre = low.map((x,i) => (x+high[i])/2);
+  extent = high.map((x,i) => x-low[i]);
+  zoom = 1;
+  if (resetAngle) {
+    const [elevation, azimuth] = inspectedPart ? [32,-45] : stage?.view || [25,-62];
+    yaw = azimuth*Math.PI/180;
+    pitch = elevation*Math.PI/180;
+  }
+  scheduleDraw();
+}
+
+function selectStep(value) {
+  setInspection(null);
+  step = Math.max(1, Math.min(finalStep, Number(value) || 1));
+  menu.value = step;
+  byId('previous').disabled = step === 1;
+  byId('next').disabled = finished();
+  byId('progress').max = D.steps.length;
+  byId('progress').value = Math.min(step,D.steps.length);
+  byId('progress-text').textContent = finished() ? 'Assembly complete' : `Step ${step} of ${D.steps.length}`;
+  byId('title').textContent = finished() ? 'Connect and test' : current().title;
+  byId('instruction').textContent = finished()
+    ? 'With the EV3 off, connect left to B and right to C. Keep leads clear of both wheels and the caster. Check that the wheels spin freely and both tires and the caster touch a flat surface. Lift the wheels to test each motor at low power, then try a short straight drive and a turn. Recheck pins and bushes.'
+    : current().instruction;
+  const parts = byId('parts');
+  parts.replaceChildren();
+  byId('parts-title').hidden = finished();
+  byId('scale-note').style.display = finished() ? 'none' : '';
+  byId('legend').hidden = finished();
+  byId('whole').disabled = finished();
+  byId('callouts').disabled = finished();
+  if (!finished()) {
+    const quantities = new Map();
+    for (const p of D.parts.filter(p => p.step === step)) {
+      const design = p.file.replace('.dat','');
+      quantities.set(design,(quantities.get(design)||0)+1);
+    }
+    for (const [design, qty] of quantities) {
+      const row = document.createElement('li');
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.setAttribute('aria-pressed','false');
+      const image = document.createElement('img');
+      const thumbnail = D.thumbnails[design];
+      image.src = thumbnail.image;
+      image.alt = '';
+      const description = document.createElement('div');
+      const name = document.createElement('strong');
+      name.textContent = `${qty} × ${D.labels[design]}`;
+      const id = document.createElement('small');
+      id.textContent = design;
+      const dimensions = document.createElement('small');
+      dimensions.textContent = thumbnail.dimensions.join(' × ') + ' mm';
+      description.append(name, id, dimensions);
+      card.append(image, description);
+      card.onclick = () => {
+        const part = D.parts.find(p => p.step === step && p.file === design+'.dat');
+        setInspection(part, card);
+        fit(true);
+        canvas.focus({preventScroll:true});
+        canvas.scrollIntoView({block:'nearest'});
+      };
+      row.append(card);
+      parts.append(row);
+    }
+  }
+  fit(true);
+}
+
+function setInspection(part, card = null) {
+  activeCard?.setAttribute('aria-pressed','false');
+  inspectedPart = part;
+  activeCard = card;
+  activeCard?.setAttribute('aria-pressed','true');
+  byId('back-to-step').hidden = !part;
+  byId('whole').disabled = Boolean(part) || finished();
+  byId('callouts').disabled = Boolean(part) || finished();
+  if (!part) {
+    statusEl.textContent = '';
+    return;
+  }
+  const id = part.file.replace('.dat','');
+  statusEl.textContent = `Inspecting ${D.labels[id]} (${id}) · ${D.thumbnails[id].dimensions.join(' × ')} mm · Zoom to inspect`;
+}
+
+function draw() {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  if (!w || !h) return;
+  const ratio = Math.min(devicePixelRatio || 1, 2);
+  canvas.width = w*ratio;
+  canvas.height = h*ratio;
+  gl.viewport(0,0,canvas.width,canvas.height);
+  gl.clearColor(.955,.97,.985,1);
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  gl.enable(gl.DEPTH_TEST);
+  const forward = [Math.cos(pitch)*Math.cos(yaw),Math.cos(pitch)*Math.sin(yaw),Math.sin(pitch)];
+  const right = norm(cross([0,0,1],forward));
+  const up = cross(forward,right);
+  const halfHeight = Math.max(8,Math.hypot(...extent)*.59)*Math.max(1,h/w)/zoom;
+  const halfWidth = halfHeight*w/h;
+  const axes = [right,up,forward];
+  const scales = [1/halfWidth,1/halfHeight,-1/500];
+  const vp = new Float32Array([
+    ...[0,1,2].flatMap(i => [...axes.map((a,j) => a[i]*scales[j]),0]),
+    ...axes.map((a,i) => -dot(a,centre)*scales[i]),1
+  ]);
+  gl.uniformMatrix4fv(uniforms.vp,false,vp);
+  for (const p of visible) {
+    const g = buffers[p.file];
+    gl.uniformMatrix4fv(uniforms.model,false,modelMatrices.get(p.id));
+    gl.uniform3fv(uniforms.partColor,D.palette[p.color]);
+    gl.uniform1f(uniforms.highlight,!inspectedPart && !finished() && p.step === step ? .7 : 0);
+    for (const name of ['position','normal','color']) {
+      gl.bindBuffer(gl.ARRAY_BUFFER,g[name]);
+      gl.enableVertexAttribArray(attrs[name]);
+      gl.vertexAttribPointer(attrs[name],3,gl.FLOAT,false,0,0);
+    }
+    gl.drawArrays(gl.TRIANGLES,0,g.count);
+  }
+  const project = point => {
+    const relative = point.map((v,i) => v-centre[i]);
+    return [w/2 + dot(right,relative)*w/(2*halfWidth),h/2 - dot(up,relative)*h/(2*halfHeight)];
+  };
+  drawLabels(w,h,project);
+  document.body.dataset.render = 'ok';
+  document.body.dataset.glError = gl.getError();
+  document.body.dataset.step = step;
+  document.body.dataset.parts = visible.length;
+}
+
+function drawLabels(w,h,project) {
+  const svg = byId('labels');
+  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  svg.innerHTML = '<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#087ca5"/></marker></defs>';
+  const stage = current();
+  if (inspectedPart || !stage || !byId('callouts').checked) return;
+  for (const [x,y,z,label] of stage.marks) {
+    const point = [x,y,z];
+    const [px,py] = project(point);
+    if (px < 0 || px > w || py < 0 || py > h) continue;
+    let dx = 0, dy = -27;
+    if (stage.direction) {
+      const from = project(point.map((v,i)=>v-16*stage.direction[i]));
+      const length = Math.hypot(from[0]-px,from[1]-py);
+      if (length > 5) {
+        dx = (from[0]-px)*Math.max(30,length)/length;
+        dy = (from[1]-py)*Math.max(30,length)/length;
+      }
+    }
+    const tx = Math.max(17,Math.min(w-17,px+dx));
+    const ty = Math.max(13,Math.min(h-13,py+dy));
+    const box = Math.max(21,label.length*8+8);
+    svg.insertAdjacentHTML('beforeend',`<line x1="${tx}" y1="${ty}" x2="${px}" y2="${py}" stroke="#087ca5" stroke-width="1.7" ${stage.direction ? 'marker-end="url(#arrow)"' : ''}/><circle cx="${px}" cy="${py}" r="3" fill="white" stroke="#087ca5"/><rect x="${tx-box/2}" y="${ty-10}" width="${box}" height="20" rx="4" fill="white" stroke="#087ca5"/><text x="${tx}" y="${ty+4}" text-anchor="middle" fill="#18354b"></text>`);
+    svg.lastElementChild.textContent = label;
+  }
+}
+let pending = false;
+function scheduleDraw() {
+  if (pending) return;
+  pending = true;
+  requestAnimationFrame(() => {pending = false; draw();});
+}
+function changeZoom(factor) {
+  zoom = Math.max(.35, Math.min(6,zoom*factor));
+  scheduleDraw();
+}
+let drag = null;
+canvas.onpointerdown = e => {drag = [e.clientX,e.clientY]; canvas.setPointerCapture(e.pointerId);};
+canvas.onpointermove = e => {
+  if (!drag) return;
+  const dx = e.clientX-drag[0], dy = e.clientY-drag[1];
+  if (e.shiftKey) {
+    const right = [-Math.sin(yaw), Math.cos(yaw), 0];
+    const up = [-Math.sin(pitch)*Math.cos(yaw),-Math.sin(pitch)*Math.sin(yaw),Math.cos(pitch)];
+    const scale = Math.hypot(...extent)*1.18/(canvas.clientHeight*zoom);
+    centre = centre.map((v,i) => v + (-right[i]*dx+up[i]*dy)*scale);
+  } else {
+    yaw -= dx*.009;
+    pitch = Math.max(-1.5,Math.min(1.5,pitch+dy*.009));
+  }
+  drag = [e.clientX,e.clientY];
+  scheduleDraw();
+};
+canvas.onpointerup = canvas.onpointercancel = canvas.onlostpointercapture = () => {drag = null;};
+canvas.addEventListener('wheel',e => {e.preventDefault();changeZoom(Math.exp(-e.deltaY*.001));},{passive:false});
+canvas.onkeydown = e => {
+  const controls = {
+    ArrowLeft:()=>{yaw+=.15;}, ArrowRight:()=>{yaw-=.15;},
+    ArrowUp:()=>{pitch=Math.min(1.5,pitch+.15);}, ArrowDown:()=>{pitch=Math.max(-1.5,pitch-.15);},
+    '+':()=>changeZoom(1.2), '=':()=>changeZoom(1.2), '-':()=>changeZoom(1/1.2)
+  };
+  if (!controls[e.key]) return;
+  e.preventDefault();
+  controls[e.key]();
+  scheduleDraw();
+};
+menu.onchange = () => selectStep(menu.value);
+byId('previous').onclick = () => selectStep(step-1);
+byId('next').onclick = () => selectStep(step+1);
+byId('completed').onclick = () => selectStep(finalStep);
+byId('back-to-step').onclick = () => {
+  const card = activeCard;
+  setInspection(null);
+  fit(true);
+  card?.focus();
+};
+byId('reset').onclick = () => fit(true);
+byId('whole').onchange = () => fit(false);
+byId('callouts').onchange = scheduleDraw;
+byId('zoom-in').onclick = () => changeZoom(1.22);
+byId('zoom-out').onclick = () => changeZoom(1/1.22);
+window.addEventListener('resize',scheduleDraw);
+selectStep(new URLSearchParams(location.search).get('step') || 1);
+</script>
+</html>

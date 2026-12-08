@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>רובוט קרטזי PPP | סימולציה תלת־ממדית</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f4ee; color: #1a2932; font: 16px/1.5 system-ui, Arial, sans-serif; }
+  main { width: min(1250px, calc(100% - 48px)); margin: 40px auto; }
+  header { margin-block-end: 24px; }
+  h1 { font-size: clamp(2rem, 5vw, 3.6rem); font-weight: 800; line-height: 1.15; margin: 0 0 9px; }
+  h2 { font-size: 1.15rem; margin: 0; }
+  p { margin: 0; }
+  header p, .help, .lesson p { color: #465961; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(265px, 320px); gap: 16px; }
+  .scene { min-width: 0; background: #13232d; border-radius: 17px; color: #eff5f7; overflow: hidden; display: flex; flex-direction: column; }
+  .scene-top, .scene-bottom { padding: 14px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: .89rem; }
+  .scene-top { border-bottom: 1px solid #324650; }
+  .scene-bottom { border-top: 1px solid #324650; color: #c2d1d7; }
+  .coordinates { direction: ltr; display: inline-flex; align-items: baseline; gap: 7px; font-family: ui-monospace, Consolas, monospace; }
+  .coordinates output { font-size: 1.05rem; color: #f8e2a5; }
+  canvas { display: block; width: 100%; min-height: 370px; height: 100%; flex: 1; touch-action: none; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  .panel { background: #fffefa; border: 1px solid #d9ded9; border-radius: 17px; padding: 19px; }
+  .help { font-size: .9rem; margin-block: 4px 10px; }
+  .axis-list { margin-block-end: 12px; }
+  .axis { display: block; padding: 11px 0 7px; border-bottom: 1px solid #e1e5df; }
+  .axis-title { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .axis-title strong { display: inline-flex; gap: 8px; align-items: center; }
+  .axis-letter { color: var(--ink); font: bold 1.06rem ui-monospace, Consolas, monospace; }
+  .axis output { color: var(--ink); font-weight: 650; font-variant-numeric: tabular-nums; }
+  .axis input { display: block; width: 100%; margin: 3px 0 0; min-height: 27px; accent-color: var(--ink); cursor: pointer; }
+  .x { --ink: #a62e25; } .y { --ink: #08704f; } .z { --ink: #2857a8; }
+  .demo { display: grid; gap: 8px; }
+  button { font: inherit; font-size: .88rem; font-weight: 650; cursor: pointer; border: 1px solid #c9d4d1; border-radius: 8px; padding: 8px 11px; background: #fffefa; color: #23373e; }
+  button:hover { background: #e9f0ed; }
+  button.primary { background: #234f44; color: white; border-color: #234f44; }
+  button.primary:hover { background: #326757; }
+  .scene button { background: #213743; color: #eff5f7; border-color: #53707c; padding: 5px 10px; }
+  .scene button:hover { background: #2c4856; }
+  :focus-visible { outline: 3px solid #d28c23; outline-offset: 3px; }
+  .demo-actions { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+  #motion-status { font-size: .88rem; color: #465961; min-height: 2.7em; }
+  .lesson { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 20px 0; }
+  .lesson p { margin-top: 4px; }
+  @media (max-width: 780px) {
+    main { width: calc(100% - 28px); margin-block: 21px; }
+    .layout { grid-template-columns: minmax(0, 1fr); }
+    canvas { height: clamp(275px, 59vw, 410px); min-height: 0; flex: auto; }
+  }
+  @media (max-width: 490px) {
+    .lesson { grid-template-columns: 1fr; gap: 14px; }
+    .scene-top, .scene-bottom { padding-inline: 10px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>רובוט קרטזי <bdi>PPP</bdi></h1>
+    <p>שלוש מסילות מאונכות זו לזו, וכל אחת מזיזה את קצה הכלי לאורך ציר אחר.</p>
+  </header>
+  <div class="layout">
+    <section class="scene" aria-label="הדמיה תלת־ממדית">
+      <div class="scene-top">
+        <strong>מיקום קצה הכלי</strong>
+        <span class="coordinates"><span>(X, Y, Z)</span><output id="position" aria-label="קואורדינטות במילימטרים">(0, 0, 0)</output><span dir="rtl">מ״מ</span></span>
+      </div>
+      <canvas id="robot" role="img" aria-label="מודל תלת־ממדי של רובוט עם מסילות X, Y ו-Z. הכדור הזהוב מסמן את קצה הכלי."></canvas>
+      <div class="scene-bottom">
+        <span>גררו לסיבוב המבט · הכדור הזהוב מסמן את קצה הכלי</span>
+        <button id="reset-view" type="button">איפוס מבט</button>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="controls-heading">
+      <h2 id="controls-heading">הזזת הרובוט</h2>
+      <p class="help">הזיזו מחוון אחד ושימו לב איזו קואורדינטה משתנה.</p>
+      <div class="axis-list">
+        <label class="axis x">
+          <span class="axis-title"><strong><bdi class="axis-letter">X</bdi> תנועת הגשר</strong><output id="value-x" for="axis-x">0 מ״מ</output></span>
+          <input id="axis-x" type="range" min="0" max="300" step="1" value="0" dir="ltr" aria-label="ציר X, תנועת הגשר במילימטרים">
+        </label>
+        <label class="axis y">
+          <span class="axis-title"><strong><bdi class="axis-letter">Y</bdi> לאורך הגשר</strong><output id="value-y" for="axis-y">0 מ״מ</output></span>
+          <input id="axis-y" type="range" min="0" max="300" step="1" value="0" dir="ltr" aria-label="ציר Y, תנועה לאורך הגשר במילימטרים">
+        </label>
+        <label class="axis z">
+          <span class="axis-title"><strong><bdi class="axis-letter">Z</bdi> גובה הכלי</strong><output id="value-z" for="axis-z">0 מ״מ</output></span>
+          <input id="axis-z" type="range" min="0" max="300" step="1" value="0" dir="ltr" aria-label="ציר Z, גובה הכלי במילימטרים">
+        </label>
+      </div>
+      <div class="demo">
+        <h2>הדגמה ליעד <bdi>(100, 200, 300)</bdi></h2>
+        <button id="sequence" class="primary" type="button">ציר אחד בכל פעם</button>
+        <div class="demo-actions">
+          <button id="together" type="button">שלושת הצירים יחד</button>
+          <button id="home" type="button">חזרה לראשית</button>
+        </div>
+        <p id="motion-status" role="status">מצב ידני</p>
+      </div>
+    </section>
+  </div>
+  <section class="lesson" aria-label="איך הרובוט זז">
+    <div><h2>מה זה <bdi>PPP</bdi>?</h2><p>כל <bdi>P</bdi> מייצגת מפרק פריזמטי, כלומר מחליק בקו ישר. הגשר כולו נע ב־<bdi>X</bdi>, העגלה מחליקה על הגשר ב־<bdi>Y</bdi>, והמוט מרים או מוריד את הכלי ב־<bdi>Z</bdi>.</p></div>
+    <div><h2>איך מגיעים לאותה נקודה?</h2><p>ציר אחד בכל פעם יוצר מסלול עם פניות. בהדגמה המשותפת כל ציר עובר בכל רגע אותו חלק מהמרחק שלו, ולכן קצה הכלי נע בקו ישר.</p></div>
+  </section>
+</main>
+<script>
+  const canvas = document.getElementById('robot');
+  const ctx = canvas.getContext('2d');
+  const axes = ['x', 'y', 'z'];
+  const sliders = axes.map(axis => document.getElementById('axis-' + axis));
+  const values = axes.map(axis => document.getElementById('value-' + axis));
+  const position = document.getElementById('position');
+  const status = document.getElementById('motion-status');
+  const colors = ['#fd8d7d', '#60dfab', '#8eb9ff'];
+  const target = [100, 200, 300];
+  const origin = [0, 0, 0];
+  const defaultView = { yaw: 0.60, pitch: 0.51 };
+  let view = { ...defaultView };
+  let current = [...origin];
+  let animation = 0;
+  let trail = [];
+  let drag = null;
+
+  function draw() {
+    const width = canvas.clientWidth;
+    const height = canvas.clientHeight;
+    if (!width || !height) return;
+    const ratio = window.devicePixelRatio || 1;
+    if (canvas.width !== Math.round(width * ratio) || canvas.height !== Math.round(height * ratio)) {
+      canvas.width = Math.round(width * ratio);
+      canvas.height = Math.round(height * ratio);
+    }
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    ctx.clearRect(0, 0, width, height);
+    const cx = Math.cos(view.yaw), sx = Math.sin(view.yaw);
+    const cp = Math.cos(view.pitch), sp = Math.sin(view.pitch);
+    const scale = Math.min(width / 696, height / 770);
+    const faces = [];
+
+    function project([x, y, z]) {
+      const across = (x - 145) * cx + (y - 150) * sx;
+      const forward = (x - 145) * sx - (y - 150) * cx;
+      return [width / 2 + across * scale, height * .52 + (forward * sp - (z - 295) * cp) * scale, forward * cp + (z - 295) * sp];
+    }
+
+    function line(points, color, thickness = 1, dashed = false) {
+      ctx.beginPath();
+      for (const [index, point] of points.entries()) {
+        const [x, y] = project(point);
+        if (index === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.setLineDash(dashed ? [4, 5] : []);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = thickness;
+      ctx.stroke();
+      ctx.setLineDash([]);
+    }
+
+    function box(x0, y0, z0, x1, y1, z1, palette) {
+      const p = [
+        [x0,y0,z0], [x1,y0,z0], [x1,y1,z0], [x0,y1,z0],
+        [x0,y0,z1], [x1,y0,z1], [x1,y1,z1], [x0,y1,z1]
+      ].map(project);
+      const sides = [
+        [0,3,2,1], [4,5,6,7], [0,1,5,4],
+        [1,2,6,5], [2,3,7,6], [3,0,4,7]
+      ];
+      sides.forEach((side, index) => {
+        const points = side.map(i => p[i]);
+        const [a,b,c] = points;
+        if ((b[0]-a[0])*(c[1]-a[1]) - (b[1]-a[1])*(c[0]-a[0]) >= 0) return;
+        faces.push({
+          points,
+          depth: points.reduce((sum, point) => sum + point[2], 0) / points.length,
+          color: palette[index === 1 ? 0 : index % 2 === 0 ? 1 : 2]
+        });
+      });
+    }
+
+    function marker(point, color, radius) {
+      const [x,y] = project(point);
+      ctx.beginPath();
+      ctx.arc(x,y,radius,0,2*Math.PI);
+      ctx.fillStyle = color;
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = '#13232d';
+      ctx.stroke();
+    }
+
+    for (let mm = -50; mm <= 350; mm += 50) {
+      line([[-50,mm,-3],[350,mm,-3]], '#2e434e');
+      line([[mm,-50,-3],[mm,350,-3]], '#2e434e');
+    }
+    for (const [axis, letter] of axes.entries()) {
+      const end = origin.map((_, index) => index === axis ? 357 : 0);
+      line([origin, end], colors[axis], 1.7);
+      const [ax,ay] = project(end);
+      const [ox,oy] = project(origin);
+      const angle = Math.atan2(ay-oy, ax-ox);
+      ctx.beginPath();
+      ctx.moveTo(ax,ay);
+      ctx.lineTo(ax-9*Math.cos(angle-.4),ay-9*Math.sin(angle-.4));
+      ctx.lineTo(ax-9*Math.cos(angle+.4),ay-9*Math.sin(angle+.4));
+      ctx.fillStyle = colors[axis];
+      ctx.fill();
+      ctx.font = 'bold 15px system-ui';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(letter.toUpperCase(), ax+13*Math.cos(angle), ay+13*Math.sin(angle));
+    }
+    marker(target, '#f6d68e', 4);
+    if (trail.length > 1) line(trail, '#f6d68e', 2, true);
+
+    const [x,y,z] = current;
+    const steel = ['#9aabb2','#56707c','#405966'];
+    const red = ['#f59586','#b05047','#853b3a'];
+    const green = ['#80d9ac','#3c9d77','#2c755e'];
+    const blue = ['#a3c9fc','#618acb','#435f96'];
+    for (const side of [-30,330]) {
+      box(-22,side-9,-12,322,side+9,7,steel);
+      box(x-19,side-15,7,x+19,side+15,25,red);
+      box(x-9,side-9,25,x+9,side+9,341,red);
+    }
+    box(x-11,-37,337,x+11,337,357,green);
+    box(x-22,y-18,328,x+22,y+18,365,green);
+    box(x-6,y-6,z+13,x+6,y+6,z+382,blue);
+    box(x-10,y-10,z+2,x+10,y+10,z+14,steel);
+
+    for (const face of faces.sort((a,b) => a.depth - b.depth)) {
+      ctx.beginPath();
+      ctx.moveTo(...face.points[0].slice(0,2));
+      for (const [px,py] of face.points.slice(1)) ctx.lineTo(px,py);
+      ctx.closePath();
+      ctx.fillStyle = face.color;
+      ctx.fill();
+      ctx.strokeStyle = '#162b36';
+      ctx.lineWidth = .75;
+      ctx.stroke();
+    }
+    marker(current, '#ffdf8f', 6);
+  }
+
+  function update(point) {
+    current = point;
+    const rounded = current.map(Math.round);
+    position.value = '(' + rounded.join(', ') + ')';
+    rounded.forEach((mm, axis) => {
+      sliders[axis].value = mm;
+      values[axis].value = mm + ' מ״מ';
+    });
+    draw();
+  }
+
+  function cancelMotion() {
+    cancelAnimationFrame(animation);
+  }
+
+  function startDemo(together) {
+    cancelMotion();
+    trail = [origin];
+    update([...origin]);
+    const phases = together ? 1 : 3;
+    const duration = together ? 4000 : 1700 * phases;
+    const messages = together ? ['בתנועה · שלושת הצירים יחד'] :
+      ['בתנועה · ציר X בלבד', 'בתנועה · ציר Y בלבד', 'בתנועה · ציר Z בלבד'];
+    const start = performance.now();
+
+    // Integral of a normalized trapezoidal speed profile with quarter-length ramps.
+    function progress(t) {
+      if (t < .25) return (8 / 3) * t * t;
+      if (t > .75) return 1 - (8 / 3) * (1-t) * (1-t);
+      return (4 / 3) * (t - .125);
+    }
+
+    function frame(now) {
+      const elapsed = Math.max(0, Math.min(1, (now - start) / duration));
+      const segment = elapsed * phases;
+      const active = Math.min(phases - 1, Math.floor(segment));
+      const point = target.map((mm, axis) => {
+        const t = together ? elapsed : Math.max(0, Math.min(1, segment - axis));
+        return mm * progress(t);
+      });
+      if (trail.length < 360 || elapsed === 1) trail.push(point);
+      update(point);
+      if (elapsed < 1) {
+        if (status.textContent !== messages[active]) status.textContent = messages[active];
+        animation = requestAnimationFrame(frame);
+      } else {
+        trail = together ? [origin, target] : [origin, [100,0,0], [100,200,0], target];
+        update([...target]);
+        status.textContent = 'קצה הכלי הגיע ליעד';
+      }
+    }
+    animation = requestAnimationFrame(frame);
+  }
+
+  sliders.forEach(slider => {
+    slider.addEventListener('input', () => {
+      cancelMotion();
+      trail = [];
+      status.textContent = 'מצב ידני';
+      update(sliders.map(input => Number(input.value)));
+    });
+  });
+  document.getElementById('home').addEventListener('click', () => {
+    cancelMotion();
+    trail = [];
+    status.textContent = 'מצב ידני';
+    update([...origin]);
+  });
+  document.getElementById('sequence').addEventListener('click', () => startDemo(false));
+  document.getElementById('together').addEventListener('click', () => startDemo(true));
+  document.getElementById('reset-view').addEventListener('click', () => {
+    view = { ...defaultView };
+    draw();
+  });
+  canvas.addEventListener('pointerdown', event => {
+    if (!event.isPrimary || event.button !== 0) return;
+    drag = { id: event.pointerId, x: event.clientX, y: event.clientY };
+    canvas.setPointerCapture(event.pointerId);
+  });
+  canvas.addEventListener('pointermove', event => {
+    if (drag?.id !== event.pointerId) return;
+    view.yaw -= (event.clientX - drag.x) * .009;
+    view.pitch = Math.max(.18, Math.min(1.28, view.pitch + (event.clientY - drag.y) * .008));
+    drag.x = event.clientX;
+    drag.y = event.clientY;
+    draw();
+  });
+  canvas.addEventListener('lostpointercapture', () => { drag = null; });
+  new ResizeObserver(draw).observe(canvas);
+  update([...origin]);
+</script>
+</body>
+</html>

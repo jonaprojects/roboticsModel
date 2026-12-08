@@ -1,5 +1,21 @@
 # EV3 forklift project
 
+For a local handoff, start with [local setup and regeneration](docs/LOCAL_SETUP.md) and [the engineering handoff](docs/ENGINEERING_HANDOFF.md). [AGENTS.md](AGENTS.md) maps the sources and verification steps for coding agents.
+
+## G1 gripper redesign (engineering draft)
+
+The [interactive 3D drive-base guide](design/drive_base/interactive.html) covers the same 24 steps as the printable guide, with a rotatable model and connection labels.
+
+The [G1 project parts page](design/drive_base/all-parts.html) separates the current drive-base build from the parts to set aside for the mast, lift, gripper, and sensors. It includes combined kit quantities and the current 8L axle shortfall.
+
+Start with the [illustrated drive-base instructions](design/drive_base/index.html) and [standalone drive-base CAD](design/drive_base/drive-base.mpd). The rolling chassis edition adds EV3 mounting spacers and retained caster cross shafts. Use its parts list when building the base. The full-robot draft below still shows the earlier chassis configuration.
+
+The new [interactive G1 model](design/gripper_g1/Gripper-G1.html) replaces the forks with motorized rubber-faced jaws for the team's estimated 1 cm cube. Lift and jaw opening have independent controls. It includes four motors and the specified NXTCam5/gyro/touch/ultrasonic configuration, with no color sensor.
+
+Read the [engineering review](design/gripper_g1/REVIEW.html) before construction. This is a 3D design draft: fixed lift-drive brackets, actual sensor/camera mounts, worm contact and physical holding behavior remain unresolved. The review distinguishes passed targeted checks from unresolved interfaces. The [LDraw model](design/gripper_g1/gripper-g1.mpd), [GLB model](design/gripper_g1/gripper-g1.glb), [modeled bill](design/gripper_g1/parts.csv) and [kit comparison](design/gripper_g1/inventory-check.csv) share one assembly definition. The public Pages demo below remains the earlier B0.1 version.
+
+## Earlier B0.1 fork version
+
 [Open the GitHub Pages demo](https://jonaprojects.github.io/robotics-forklift-initial-prototype/).
 
 The repository includes a static landing page and an automated Pages deployment on pushes to `main`. The workflow publishes a curated `_site` artifact containing the B0.1 viewer, guide, CAD, downloads and attribution. Run `python scripts/prepare_pages.py` locally to build it and check its relative links. To preview, run `python -m http.server 8000 --directory _site` and open `http://localhost:8000/`.
@@ -8,7 +24,7 @@ Pages uses the **GitHub Actions** publishing source (repository Settings > Pages
 
 The intended final deliverable is a LEGO-style instruction booklet for a small EV3 forklift with camera-assisted docking.
 
-The latest deliverable is **B0.1, a first physical build candidate**. It includes 329 physical LEGO pieces, sensor brackets and a lift-reference trigger, adjustable mechanical stops, a removable camera holder, wiring instructions and 21 assembly stages. All 80 recorded geometry checks pass. The camera identity, available kit inventory, actual switch travel, loaded stability and physical assembly still need lab confirmation.
+The preserved fork deliverable is **B0.1, a first physical build candidate**. It includes 329 physical LEGO pieces, sensor brackets and a lift-reference trigger, adjustable mechanical stops, a removable camera holder, wiring instructions and 21 assembly stages. All 80 recorded geometry checks pass. The camera identity, available kit inventory, actual switch travel, loaded stability and physical assembly still need lab confirmation.
 
 - [Read the B0.1 assembly guide](design/build_candidate/BUILD-GUIDE.html).
 - [Open the B0.1 step-by-step 3D viewer](design/build_candidate/EV3-Build-Candidate.html).

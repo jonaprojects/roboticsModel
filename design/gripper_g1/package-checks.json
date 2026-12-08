@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "archive": "EV3-Gripper-G1-Engineering-Draft.zip",
+  "bytes": 3156382,
+  "sha256": "971a75c9485cceffa205254ffdeb0d8af3b4e10e27dbf2c1be453d7d4b6f02fd",
+  "verified_files": 393,
+  "local_links_missing": [],
+  "unresolved_mpd_references": [],
+  "all_manifest_hashes_verified": true
+}

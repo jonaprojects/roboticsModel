@@ -1,0 +1,40 @@
+﻿design,required,core,expansion,authorized_extra,element_reference,description,status,shortfall
+2780,50,60,170,0,4121715,Technic Pin with Friction and Slots,PASS,0
+32062,4,10,22,0,4142865,Technic Axle  2 Notched,PASS,0
+32073,2,6,8,0,4211639,Technic Axle  5,PASS,0
+32278,9,6,13,0,4542578,Technic Beam 15,PASS,0
+32316,7,4,5,0,4211651,Technic Beam  5,PASS,0
+32523,8,18,2,0,4142822 / 4153718 / 4509376 / 4153707 / 6007973,Technic Beam  3,PASS,0
+32524,7,4,16,0,4495930,Technic Beam  7,PASS,0
+32525,4,4,6,0,4611705,Technic Beam 11,PASS,0
+32526,7,6,6,0,4585040 / 4211713,Technic Beam  3 x  5 Bent 90,PASS,0
+3647,1,4,0,0,4514559; expansion not needed,Technic Gear  8 Tooth,PASS,0
+3648,3,4,3,0,4514558,~Moved to 3648b,PASS,0
+3706,4,4,1,0,370626,Technic Axle  6,PASS,0
+3707,3,2,1,0,370726,Technic Axle  8,PASS,0
+3708,3,2,1,0,370826,Technic Axle 12,PASS,0
+3713,37,10,45,0,4211622,Technic Bush with Two Flanges,PASS,0
+3737,3,2,1,0,373726,Technic Axle 10,PASS,0
+40490,10,6,7,0,4211866,Technic Beam  9,PASS,0
+41897,2,2,2,0,6035364,Tyre 28/ 23 x 43 ZR Street,PASS,0
+4265c,25,10,16,0,4239601,~Moved to 32123,PASS,0
+44294,1,5,2,0,4211805,Technic Axle  7,PASS,0
+4519,2,0,12,0,4211815; core studded variant excluded,Technic Axle  3,PASS,0
+45590,2,4,0,0,4198367,Technic Axle Joiner Double Flexible,PASS,0
+4716,1,2,0,0,4211510 (verify actual worm variant),Technic Worm Gear 2L,PASS,0
+56908,2,2,2,0,4634091,Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes,PASS,0
+59443,1,6,4,0,4513174,Technic Axle Joiner Inline Smooth,PASS,0
+60483,4,4,6,0,6006140,Technic Beam  2 Liftarm,PASS,0
+60485,5,2,5,0,4535768,Technic Axle  9,PASS,0
+62462,4,4,2,0,4526985,Technic Pin Joiner Round with Slot,PASS,0
+64781,1,0,2,0,4540906,Technic Gear Rack  1 x 13 with Pegholes and Axleholes,PASS,0
+6536,12,8,4,0,4211775,Technic Cross Block 1 x 2 (Axle/Pin),PASS,0
+6558,23,30,33,0,4514553,Technic Pin Long with Friction and Slot,PASS,0
+92911,1,1,0,0,4610380,Technic Ball Joint  2.25 Diameter Socket,PASS,0
+95646,1,1,0,0,6009996,Electric Mindstorms EV3,PASS,0
+95648,1,2,0,0,6008472,Electric Mindstorms EV3 Touch Sensor,PASS,0
+95652,1,1,0,0,6008924,Electric Mindstorms EV3 Ultrasonic Sensor,PASS,0
+95658,2,2,0,0,6009430,Electric Mindstorms EV3 Large Motor,PASS,0
+99380,1,1,0,0,6008916,Electric Mindstorms EV3 Gyroscopic Sensor,PASS,0
+99455,2,1,0,1,6008577 + team extra motor,Electric Mindstorms EV3 Medium Motor,PASS,0
+99948,1,1,0,0,6023956,Technic Steel Ball 18mm for Ball Castor,PASS,0

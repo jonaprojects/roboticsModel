@@ -1,0 +1,9 @@
+# The G1 release manifests and browser checks hash the original bytes.
+design/gripper_g1/** -text
+design/drive_base/** -text
+design/cad/gripper_g1.py -text
+design/cad/audit_gripper_g1.py -text
+design/cad/gripper-template.html -text
+design/cad/review_gripper_g1.py -text
+design/cad/verify_gripper_g1.py -text
+design/cad/library/subset/** -text

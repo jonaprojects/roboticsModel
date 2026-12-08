@@ -1,0 +1,622 @@
+{
+  "revision": "G1",
+  "status": "ENGINEERING DRAFT - NOT CLEARED FOR PHYSICAL CONSTRUCTION",
+  "summary": {
+    "PASS": 52
+  },
+  "checks": [
+    {
+      "check": "Unique instance IDs",
+      "status": "PASS"
+    },
+    {
+      "check": "Four motors",
+      "status": "PASS"
+    },
+    {
+      "check": "Four specified inputs",
+      "status": "PASS"
+    },
+    {
+      "check": "No color sensor / no original forks",
+      "status": "PASS"
+    },
+    {
+      "check": "Proper rigid transforms",
+      "status": "PASS"
+    },
+    {
+      "check": "Modeled inventory quantities within listed allowances",
+      "status": "PASS",
+      "shortfalls": []
+    },
+    {
+      "check": "Lift output coaxial origin LIFT-OUTPUT",
+      "status": "PASS"
+    },
+    {
+      "check": "Lift output coaxial origin LIFT-OUTER-AXLE",
+      "status": "PASS"
+    },
+    {
+      "check": "Lift output coaxial origin LIFT-SHAFT-JOINER",
+      "status": "PASS"
+    },
+    {
+      "check": "Lift output coaxial origin LIFT-24T",
+      "status": "PASS"
+    },
+    {
+      "check": "Lift output coaxial origin LIFT-OUTER-BEARING--76",
+      "status": "PASS"
+    },
+    {
+      "check": "Lift output coaxial origin LIFT-OUTER-BEARING--96",
+      "status": "PASS"
+    },
+    {
+      "check": "Lift output bearing bore OUTPUT-BEARING--8",
+      "status": "PASS"
+    },
+    {
+      "check": "Lift output bearing bore OUTPUT-BEARING-8",
+      "status": "PASS"
+    },
+    {
+      "check": "Lift output bearing bore LIFT-OUTER-BEARING--76",
+      "status": "PASS"
+    },
+    {
+      "check": "Lift output bearing bore LIFT-OUTER-BEARING--96",
+      "status": "PASS"
+    },
+    {
+      "check": "Motor D flange Y pin",
+      "status": "PASS"
+    },
+    {
+      "check": "Motor D second flange pin",
+      "status": "PASS"
+    },
+    {
+      "check": "Registered source-hole alignment: DRIVE-L / RAIL-L[-8, 0, 28]",
+      "status": "PASS",
+      "connection": {
+        "a": "DRIVE-L",
+        "b": "RAIL-L",
+        "point": [
+          -8,
+          0,
+          28
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: DRIVE-L / RAIL-L[8, 0, 28]",
+      "status": "PASS",
+      "connection": {
+        "a": "DRIVE-L",
+        "b": "RAIL-L",
+        "point": [
+          8,
+          0,
+          28
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: TOWER-L--88 / BRICK-RAIL-L[-88, 0, 76]",
+      "status": "PASS",
+      "connection": {
+        "a": "TOWER-L--88",
+        "b": "BRICK-RAIL-L",
+        "point": [
+          -88,
+          0,
+          76
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: TOWER-L--48 / BRICK-RAIL-L[-48, 0, 76]",
+      "status": "PASS",
+      "connection": {
+        "a": "TOWER-L--48",
+        "b": "BRICK-RAIL-L",
+        "point": [
+          -48,
+          0,
+          76
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: DRIVE-R / RAIL-R[-8, 0, 28]",
+      "status": "PASS",
+      "connection": {
+        "a": "DRIVE-R",
+        "b": "RAIL-R",
+        "point": [
+          -8,
+          0,
+          28
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: DRIVE-R / RAIL-R[8, 0, 28]",
+      "status": "PASS",
+      "connection": {
+        "a": "DRIVE-R",
+        "b": "RAIL-R",
+        "point": [
+          8,
+          0,
+          28
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: TOWER-R--88 / BRICK-RAIL-R[-88, 0, 76]",
+      "status": "PASS",
+      "connection": {
+        "a": "TOWER-R--88",
+        "b": "BRICK-RAIL-R",
+        "point": [
+          -88,
+          0,
+          76
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: TOWER-R--48 / BRICK-RAIL-R[-48, 0, 76]",
+      "status": "PASS",
+      "connection": {
+        "a": "TOWER-R--48",
+        "b": "BRICK-RAIL-R",
+        "point": [
+          -48,
+          0,
+          76
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: GUIDE-ANCHOR-L-48 / MAST-L[104, 0, 52]",
+      "status": "PASS",
+      "connection": {
+        "a": "GUIDE-ANCHOR-L-48",
+        "b": "MAST-L",
+        "point": [
+          104,
+          0,
+          52
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: GUIDE-ANCHOR-L-112 / MAST-L[104, 0, 116]",
+      "status": "PASS",
+      "connection": {
+        "a": "GUIDE-ANCHOR-L-112",
+        "b": "MAST-L",
+        "point": [
+          104,
+          0,
+          116
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: SLIDER-L-64 / CARRIAGE-L[104, 0, 68]",
+      "status": "PASS",
+      "connection": {
+        "a": "SLIDER-L-64",
+        "b": "CARRIAGE-L",
+        "point": [
+          104,
+          0,
+          68
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: SLIDER-L-80 / CARRIAGE-L[104, 0, 84]",
+      "status": "PASS",
+      "connection": {
+        "a": "SLIDER-L-80",
+        "b": "CARRIAGE-L",
+        "point": [
+          104,
+          0,
+          84
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: GUIDE-ANCHOR-R-48 / MAST-R[104, 0, 52]",
+      "status": "PASS",
+      "connection": {
+        "a": "GUIDE-ANCHOR-R-48",
+        "b": "MAST-R",
+        "point": [
+          104,
+          0,
+          52
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: GUIDE-ANCHOR-R-112 / MAST-R[104, 0, 116]",
+      "status": "PASS",
+      "connection": {
+        "a": "GUIDE-ANCHOR-R-112",
+        "b": "MAST-R",
+        "point": [
+          104,
+          0,
+          116
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: SLIDER-R-64 / CARRIAGE-R[104, 0, 68]",
+      "status": "PASS",
+      "connection": {
+        "a": "SLIDER-R-64",
+        "b": "CARRIAGE-R",
+        "point": [
+          104,
+          0,
+          68
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: SLIDER-R-80 / CARRIAGE-R[104, 0, 84]",
+      "status": "PASS",
+      "connection": {
+        "a": "SLIDER-R-80",
+        "b": "CARRIAGE-R",
+        "point": [
+          104,
+          0,
+          84
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: RACK / RACK-CROSSBAR-32[100, 0, 36]",
+      "status": "PASS",
+      "connection": {
+        "a": "RACK",
+        "b": "RACK-CROSSBAR-32",
+        "point": [
+          100,
+          0,
+          36
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Registered source-hole alignment: RACK / RACK-CROSSBAR-128[100, 0, 132]",
+      "status": "PASS",
+      "connection": {
+        "a": "RACK",
+        "b": "RACK-CROSSBAR-128",
+        "point": [
+          100,
+          0,
+          132
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "kind": "pin axis"
+      }
+    },
+    {
+      "check": "Mast bridge axes L/76",
+      "status": "PASS"
+    },
+    {
+      "check": "Mast bridge axes L/92",
+      "status": "PASS"
+    },
+    {
+      "check": "Jaw pivot bearings L/40",
+      "status": "PASS"
+    },
+    {
+      "check": "Jaw pivot bearings L/48",
+      "status": "PASS"
+    },
+    {
+      "check": "Mast bridge axes R/76",
+      "status": "PASS"
+    },
+    {
+      "check": "Mast bridge axes R/92",
+      "status": "PASS"
+    },
+    {
+      "check": "Jaw pivot bearings R/40",
+      "status": "PASS"
+    },
+    {
+      "check": "Jaw pivot bearings R/48",
+      "status": "PASS"
+    },
+    {
+      "check": "24T jaw pitch-center distance",
+      "status": "PASS"
+    },
+    {
+      "check": "Nominal rubber gap equals 10 mm cube estimate",
+      "status": "PASS",
+      "gap_mm": 10.0,
+      "jaw_bias_degrees": 3.7499999999999996
+    },
+    {
+      "check": "Gripper opens beyond target cube",
+      "status": "PASS",
+      "open_gap_mm": 30.900213277175233
+    },
+    {
+      "check": "Guide stroke leaves 4 mm upper stop margin",
+      "status": "PASS",
+      "hard_stroke_mm": 24,
+      "normal_stroke_mm": 20
+    },
+    {
+      "check": "Consistent geometry across 63 independent lift/jaw combinations",
+      "status": "PASS",
+      "combinations": 63
+    },
+    {
+      "check": "Fixed sensors, chassis and lift drive do not move with jaws/carriage",
+      "status": "PASS"
+    },
+    {
+      "check": "Floor clearance over 18 boundary configurations",
+      "status": "PASS",
+      "intrusions": []
+    },
+    {
+      "check": "Gripper motor travels 20 mm on straight guide axis",
+      "status": "PASS",
+      "local_delta_mm": [
+        0.0,
+        0.0,
+        20.0
+      ]
+    }
+  ],
+  "physical_lego_pieces": 257,
+  "cube": {
+    "size_mm": [
+      10,
+      10,
+      10
+    ],
+    "mass_g": null,
+    "source": "User estimate: 1 cm cube"
+  },
+  "unresolved_interfaces": [
+    {
+      "id": "CARRIAGE-CROSS-72",
+      "reason": "Inner shaft retention requires physical review"
+    },
+    {
+      "id": "CARRIAGE-CROSS-88",
+      "reason": "Inner shaft retention requires physical review"
+    },
+    {
+      "id": "LIFT-OUTER-BEARING--96",
+      "reason": "Outboard bearing frame attachment pending"
+    },
+    {
+      "id": "LIFT-OUTER-BEARING--76",
+      "reason": "Outboard bearing frame attachment pending"
+    },
+    {
+      "id": "OUTPUT-BEARING--8",
+      "reason": "Bearing plate anchors to mast cross ties require closure"
+    },
+    {
+      "id": "OUTPUT-BEARING-8",
+      "reason": "Bearing plate anchors to mast cross ties require closure"
+    },
+    {
+      "id": "WORM-SUPPORT-64",
+      "reason": "Fixed support brace to mast pending"
+    },
+    {
+      "id": "WORM-SUPPORT-104",
+      "reason": "Fixed support brace to mast pending"
+    },
+    {
+      "id": "LIFT-MOTOR",
+      "reason": "Front flange bracket pending"
+    },
+    {
+      "id": "GYRO",
+      "reason": "Yaw-axis orientation modeled; rigid bracket closure pending"
+    },
+    {
+      "id": "ULTRASONIC",
+      "reason": "Front bracket and tiny-cube echo require validation"
+    },
+    {
+      "id": "TOUCH",
+      "reason": "Fixed bracket and real trip point pending"
+    },
+    {
+      "id": "CAMERA",
+      "reason": "NXTCam5 envelope only: 50x50x30 mm is an allowance, not manufacturer measurement"
+    }
+  ],
+  "source_sha256": "3161e16b5a2942c61898d687c153aa35e68269113d8c3199c59aebb3b5e1b3dc",
+  "verification_limits": [
+    "Matching hole axes do not prove insertion depth or stiffness.",
+    "Only registered joints are checked; unregistered brackets remain open.",
+    "Rack/worm tooth contact and load holding require further design validation.",
+    "Cross-bore sliders are a candidate guide, not tested linear bearings.",
+    "Inventory counts pool shape-equivalent colors and require checking the lab kit revisions; unmodeled bracket parts are not yet counted.",
+    "No load capacity, camera dimensions, ultrasound detection of a 10 mm cube or RobotC compatibility is physically verified."
+  ],
+  "structural_sections": {
+    "status": "REVIEW",
+    "external_clash_flags": [],
+    "worm_contact_flags": [
+      {
+        "pose": 0,
+        "a": "LIFT-24T",
+        "b": "WORM",
+        "area": 0.96,
+        "y": -84.0
+      },
+      {
+        "pose": 1,
+        "a": "LIFT-24T",
+        "b": "WORM",
+        "area": 1.12,
+        "y": -84.0
+      },
+      {
+        "pose": 2,
+        "a": "LIFT-24T",
+        "b": "WORM",
+        "area": 0.96,
+        "y": -84.0
+      }
+    ],
+    "grid_mm": 0.4,
+    "poses": "Low/closed, middle/zero-jaw-angle, high/open"
+  },
+  "browser_tests": [
+    {
+      "name": "open-low",
+      "status": "PASS",
+      "exitCode": 0,
+      "body": "<body data-render=\"ok\" data-lift=\"0\" data-jaw=\"8\" data-gl-error=\"0\">"
+    },
+    {
+      "name": "closed-high",
+      "status": "PASS",
+      "exitCode": 0,
+      "body": "<body data-render=\"ok\" data-lift=\"6\" data-jaw=\"0\" data-gl-error=\"0\">"
+    },
+    {
+      "name": "independent-mid",
+      "status": "PASS",
+      "exitCode": 0,
+      "body": "<body data-render=\"ok\" data-lift=\"3\" data-jaw=\"4\" data-gl-error=\"0\">"
+    }
+  ]
+}

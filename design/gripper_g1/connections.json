@@ -1,0 +1,272 @@
+[
+  {
+    "a": "DRIVE-L",
+    "b": "RAIL-L",
+    "point": [
+      -8,
+      0,
+      28
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "DRIVE-L",
+    "b": "RAIL-L",
+    "point": [
+      8,
+      0,
+      28
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "TOWER-L--88",
+    "b": "BRICK-RAIL-L",
+    "point": [
+      -88,
+      0,
+      76
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "TOWER-L--48",
+    "b": "BRICK-RAIL-L",
+    "point": [
+      -48,
+      0,
+      76
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "DRIVE-R",
+    "b": "RAIL-R",
+    "point": [
+      -8,
+      0,
+      28
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "DRIVE-R",
+    "b": "RAIL-R",
+    "point": [
+      8,
+      0,
+      28
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "TOWER-R--88",
+    "b": "BRICK-RAIL-R",
+    "point": [
+      -88,
+      0,
+      76
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "TOWER-R--48",
+    "b": "BRICK-RAIL-R",
+    "point": [
+      -48,
+      0,
+      76
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "GUIDE-ANCHOR-L-48",
+    "b": "MAST-L",
+    "point": [
+      104,
+      0,
+      52
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "GUIDE-ANCHOR-L-112",
+    "b": "MAST-L",
+    "point": [
+      104,
+      0,
+      116
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "SLIDER-L-64",
+    "b": "CARRIAGE-L",
+    "point": [
+      104,
+      0,
+      68
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "SLIDER-L-80",
+    "b": "CARRIAGE-L",
+    "point": [
+      104,
+      0,
+      84
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "GUIDE-ANCHOR-R-48",
+    "b": "MAST-R",
+    "point": [
+      104,
+      0,
+      52
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "GUIDE-ANCHOR-R-112",
+    "b": "MAST-R",
+    "point": [
+      104,
+      0,
+      116
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "SLIDER-R-64",
+    "b": "CARRIAGE-R",
+    "point": [
+      104,
+      0,
+      68
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "SLIDER-R-80",
+    "b": "CARRIAGE-R",
+    "point": [
+      104,
+      0,
+      84
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "RACK",
+    "b": "RACK-CROSSBAR-32",
+    "point": [
+      100,
+      0,
+      36
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "kind": "pin axis"
+  },
+  {
+    "a": "RACK",
+    "b": "RACK-CROSSBAR-128",
+    "point": [
+      100,
+      0,
+      132
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "kind": "pin axis"
+  }
+]

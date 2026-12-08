@@ -1,0 +1,28 @@
+{
+  "source_sha256": "3161e16b5a2942c61898d687c153aa35e68269113d8c3199c59aebb3b5e1b3dc",
+  "grid_mm": 0.4,
+  "poses": 3,
+  "issues": [
+    {
+      "pose": 0,
+      "a": "LIFT-24T",
+      "b": "WORM",
+      "area": 0.96,
+      "y": -84.0
+    },
+    {
+      "pose": 1,
+      "a": "LIFT-24T",
+      "b": "WORM",
+      "area": 1.12,
+      "y": -84.0
+    },
+    {
+      "pose": 2,
+      "a": "LIFT-24T",
+      "b": "WORM",
+      "area": 0.96,
+      "y": -84.0
+    }
+  ]
+}

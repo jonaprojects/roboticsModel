@@ -1,0 +1,41 @@
+﻿LDraw design,Part,Drive base now,Later modules,Total,Reference allowance incl. authorized motor,Shortfall,Mast and chassis bridge,Guide rails and carriage,Lift transmission,Gripper frame and jaws,EV3 sensors
+2780,Black 2L friction pin,12,40,52,230,0,12,12,0,16,0
+32062,Technic Axle  2 Notched,0,4,4,32,0,0,0,0,4,0
+32073,5L cross axle,6,2,8,14,0,0,0,0,2,0
+32278,15-hole beam,4,5,9,19,0,4,1,0,0,0
+32316,Technic Beam  5,0,7,7,9,0,0,1,4,2,0
+32523,Technic Beam  3,0,8,8,20,0,4,0,0,4,0
+32524,Technic Beam  7,0,7,7,20,0,0,4,0,3,0
+32525,Technic Beam 11,0,4,4,10,0,4,0,0,0,0
+32526,Bent 3 × 5 beam,4,3,7,12,0,0,0,0,3,0
+3647,Technic Gear  8 Tooth,0,1,1,4,0,0,0,1,0,0
+3648,24-tooth spur gear (3648b),0,3,3,7,0,0,0,1,2,0
+3706,Technic Axle  6,0,4,4,5,0,0,0,0,4,0
+3707,8L cross axle,2,3,5,3,2,2,0,1,0,0
+3708,Technic Axle 12,0,1,1,3,0,0,0,1,0,0
+3713,Full bush,22,31,53,55,0,12,4,4,11,0
+3737,Technic Axle 10,0,3,3,3,0,0,2,0,1,0
+40490,9-hole beam,4,6,10,13,0,0,2,0,4,0
+41897,56 mm tire,2,0,2,4,0,0,0,0,0,0
+4265c,Half bush (32123),4,21,25,26,0,4,2,1,14,0
+44294,Technic Axle  7,0,1,1,7,0,0,0,1,0,0
+4519,Technic Axle  3,0,2,2,12,0,0,2,0,0,0
+45590,Flexible rubber axle joiner,0,2,2,4,0,0,0,0,2,0
+4716,2L single-start worm gear,0,1,1,2,0,0,0,1,0,0
+56908,Wheel rim,2,0,2,4,0,0,0,0,0,0
+59443,Red 2L axle joiner,4,1,5,10,0,0,0,1,0,0
+60483,Technic Beam  2 Liftarm,0,4,4,10,0,0,0,2,2,0
+60485,9L cross axle,2,3,5,7,0,2,0,0,1,0
+62462,Technic Pin Joiner Round with Slot,0,4,4,6,0,4,0,0,0,0
+64781,Technic Gear Rack  1 x 13 with Pegholes and Axleholes,0,1,1,2,0,0,0,1,0,0
+6536,Technic Cross Block 1 x 2 (Axle/Pin),0,12,12,12,0,0,10,0,2,0
+6558,Blue 3L friction pin,6,11,17,63,0,4,4,2,1,0
+92911,Caster socket,1,0,1,1,0,0,0,0,0,0
+95646,EV3 brick,1,0,1,1,0,0,0,0,0,0
+95648,Electric Mindstorms EV3 Touch Sensor,0,1,1,2,0,0,0,0,0,1
+95652,Electric Mindstorms EV3 Ultrasonic Sensor,0,1,1,1,0,0,0,0,0,1
+95658,EV3 large motor,2,0,2,2,0,0,0,0,0,0
+99380,Electric Mindstorms EV3 Gyroscopic Sensor,0,1,1,1,0,0,0,0,0,1
+99455,Electric Mindstorms EV3 Medium Motor,0,2,2,2,0,0,0,1,1,0
+99773,Thin 3 × 5 triangle,4,0,4,9,0,0,0,0,0,0
+99948,Steel caster ball,1,0,1,1,0,0,0,0,0,0

@@ -1,0 +1,129 @@
+[
+  {
+    "check": "L brick and shim at x=-128",
+    "status": "PASS"
+  },
+  {
+    "check": "L brick and shim at x=-64",
+    "status": "PASS"
+  },
+  {
+    "check": "L motor flange at x=-8",
+    "status": "PASS"
+  },
+  {
+    "check": "L motor flange at x=8",
+    "status": "PASS"
+  },
+  {
+    "check": "L upright interfaces x=-88",
+    "status": "PASS"
+  },
+  {
+    "check": "L upright interfaces x=-48",
+    "status": "PASS"
+  },
+  {
+    "check": "L caster mounting x=-88",
+    "status": "PASS"
+  },
+  {
+    "check": "L caster mounting x=-72",
+    "status": "PASS"
+  },
+  {
+    "check": "L brace axle holes align",
+    "status": "PASS"
+  },
+  {
+    "check": "L caster shaft -88 joiner insertion",
+    "status": "PASS"
+  },
+  {
+    "check": "L caster shaft -72 joiner insertion",
+    "status": "PASS"
+  },
+  {
+    "check": "R brick and shim at x=-128",
+    "status": "PASS"
+  },
+  {
+    "check": "R brick and shim at x=-64",
+    "status": "PASS"
+  },
+  {
+    "check": "R motor flange at x=-8",
+    "status": "PASS"
+  },
+  {
+    "check": "R motor flange at x=8",
+    "status": "PASS"
+  },
+  {
+    "check": "R upright interfaces x=-88",
+    "status": "PASS"
+  },
+  {
+    "check": "R upright interfaces x=-48",
+    "status": "PASS"
+  },
+  {
+    "check": "R caster mounting x=-88",
+    "status": "PASS"
+  },
+  {
+    "check": "R caster mounting x=-72",
+    "status": "PASS"
+  },
+  {
+    "check": "R brace axle holes align",
+    "status": "PASS"
+  },
+  {
+    "check": "R caster shaft -88 joiner insertion",
+    "status": "PASS"
+  },
+  {
+    "check": "R caster shaft -72 joiner insertion",
+    "status": "PASS"
+  },
+  {
+    "check": "TIRE-L floor contact",
+    "status": "PASS",
+    "minimum_z_mm": 0.00603117256687824
+  },
+  {
+    "check": "TIRE-R floor contact",
+    "status": "PASS",
+    "minimum_z_mm": 0.00603117256687824
+  },
+  {
+    "check": "CASTER-BALL floor contact",
+    "status": "PASS",
+    "minimum_z_mm": 0.0019578727010554076
+  },
+  {
+    "check": "L tire swept-cylinder clearance",
+    "status": "PASS",
+    "candidates": []
+  },
+  {
+    "check": "R tire swept-cylinder clearance",
+    "status": "PASS",
+    "candidates": []
+  },
+  {
+    "check": "Sampled structural clearance (0.30 mm grid)",
+    "status": "PASS",
+    "flags": []
+  },
+  {
+    "check": "Each part appears in one instruction step",
+    "status": "PASS"
+  },
+  {
+    "check": "Standalone base within reference kit quantities",
+    "status": "PASS",
+    "shortages": {}
+  }
+]

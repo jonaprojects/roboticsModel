@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "nodes": 259,
+  "geometry_variants": 45,
+  "units": "meters",
+  "up_axis": "Y",
+  "bytes": 13465472,
+  "all_buffer_ranges_valid": true,
+  "part_ids_match_assembly": true
+}

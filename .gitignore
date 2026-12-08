@@ -9,6 +9,7 @@ guide-*-dom.txt
 guide-*-err.txt
 checks-guide-section.html
 _site/
+.venv/
 .env
 .env.*
 !.env.example

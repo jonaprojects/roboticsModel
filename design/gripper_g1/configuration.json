@@ -1,0 +1,30 @@
+{
+  "cube": {
+    "width_mm": 10,
+    "depth_mm": 10,
+    "height_mm": 10,
+    "mass_g": null,
+    "measurement_status": "User estimate"
+  },
+  "lift": {
+    "normal_travel_mm": 20,
+    "hard_travel_mm": 24,
+    "transmission": "single-start 4716 worm / 24T / 8T rack pinion",
+    "reduction": 24,
+    "power_off_holding": "UNVERIFIED - no no-drop claim"
+  },
+  "gripper": {
+    "closed_angle_deg": -9.990230897306771,
+    "open_angle_deg": 20
+  },
+  "ports": {
+    "A": "lift",
+    "B": "left drive",
+    "C": "right drive",
+    "D": "gripper",
+    "S1": "NXTCam5",
+    "S2": "gyro",
+    "S3": "touch",
+    "S4": "ultrasonic"
+  }
+}
