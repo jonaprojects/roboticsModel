@@ -1,6 +1,6 @@
 """Render the integrated G1 CSV as a self-contained, printable parts catalog."""
 from base64 import b64decode, b64encode
-from collections import Counter
+from collections import Counter, defaultdict
 import csv
 from html import escape
 from io import BytesIO
@@ -9,6 +9,9 @@ from PIL import Image
 
 from continuation_model import OUT
 from make_interactive_drive_base import THUMB_WIDTH, THUMB_HEIGHT, scaled_thumbnail
+
+COLOR_NAMES = {0: 'Black', 1: 'Blue', 4: 'Red', 7: 'Light gray', 14: 'Yellow',
+               15: 'White', 71: 'Light bluish gray', 72: 'Dark bluish gray'}
 
 
 def image_for(part, name):
@@ -33,7 +36,12 @@ def make_inventory():
         trays = columns[columns.index('Already in base') + 1:columns.index('All trays')]
         rows = list(reader)
     parts = json.loads((OUT / 'assembly.json').read_text(encoding='utf-8'))
-    by_design = {p['file'].removesuffix('.dat'): p for p in parts}
+    by_design = defaultdict(dict)
+    color_counts = Counter()
+    for p in parts:
+        design = p['file'].removesuffix('.dat')
+        by_design[design][p['color']] = p
+        color_counts[design, p['color']] += 1
     modeled = Counter(p['file'].removesuffix('.dat') for p in parts if not p.get('external') and not p.get('fixture'))
     required = Counter({r['Design']: int(r['Robot total']) for r in rows if int(r['Robot total'])})
     assert required == modeled
@@ -46,13 +54,17 @@ def make_inventory():
         assert int(row['Kit left']) == int(row['Kit + approved extra']) - total
         if not total:
             continue
-        image, dimensions = image_for(by_design[design], name)
+        profiles = []
+        for color, part in sorted(by_design[design].items()):
+            label = COLOR_NAMES.get(color, f'LDraw color {color}')
+            image, dimensions = image_for(part, f'{label} {name}')
+            profiles.append(f'<div class="variant">{image}<small>{color_counts[design, color]} × {label}</small></div>')
         allocation = ''.join(f'<li>{escape(tray)} · {row[tray]}</li>' for tray in trays if int(row[tray]))
         cards.append(f'''<article class="part">
 <div class="metadata"><h2>{escape(name)}</h2><p><code>{escape(design)}</code> · {dimensions} mm</p>
 <p><strong>{total} total</strong> · {base} in base · {later} for later · {row['Kit left']} left in reference kits</p>
 {'<details><summary>Later trays</summary><ul>' + allocation + '</ul></details>' if allocation else ''}</div>
-<div class="profile">{image}</div></article>''')
+<div class="profile">{''.join(profiles)}</div></article>''')
 
     camera = next(p for p in parts if p['id'] == 'CAMERA')
     photo, camera_size = image_for(camera, 'Modeled Mindsensors NXTCam-v5')
@@ -69,6 +81,7 @@ h1{{font-size:clamp(28px,5vw,44px);margin:12px 0}}h2{{margin:0;font-size:17px}}p
 header,.part,.hardware{{background:white;padding:14px 18px;border:1px solid #d7e4ec;border-radius:10px;margin-bottom:10px}}
 .part{{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}}
 .metadata{{flex:1 1 250px}}.profile{{overflow:auto;max-width:100%;padding:4px;line-height:0}}.profile img{{display:block;max-width:none}}
+.variant{{margin:4px 0 10px}}.variant small{{display:block;line-height:1.4;margin-top:5px}}
 .ruler{{width:50mm;height:4mm;border:1px solid #18354b;border-top:0;margin:8px 0}}
 summary{{color:#076e92;cursor:pointer}}details ul{{margin:3px 0}}code{{font-size:13px}}
 @media(max-width:550px){{main{{padding:12px}}}}
@@ -78,6 +91,7 @@ summary{{color:#076e92;cursor:pointer}}details ul{{margin:3px 0}}code{{font-size
 <h1>G1 parts catalog</h1>
 <p><strong>{base_count} in the drive base · {total_count-base_count} for later · {total_count} LEGO pieces total</strong></p>
 <p>Each picture is an orthographic CAD view at the same scale. Dimensions list the longest, middle, and shortest extents in millimeters.</p>
+<p>Color quantities match the CAD model. The kit inventory totals pool interchangeable colors of the same design.</p>
 <p>For a physical size check, print at 100% or Actual Size. The bar below should measure 50 mm. On-screen size depends on your display and zoom.</p>
 <div class="ruler" aria-hidden="true"></div><span>50 mm</span></header>
 {''.join(cards)}

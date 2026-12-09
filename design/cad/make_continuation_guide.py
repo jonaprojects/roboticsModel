@@ -11,7 +11,7 @@ from publish_integrated_g1 import publish
 from nxtcam_v5 import make_camera
 from continuation_steps import GUIDES, sequence
 from make_continuation_3d import ASSETS, scenes, write_viewer
-from make_continuation_inventory import make_inventory
+from make_continuation_inventory import COLOR_NAMES, make_inventory
 from verify_continuation import verify
 from ldraw_geometry import metadata
 from make_drive_base_guide import draw
@@ -40,8 +40,12 @@ def main():
     def order(c):return sorted(c,key=lambda k:names[k].casefold())
     trays={g:bom(n for step in steps for n in step['ids']) for g,steps in chapters.items()}
     now=bom(base); total=bom(p); available={k:int(r['Reference allowance incl. authorized motor']) for k,r in stock.items()}
-    def pick(c):
-        return '<ul class="tray">'+''.join(f'<li><img alt="" src="drawings/part-{k}.png"><b>{c[k]} ×</b> {h(names[k])} <code>{k}</code></li>' for k in order(c))+'</ul>'
+    def pick(ids):
+        variants=Counter((p[n]['file'][:-4],p[n]['color']) for n in ids if not p[n].get('external'))
+        return '<ul class="tray">'+''.join(
+            f'<li><img alt="" src="drawings/{part_picture[k,color]}"><b>{count} ×</b> {h(names[k])} <code>{k}</code>'
+            f' <small>{h(COLOR_NAMES.get(color,f"LDraw color {color}"))}</small></li>'
+            for (k,color),count in sorted(variants.items(),key=lambda entry:(names[entry[0][0]].casefold(),entry[0][1])))+'</ul>'
     write('placements.json',json.dumps(list(p.values()),indent=1))
     write('steps.json',json.dumps(chapters,indent=1))
     diagrams=scenes(p,chapters)
@@ -58,10 +62,19 @@ def main():
             draw([p[n] for n in ids],set(),drawings/name,view,marks)
             files.append(f'drawings/{name}')
     files.extend(publish(p))
-    for k in sorted(sum(trays.values(),Counter())):
-        n=next(n for n,q in p.items() if q['file']==k+'.dat')
-        path=drawings/f'part-{k}.png'
-        draw([p[n]],set(),path,(28,-54))
+    needed={(p[n]['file'][:-4],p[n]['color']) for steps in chapters.values()
+            for step in steps for n in step['ids'] if not p[n].get('external')}
+    variants={}
+    for part in p.values():
+        key=(part['file'][:-4],part['color'])
+        if key in needed:
+            variants.setdefault(key,part)
+    part_picture={}
+    for (k,color),part in sorted(variants.items()):
+        filename=f'part-{k}-{color}.png' if f'part-{k}.png' in part_picture.values() else f'part-{k}.png'
+        part_picture[k,color]=filename
+        path=drawings/filename
+        draw([part],set(),path,(28,-54))
         with Image.open(path) as im:
             im=im.convert('RGB')
             box=ImageChops.difference(im,Image.new('RGB',im.size,im.getpixel((0,0)))).getbbox()
@@ -89,7 +102,7 @@ def main():
                 cumulative='<details><summary>See the module so far</summary>'+fig(over,title,'Parts shown together in their modeled colors.')+'</details>'
             actions=''.join('<li>'+h(x)+'</li>' for x in s['actions'])
             articles.append(f'<article id="step-{i}"><div class="kicker">{h(s["status"])}</div><h2><span class="stepnum">{i:02}</span>{h(s["title"])}</h2>'+
-                            ('<h3>Pick from this tray</h3>'+pick(c) if c else '<p><b>No new LEGO pieces.</b></p>')+external+image+f'<ol>{actions}</ol><p class="{("hold" if s["status"]=="Final assembly" else "check")}"><b>Check before continuing.</b> {h(s["check"])}</p>'+cumulative+'</article>')
+                            ('<h3>Pick from this tray</h3>'+pick(s['ids']) if c else '<p><b>No new LEGO pieces.</b></p>')+external+image+f'<ol>{actions}</ol><p class="{("hold" if s["status"]=="Final assembly" else "check")}"><b>Check before continuing.</b> {h(s["check"])}</p>'+cumulative+'</article>')
         prev=GUIDES[idx-2] if idx>1 else None; nxt=GUIDES[idx] if idx<len(GUIDES) else None
         nav=link('index.html','All guides')+' · '+link('model.html','3D robot')
         extras={

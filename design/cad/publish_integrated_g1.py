@@ -45,7 +45,7 @@ def publish(p):
             assert list(pose)==list(p)
             row.append([[*np.asarray(q['rotation']).ravel().round(7),*np.asarray(q['position']).round(6)] for q in pose.values()])
         grid.append(row)
-    data=dict(parts=pp,grid=grid,geometries=geoms,palette={str(k):rgb(k).tolist() for k in [0,1,4,7,14,15,71,72]},
+    data=dict(parts=pp,grid=grid,geometries=geoms,palette={str(k):rgb(k).tolist() for k in sorted({q['color'] for q in pp})},
               close=degrees(CLOSE),stroke=20,crank=[round(degrees(angle(h)),1) for h in np.linspace(0,20,7)])
     source=(CAD/'integrated-viewer.html').read_text(encoding='utf-8')
     (OUT/'model.html').write_bytes(source.replace('__DATA__',json.dumps(data,separators=(',',':'))).encode())

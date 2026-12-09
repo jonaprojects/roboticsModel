@@ -2543,7 +2543,7 @@
  {
   "id": "MAST-BRIDGE-HALF-L-76",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    104.0,
    62.0,
@@ -2717,7 +2717,7 @@
  {
   "id": "MAST-BRIDGE-HALF-L-92",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    104.0,
    62.0,
@@ -3210,7 +3210,7 @@
  {
   "id": "MAST-BRIDGE-HALF-R-76",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    104.0,
    -62.0,
@@ -3384,7 +3384,7 @@
  {
   "id": "MAST-BRIDGE-HALF-R-92",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    104.0,
    -62.0,
@@ -4776,7 +4776,7 @@
  {
   "id": "GRIP-L-RETAINER-L-112-46",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    120.0,
    46.0,
@@ -4863,7 +4863,7 @@
  {
   "id": "GRIP-L-RETAINER-L-128-2",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    136.0,
    2.0,
@@ -4892,7 +4892,7 @@
  {
   "id": "GRIP-L-RETAINER-L-128-46",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    136.0,
    46.0,
@@ -5153,7 +5153,7 @@
  {
   "id": "GRIP-CROSSBLOCK-HALF-L-34",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    160.0,
    24.0,
@@ -5182,7 +5182,7 @@
  {
   "id": "GRIP-CROSSBLOCK-HALF-L-70",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    160.0,
    24.0,
@@ -5472,7 +5472,7 @@
  {
   "id": "GRIP-L-RETAINER-R-112-46",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    120.0,
    -46.0,
@@ -5559,7 +5559,7 @@
  {
   "id": "GRIP-L-RETAINER-R-128-2",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    136.0,
    -2.0,
@@ -5588,7 +5588,7 @@
  {
   "id": "GRIP-L-RETAINER-R-128-46",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    136.0,
    -46.0,
@@ -5820,7 +5820,7 @@
  {
   "id": "GRIP-CROSSBLOCK-HALF-R-34",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    160.0,
    -24.0,
@@ -5849,7 +5849,7 @@
  {
   "id": "GRIP-CROSSBLOCK-HALF-R-70",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    160.0,
    -24.0,
@@ -6093,7 +6093,7 @@
  {
   "id": "JAW-LOWER-RETAINER-L",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    160.0,
    16.0,
@@ -6402,7 +6402,7 @@
  {
   "id": "JAW-LOWER-RETAINER-R",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    160.0,
    -8.0,
@@ -9472,7 +9472,7 @@
  {
   "id": "CAM-CAP--38",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    200.0,
    -38.0,
@@ -9500,7 +9500,7 @@
  {
   "id": "CAM-CAP-54",
   "file": "4265c.dat",
-  "color": 71,
+  "color": 14,
   "position": [
    200.0,
    54.0,

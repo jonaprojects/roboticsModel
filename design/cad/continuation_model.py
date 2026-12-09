@@ -128,5 +128,10 @@ def model():
     p['ULTRASONIC']['provisional'] = 'Bracket geometry modeled; confirm view, cable and actual target return'
     from integrated_g1 import fit
     fit(p,stock)
+    # Use the same half-bush color as the released drive base.
+    half_bush_color, = {p[n]['color'] for n in base if p[n]['file']=='4265c.dat'}
+    for q in p.values():
+        if q['file']=='4265c.dat':
+            q['color']=half_bush_color
     assert {q['file'][:-4] for q in p.values() if not q.get('external')} <= set(stock)
     return p, set(base), stock

@@ -16,6 +16,8 @@ The camera mount locks a 3–4–5 triangle to a keyed shaft. A 7-hole plate acc
 
 Use A for lift, B/C for left/right drive and D for jaws. Use S1 for camera, S2 for gyro, S3 for lower limit and S4 for ultrasonic. The [assembly and startup sequence](../design/continuation/combine.html) covers cabling, safe limits and staged tests. No powered holding, grip, payload, stability, battery fit or actual sensing performance has been demonstrated on hardware.
 
+The continuation model uses yellow half bushes throughout. The parts catalog shows the modeled color quantities, and step thumbnails show the colors used in that step.
+
 ## Engineering evidence
 
 [Targeted checks](../design/continuation/checks.json) cover stock, selected joins, 41 crank positions, five sampled lift heights and floor clearance. They do not establish insertion access or strength. The viewer uses a 7 × 9 state grid. Camera shape is project-authored. LEGO meshes retain their original headers in the MPD. Lead routes are described in the instructions. The wiring, batteries and test cube are outside the part count.

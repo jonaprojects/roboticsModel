@@ -311,12 +311,12 @@
     "gripper_g1/assembly.json": "157b475dace92ac9816895226f26536b7d8f07838cdb201620cfadd165afe86c",
     "cad/library/subset/parts/mindsensors-nxtcam-v5.dat": "42a6fab73beb655737cf30fa00d888a590cf00bb637e0748b4ef9657560161db"
   },
-  "placement_sha256": "dd82ad9b7cc4469716945974867c0820d718aa5ace03320623bcf62bda1a444f",
+  "placement_sha256": "95b05a419c08251b1dfbab8984ebe96610af158a7c7fed8b24679317afe5d899",
   "export_sha256": {
-    "assembly.json": "9f198b5a510a5a531ffcf70ab0b68affd83ce61261a0b01dfc4c2f909fdb9cd3",
-    "model.html": "b5a240b52a119ee46ce186f0a7b6a3205edc38d302913817f5f98e8b28f84068",
-    "gripper-g1.glb": "98256cf0db69a6866740e5d0d1d509e3d6cc425ef5756bf1cc7df1671837b612",
-    "gripper-g1.mpd": "0fe92f8252d2178e982ef6a9e794da1bb0335ec00809492842e3419a8bee1800",
+    "assembly.json": "dd00c5ee6abc6a220d8b3edface67c53bebe87465f89acc19aad2a5b05ba801b",
+    "model.html": "ae691f66a0ce4f668119453d73c34c1fa77f67a073045f5bf7b787da66d29693",
+    "gripper-g1.glb": "226f50152797959a6a6e556fcf345da0f612209d165321ff5e539188bd9d941b",
+    "gripper-g1.mpd": "1e0388bd28547af73275f14ae9f34429701f03def9c6cf5824103ed4c252ac42",
     "steps.json": "3050cc13523f82b034c4989f842e7e3e6e576b03aaf4e4fbb2b686fd3ad212a5",
     "parts.csv": "df12b8eb18ec50f023d7f35c573d18448aff65c6084d3d592e651dc04941de57"
   }
