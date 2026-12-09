@@ -7,7 +7,7 @@ import hashlib,json,os,subprocess,time,urllib.request,base64
 import websocket
 archive=DESIGN/'EV3-G1-Continuation-Guide.zip'
 chrome=os.environ.get('CHROME',r'C:\Program Files\Google\Chrome\Application\chrome.exe')
-evidence={'viewports': [390,1280], 'height':850, 'pages':[], 'WebGL':[]}
+evidence={'viewports': [390,1280], 'height':850, 'pages':[], 'WebGL':[], 'build_diagrams':[]}
 with TemporaryDirectory(prefix='g1-pages-') as tmp:
  root=Path(tmp)
  extracted=root/'guide'
@@ -35,6 +35,12 @@ with TemporaryDirectory(prefix='g1-pages-') as tmp:
      assert 'error' not in res,res
      return res.get('result',{})
   def ev(s):return call('Runtime.evaluate',{'expression':s,'returnByValue':True})['result'].get('value')
+  def wait_for(expression):
+   for _ in range(150):
+    result=ev(expression)
+    if result:return result
+    time.sleep(.04)
+   raise AssertionError(expression)
   call('Page.enable')
   evidence['browser']=call('Browser.getVersion')['product']
   for width in evidence['viewports']:
@@ -67,6 +73,44 @@ with TemporaryDirectory(prefix='g1-pages-') as tmp:
      after=ev('[yaw,distance]')
      assert after[0]<before[0] and after[1]<before[1]
      assert ev("document.body.dataset.glError")=='0'
+    diagrams=ev("[...document.querySelectorAll('figure[data-diagram]')].map(f=>f.dataset.diagram)")
+    if diagrams:
+     wait_for("document.querySelector('.step-viewer canvas')?.dataset.diagram")
+     assert ev("document.querySelector('figure[data-diagram]').classList.contains('diagram-open')")
+     for position, name in enumerate(diagrams):
+      figure=f"document.querySelectorAll('figure[data-diagram]')[{position}]"
+      if position:
+       ev(figure+".querySelector('button').click()")
+      wait_for(figure+""".querySelector('canvas')?.dataset.diagram === """+json.dumps(name))
+      state=ev("({..."+figure+".querySelector('canvas').dataset})")
+      assert int(state['parts'])==ev(f"continuationSteps.diagrams[{json.dumps(name)}][0].length"), state
+      assert state['glError']=='0' and ev("document.querySelectorAll('.step-viewer canvas').length")==1, state
+      assert ev("document.documentElement.scrollWidth<=innerWidth"), (page,width,name)
+      labels=ev(figure+""".querySelectorAll('svg text').length""")
+      assert labels==ev(f"continuationSteps.diagrams[{json.dumps(name)}][3].length"), (page,width,name,labels)
+      evidence['build_diagrams'].append(dict(width=width,page=page.name,diagram=name,parts=int(state['parts']),callouts=labels))
+     if page.name=='mast.html':
+      ev("document.querySelector('.step-viewer canvas').focus()")
+      before=ev("({...document.querySelector('.step-viewer canvas').dataset})")
+      for key in ['ArrowLeft','+']:
+       call('Input.dispatchKeyEvent',dict(type='keyDown',key=key))
+       call('Input.dispatchKeyEvent',dict(type='keyUp',key=key))
+      wait_for("Number(document.querySelector('.step-viewer canvas').dataset.zoom)>1")
+      after=ev("({...document.querySelector('.step-viewer canvas').dataset})")
+      assert float(after['yaw'])>float(before['yaw']), (before,after)
+      ev("document.querySelector('[data-reset]').click()")
+      wait_for("document.querySelector('.step-viewer canvas').dataset.zoom==='1'")
+      ev("document.querySelector('.diagram-open>button').click()")
+      assert ev("!document.querySelector('.step-viewer') && !document.querySelector('.diagram-open')")
+      ev("document.querySelector('[data-diagram=mast-1]>button').click()")
+      wait_for("document.querySelector('.step-viewer canvas')?.dataset.diagram==='mast-1'")
+      ev("document.querySelector('.step-viewer input').click()")
+      wait_for("!document.querySelector('.step-viewer svg text')")
+      ev("document.querySelector('.step-viewer input').click()")
+      wait_for("document.querySelector('.step-viewer svg text')?.textContent")
+      ev("document.querySelector('.step-viewer canvas').scrollIntoView({block:'center'})")
+      snap=call('Page.captureScreenshot',{'format':'png'})
+      (Path(gettempdir())/f'g1-build-step-{width}.png').write_bytes(base64.b64decode(snap['data']))
     evidence['pages'].append(dict(width=width,page=page.name))
     print(width,page.name,'OK')
  finally:
@@ -75,7 +119,7 @@ with TemporaryDirectory(prefix='g1-pages-') as tmp:
   try:proc.wait(timeout=10)
   except subprocess.TimeoutExpired:proc.terminate();proc.wait()
 
-evidence['passed']=['Offline ZIP content','All images loaded','Local anchor targets','No horizontal overflow','Lift and jaw positions','Module isolation and reset','Keyboard orbit and zoom','WebGL error checks']
-(OUT/'browser-checks.json').write_text(json.dumps(evidence,indent=2),encoding='utf-8')
+evidence['passed']=['Offline ZIP content','All images loaded','Local anchor targets','No horizontal overflow','Lift and jaw positions','Module isolation and reset','Keyboard orbit and zoom','All build diagrams and callouts','Build diagram reset and drawing fallback','WebGL error checks']
+(OUT/'browser-checks.json').write_bytes(json.dumps(evidence,indent=2).encode('utf-8'))
 package(names+['browser-checks.json'])
 print('Browser evidence saved and ZIP verified.')

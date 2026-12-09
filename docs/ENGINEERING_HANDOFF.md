@@ -8,7 +8,7 @@ The guide assumes the modeled flat battery-lid configuration. Check your physica
 
 ## Integrated G1 build
 
-Start with the [eight continuation guides](../design/continuation/index.html), [integrated viewer](../design/continuation/model.html) and [tray ledger](../design/continuation/parts.csv). The 83 pieces in the shared base and 246 more LEGO pieces are counted once. The 329-piece build fits one 45544 core kit, one 45560 expansion kit and the agreed additional medium motor. Colors are pooled by design. Bring the Mindsensors NXTCam-v5, eight EV3 leads (the core reference lists seven), battery setup and measured test cube separately.
+Start with the [eight continuation guides](../design/continuation/index.html), [integrated viewer](../design/continuation/model.html) and [illustrated parts catalog](../design/continuation/parts.html). The 83 pieces in the shared base and 246 more LEGO pieces are counted once. The 329-piece build fits one 45544 core kit, one 45560 expansion kit and the agreed additional medium motor. Colors are pooled by design. Bring the Mindsensors NXTCam-v5, eight EV3 leads (the core reference lists seven), battery setup and measured test cube separately.
 
 A fixed medium motor turns a 16 mm crank through approximately 77.6° on the forward branch. A 64 mm link drives a centered cross axle between the moving beams. The upper drive axle stays above the 12L guides. The stationary blocks grip the guides. The moving blocks run on round bores. Do not reuse the old rack, worm, crossed shaft or its bearings. There is no self-locking reduction. A powered-off motor may let the carriage fall.
 

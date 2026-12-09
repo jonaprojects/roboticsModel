@@ -43,6 +43,10 @@
     },
     {
       "width": 390,
+      "page": "parts.html"
+    },
+    {
+      "width": 390,
       "page": "sensors.html"
     },
     {
@@ -80,6 +84,10 @@
     {
       "width": 1280,
       "page": "model.html"
+    },
+    {
+      "width": 1280,
+      "page": "parts.html"
     },
     {
       "width": 1280,
@@ -158,12 +166,616 @@
       "glError": "0"
     }
   ],
+  "build_diagrams": [
+    {
+      "width": 390,
+      "page": "camera.html",
+      "diagram": "camera-1",
+      "parts": 8,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "camera.html",
+      "diagram": "camera-2",
+      "parts": 14,
+      "callouts": 3
+    },
+    {
+      "width": 390,
+      "page": "camera.html",
+      "diagram": "camera-2-so-far",
+      "parts": 20,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "camera.html",
+      "diagram": "camera-3",
+      "parts": 8,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "camera.html",
+      "diagram": "camera-3-so-far",
+      "parts": 27,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "camera.html",
+      "diagram": "camera-4",
+      "parts": 12,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "camera.html",
+      "diagram": "camera-4-so-far",
+      "parts": 35,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "camera.html",
+      "diagram": "camera-5",
+      "parts": 11,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "camera.html",
+      "diagram": "camera-5-so-far",
+      "parts": 42,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "carriage.html",
+      "diagram": "carriage-1",
+      "parts": 18,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "carriage.html",
+      "diagram": "carriage-2",
+      "parts": 14,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "carriage.html",
+      "diagram": "carriage-2-so-far",
+      "parts": 32,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "carriage.html",
+      "diagram": "carriage-3",
+      "parts": 8,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "carriage.html",
+      "diagram": "carriage-3-so-far",
+      "parts": 38,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "carriage.html",
+      "diagram": "carriage-4",
+      "parts": 19,
+      "callouts": 1
+    },
+    {
+      "width": 390,
+      "page": "carriage.html",
+      "diagram": "carriage-4-so-far",
+      "parts": 44,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "combine.html",
+      "diagram": "combine-1",
+      "parts": 10,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "combine.html",
+      "diagram": "combine-2",
+      "parts": 14,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "combine.html",
+      "diagram": "layout",
+      "parts": 330,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "frame.html",
+      "diagram": "frame-1",
+      "parts": 24,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "frame.html",
+      "diagram": "frame-2",
+      "parts": 17,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "frame.html",
+      "diagram": "frame-2-so-far",
+      "parts": 37,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "frame.html",
+      "diagram": "frame-3",
+      "parts": 17,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "frame.html",
+      "diagram": "frame-3-so-far",
+      "parts": 52,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "diagram": "layout",
+      "parts": 330,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "jaws.html",
+      "diagram": "jaws-1",
+      "parts": 12,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "jaws.html",
+      "diagram": "jaws-2",
+      "parts": 16,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "jaws.html",
+      "diagram": "jaws-2-so-far",
+      "parts": 71,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "jaws.html",
+      "diagram": "jaws-3",
+      "parts": 9,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "jaws.html",
+      "diagram": "jaws-3-so-far",
+      "parts": 76,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "lift.html",
+      "diagram": "lift-1",
+      "parts": 7,
+      "callouts": 3
+    },
+    {
+      "width": 390,
+      "page": "lift.html",
+      "diagram": "lift-2",
+      "parts": 3,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "lift.html",
+      "diagram": "lift-2-so-far",
+      "parts": 14,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "lift.html",
+      "diagram": "lift-3",
+      "parts": 11,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "lift.html",
+      "diagram": "lift-3-so-far",
+      "parts": 18,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "mast.html",
+      "diagram": "mast-1",
+      "parts": 16,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "mast.html",
+      "diagram": "mast-2",
+      "parts": 10,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "mast.html",
+      "diagram": "mast-2-so-far",
+      "parts": 22,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "mast.html",
+      "diagram": "mast-3",
+      "parts": 26,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "mast.html",
+      "diagram": "mast-3-so-far",
+      "parts": 44,
+      "callouts": 0
+    },
+    {
+      "width": 390,
+      "page": "sensors.html",
+      "diagram": "sensors-1",
+      "parts": 8,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "sensors.html",
+      "diagram": "sensors-2",
+      "parts": 7,
+      "callouts": 2
+    },
+    {
+      "width": 390,
+      "page": "sensors.html",
+      "diagram": "sensors-3",
+      "parts": 14,
+      "callouts": 3
+    },
+    {
+      "width": 1280,
+      "page": "camera.html",
+      "diagram": "camera-1",
+      "parts": 8,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "camera.html",
+      "diagram": "camera-2",
+      "parts": 14,
+      "callouts": 3
+    },
+    {
+      "width": 1280,
+      "page": "camera.html",
+      "diagram": "camera-2-so-far",
+      "parts": 20,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "camera.html",
+      "diagram": "camera-3",
+      "parts": 8,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "camera.html",
+      "diagram": "camera-3-so-far",
+      "parts": 27,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "camera.html",
+      "diagram": "camera-4",
+      "parts": 12,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "camera.html",
+      "diagram": "camera-4-so-far",
+      "parts": 35,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "camera.html",
+      "diagram": "camera-5",
+      "parts": 11,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "camera.html",
+      "diagram": "camera-5-so-far",
+      "parts": 42,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "carriage.html",
+      "diagram": "carriage-1",
+      "parts": 18,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "carriage.html",
+      "diagram": "carriage-2",
+      "parts": 14,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "carriage.html",
+      "diagram": "carriage-2-so-far",
+      "parts": 32,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "carriage.html",
+      "diagram": "carriage-3",
+      "parts": 8,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "carriage.html",
+      "diagram": "carriage-3-so-far",
+      "parts": 38,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "carriage.html",
+      "diagram": "carriage-4",
+      "parts": 19,
+      "callouts": 1
+    },
+    {
+      "width": 1280,
+      "page": "carriage.html",
+      "diagram": "carriage-4-so-far",
+      "parts": 44,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "combine.html",
+      "diagram": "combine-1",
+      "parts": 10,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "combine.html",
+      "diagram": "combine-2",
+      "parts": 14,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "combine.html",
+      "diagram": "layout",
+      "parts": 330,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "frame.html",
+      "diagram": "frame-1",
+      "parts": 24,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "frame.html",
+      "diagram": "frame-2",
+      "parts": 17,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "frame.html",
+      "diagram": "frame-2-so-far",
+      "parts": 37,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "frame.html",
+      "diagram": "frame-3",
+      "parts": 17,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "frame.html",
+      "diagram": "frame-3-so-far",
+      "parts": 52,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "index.html",
+      "diagram": "layout",
+      "parts": 330,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "jaws.html",
+      "diagram": "jaws-1",
+      "parts": 12,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "jaws.html",
+      "diagram": "jaws-2",
+      "parts": 16,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "jaws.html",
+      "diagram": "jaws-2-so-far",
+      "parts": 71,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "jaws.html",
+      "diagram": "jaws-3",
+      "parts": 9,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "jaws.html",
+      "diagram": "jaws-3-so-far",
+      "parts": 76,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "lift.html",
+      "diagram": "lift-1",
+      "parts": 7,
+      "callouts": 3
+    },
+    {
+      "width": 1280,
+      "page": "lift.html",
+      "diagram": "lift-2",
+      "parts": 3,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "lift.html",
+      "diagram": "lift-2-so-far",
+      "parts": 14,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "lift.html",
+      "diagram": "lift-3",
+      "parts": 11,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "lift.html",
+      "diagram": "lift-3-so-far",
+      "parts": 18,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "mast.html",
+      "diagram": "mast-1",
+      "parts": 16,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "mast.html",
+      "diagram": "mast-2",
+      "parts": 10,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "mast.html",
+      "diagram": "mast-2-so-far",
+      "parts": 22,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "mast.html",
+      "diagram": "mast-3",
+      "parts": 26,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "mast.html",
+      "diagram": "mast-3-so-far",
+      "parts": 44,
+      "callouts": 0
+    },
+    {
+      "width": 1280,
+      "page": "sensors.html",
+      "diagram": "sensors-1",
+      "parts": 8,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "sensors.html",
+      "diagram": "sensors-2",
+      "parts": 7,
+      "callouts": 2
+    },
+    {
+      "width": 1280,
+      "page": "sensors.html",
+      "diagram": "sensors-3",
+      "parts": 14,
+      "callouts": 3
+    }
+  ],
   "sha256": {
     "assembly.json": "9f198b5a510a5a531ffcf70ab0b68affd83ce61261a0b01dfc4c2f909fdb9cd3",
-    "camera.html": "a59fe3020b05b22be5fe6a620925374f032ebe364a6ed11fbd1fd645ed12913e",
-    "carriage.html": "f3abb002d2910c0ade6f90ab581fc229cb06529ff2d4040dbe64fc907c0bc66d",
+    "camera.html": "0c03ae2fa2f02fa56b2058c86650c31951533db6ae577242514eab06d09fb57a",
+    "carriage.html": "c75c5bd8c6fbad0eb581f66cb1c7625df79ae955b3da16b1c66a27511bf7df1c",
     "checks.json": "f3148a1881c1164b69e3d4fea9383187f3c5e9fc6d89229f4c60e34d6f7cf6ae",
-    "combine.html": "81553aaded229bd26bb02730b0d0d01d2d4e8d2d6ebc3b5e8111a45731f5af13",
+    "combine.html": "395d267fe3d0387e73551058d49388b06f91981f6c464386aa22dc0d5ebdba14",
     "credits.txt": "48541ca7e7535976e1ee10975178f05318fa21d8b853c67d94efb595881c881e",
     "drawings/camera-1.png": "9196b58d93c9f80ccc568a11795ccab0b9c70b719b79962d066459f648e4a0a2",
     "drawings/camera-2-so-far.png": "67d291abd6110122e1ff6735a43ec5e3c36708b1df32aa66f6de63c6bed9f5d4",
@@ -238,19 +850,22 @@
     "drawings/sensors-2.png": "b8a816d1120c46df951d4ef9a52b968e64443ac56a0892a5f51cb7151a9f3c18",
     "drawings/sensors-3.png": "ea482dd7116170825123c24e623afd358f9ad329b60cb4249a98007a05c7be9b",
     "export-checks.json": "66dd04a261a2ececc300800fdac974212b6d039ac87e9b07113a545beb4f5457",
-    "frame.html": "457235d718239cc4cb90950dbba4843deb5f45affb5c64dbc8b88c9de116ed98",
+    "frame.html": "7efc6153d19c0a98835783dee0ce185998ade64a042068eedc96c219c646c4ea",
     "gripper-g1.glb": "98256cf0db69a6866740e5d0d1d509e3d6cc425ef5756bf1cc7df1671837b612",
     "gripper-g1.ldr": "7597bbb8a8177ab7648ee031fd59387d74e39ac9e011c8c582747143c98fe7c2",
     "gripper-g1.mpd": "0fe92f8252d2178e982ef6a9e794da1bb0335ec00809492842e3419a8bee1800",
-    "guide.css": "e8e87b7be98dbdb21d1fdba4b118555a3c8a0b590893bcb8e3d0013ffa9630de",
-    "index.html": "51f222d8a704ec289cacf5145118ef1dd36d9ec52042ae3e764a755f5db02397",
-    "jaws.html": "b655f4d565f38b8358cc04179b3ca1577f604305626dcf7c0963eb6b6aa64e7d",
-    "lift.html": "42a44582e69b314e48c0ebda1307d808c263021b7b6bb35951e6ad8df5f2d017",
-    "mast.html": "4ec2ddf7b0cb1d972484390eeebb1f42d8b79fcc6e97dd47a18d8c9ba18bdc52",
+    "guide.css": "8b5abd6afee72cf9b559898f82c37bff86a4a6fa4a74b976dda1bc681cb524bb",
+    "index.html": "ca7982a0fefe2e988d07ecc6f976f5d9ee8a2ecc1f7bd0c0b2f68f7c24b9d118",
+    "jaws.html": "6a97fb6699225ccc800b2da0d9f6d3ffd56acdae274b027b4591822199c8a708",
+    "lift.html": "6d0a4a0e695a4555756c4aecaef60c3c9d2f1c6433a8406c8136a2de4b8dcb18",
+    "mast.html": "4b86e35172500d90e3d90958c0932ecdfdfa19f0dbed00bec817621cccce20dc",
     "model.html": "b5a240b52a119ee46ce186f0a7b6a3205edc38d302913817f5f98e8b28f84068",
     "parts.csv": "df12b8eb18ec50f023d7f35c573d18448aff65c6084d3d592e651dc04941de57",
+    "parts.html": "e99f82c131a79aca4a39d8eb42fa2fd652a00ec87b096cdf8edd36367102e1ae",
     "placements.json": "dd82ad9b7cc4469716945974867c0820d718aa5ace03320623bcf62bda1a444f",
-    "sensors.html": "b29e2927806a677f07c5e3ff44875bc56006e4cc0436e455fe36c730dc295e01",
+    "sensors.html": "b6685cf279e76c27301ef082932b19b6b0033ac741544cda8681fb0c6f76e427",
+    "step-meshes.js": "c5b0fdb653e79aed5ce6ea1950049b72a3605eb2de720ea5443d5aecb384fd22",
+    "step-viewer.js": "1eb9d1c7c8e9ce084eb677c67061ba3a275c0a947b91367dd8f0e2ad62afd988",
     "steps.json": "3050cc13523f82b034c4989f842e7e3e6e576b03aaf4e4fbb2b686fd3ad212a5"
   },
   "browser": "Chrome/158.0.8127.108",
@@ -262,6 +877,8 @@
     "Lift and jaw positions",
     "Module isolation and reset",
     "Keyboard orbit and zoom",
+    "All build diagrams and callouts",
+    "Build diagram reset and drawing fallback",
     "WebGL error checks"
   ]
 }

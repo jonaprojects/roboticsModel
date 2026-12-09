@@ -19,8 +19,8 @@ files = [
 continuation = 'design/continuation/'
 files += [continuation + name for name in (
     'index.html', 'mast.html', 'carriage.html', 'frame.html', 'jaws.html',
-    'lift.html', 'sensors.html', 'combine.html', 'guide.css', 'parts.csv',
-    'checks.json', 'credits.txt', 'camera.html', 'model.html', 'gripper-g1.mpd',
+    'lift.html', 'sensors.html', 'combine.html', 'guide.css', 'parts.csv', 'parts.html',
+    'checks.json', 'credits.txt', 'camera.html', 'model.html', 'step-meshes.js', 'step-viewer.js', 'gripper-g1.mpd',
     'gripper-g1.glb', 'assembly.json', 'steps.json', 'export-checks.json',
 )]
 if (ROOT / continuation / 'browser-checks.json').is_file():

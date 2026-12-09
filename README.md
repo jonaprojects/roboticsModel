@@ -6,7 +6,7 @@ Build the EV3 G1 gripper robot around the released rolling base. The [integrated
 
 - [Drive base](design/drive_base/interactive.html) · [Printable guide](design/drive_base/index.html) · [Base ZIP](design/EV3-G1-Drive-Base-Guide.zip)
 - [Continue from the finished base](design/continuation/index.html) · [Camera mount](design/continuation/camera.html) · [Final assembly and wiring](design/continuation/combine.html)
-- [Offline instructions and model](design/EV3-G1-Continuation-Guide.zip) · [Inventory](design/continuation/parts.csv) · [LDraw](design/continuation/gripper-g1.mpd) · [GLB](design/continuation/gripper-g1.glb) · [Checks](design/continuation/checks.json)
+- [Offline instructions and model](design/EV3-G1-Continuation-Guide.zip) · [Inventory](design/continuation/parts.html) · [LDraw](design/continuation/gripper-g1.mpd) · [GLB](design/continuation/gripper-g1.glb) · [Checks](design/continuation/checks.json)
 
 The 83-piece base plus 246 additional pieces fit the reference kits and approved extra motor. Bring the camera, battery, eight EV3 leads and test cube separately. Confirm the modeled camera fit before inserting axles. This crank can back-drive. Support the carriage whenever power is off. No physical load rating has been established.
 

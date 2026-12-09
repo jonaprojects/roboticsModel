@@ -2,7 +2,6 @@
 import csv
 import hashlib
 import json
-import shutil
 import zipfile
 from PIL import Image, ImageChops
 from collections import Counter
@@ -11,6 +10,8 @@ from continuation_model import model, CAD, DESIGN, OUT
 from publish_integrated_g1 import publish
 from nxtcam_v5 import make_camera
 from continuation_steps import GUIDES, sequence
+from make_continuation_3d import ASSETS, scenes, write_viewer
+from make_continuation_inventory import make_inventory
 from verify_continuation import verify
 from ldraw_geometry import metadata
 from make_drive_base_guide import draw
@@ -22,11 +23,12 @@ def write(name,s):
     (OUT/name).write_bytes(s.encode('utf-8'))
 def table(headers, rows):
     return '<div class="scroll"><table><thead><tr>'+''.join(f'<th>{h(str(s))}</th>' for s in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{h(str(v))}</td>' for v in row)+'</tr>' for row in rows)+'</tbody></table></div>'
+VIEWER_SCRIPTS='<script defer src="step-meshes.js"></script><script defer src="step-viewer.js"></script>'
 def page(title,body):
-    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+h(title)+' · EV3 G1</title><link rel="stylesheet" href="guide.css"></head><body><main>'+body+'</main></body></html>'
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+h(title)+' · EV3 G1</title><link rel="stylesheet" href="guide.css">'+VIEWER_SCRIPTS+'</head><body><main>'+body+'</main></body></html>'
 def link(url,title):return f'<a href="{url}">{h(title)}</a>'
 def fig(file,alt,caption):
-    return f'<figure><img src="drawings/{file}.png" alt="{h(alt)}"><figcaption>{h(caption)}</figcaption></figure>'
+    return f'<figure data-diagram="{file}"><img src="drawings/{file}.png" alt="{h(alt)}"><figcaption>{h(caption)}</figcaption></figure>'
 def main():
     make_camera()
     p,base,stock=model(); chapters=sequence(p)
@@ -39,15 +41,16 @@ def main():
     now=bom(base); total=bom(p); available={k:int(r['Reference allowance incl. authorized motor']) for k,r in stock.items()}
     def pick(c):
         return '<ul class="tray">'+''.join(f'<li><img alt="" src="drawings/part-{k}.png"><b>{c[k]} ×</b> {h(names[k])} <code>{k}</code></li>' for k in order(c))+'</ul>'
-    accepted=list(p)
     write('placements.json',json.dumps(list(p.values()),indent=1))
     write('steps.json',json.dumps(chapters,indent=1))
-    def picture(file,ids,fresh,view,marks=()):
-        draw([p[n] for n in dict.fromkeys(ids)],set(fresh),drawings/(file+'.png'),view,marks)
-    picture('layout',accepted,[],(20,-58))
-    shutil.copyfile(CAD/'continuation.css',OUT/'guide.css')
+    diagrams=scenes(p,chapters)
+    write_viewer(p,diagrams)
+    for file,(ids,fresh,view,marks) in diagrams.items():
+        draw([p[n] for n in ids],set(fresh),drawings/(file+'.png'),view,marks)
+    write('guide.css',(CAD/'continuation.css').read_text(encoding='utf-8'))
     left={k:available[k]-now[k] for k in stock}
-    files=['index.html','guide.css','placements.json','steps.json','parts.csv','checks.json','credits.txt','drawings/layout.png']
+    files=['index.html','guide.css','placements.json','steps.json','parts.csv','checks.json','credits.txt',*ASSETS]
+    files.extend(f'drawings/{name}.png' for name in diagrams)
     files.extend(publish(p))
     for k in sorted(sum(trays.values(),Counter())):
         n=next(n for n,q in p.items() if q['file']==k+'.dat')
@@ -59,7 +62,7 @@ def main():
             im=im.crop(box); im.thumbnail((180,108),Image.Resampling.LANCZOS); im.save(path)
         files.append('drawings/'+path.name)
     for idx,(slug,title,summary) in enumerate(GUIDES,1):
-        steps=chapters[slug]; toc=[]; articles=[]; prior=[]
+        steps=chapters[slug]; toc=[]; articles=[]
         tray=trays[slug]
         stock_table=table(['Part','Design','Pick','Left after this tray'],[(names[k],k,tray[k],left[k]-tray[k]) for k in order(tray)])
         for i,s in enumerate(steps,1):
@@ -69,17 +72,14 @@ def main():
                 left[k]-=n
                 assert left[k]>=0,(slug,i,k)
             toc.append('<li>'+link(f'#step-{i}',s['title'])+'</li>')
-            file=f'{slug}-{i}'; ids=s['context']+s['ids']
-            if ids:
-                picture(file,ids,s['ids'],s['view'],s['marks']);files.append('drawings/'+file+'.png')
+            file=f'{slug}-{i}'
+            if file in diagrams:
                 image=fig(file,s['title'],('Blue highlights this step’s pieces. Pale parts show where they fit.' if s['ids'] else 'Use the numbered holes as reference.'))
             elif slug=='combine': image=fig('layout','Assembled G1 robot','The crank, guide rods, moving jaw motor and camera mount are in their installed positions.')
             else:image=''
-            prior.extend(s['ids']); cumulative=''
-            if s['ids'] and slug not in ('sensors','combine') and i>1:
-                over=f'{slug}-{i}-so-far'
-                extra={'carriage':['MAST-L','MAST-R'],'jaws':[n for v in chapters['frame'] for n in v['ids']],'lift':['MAST-L','LIFT-LINK','LIFT-CROSS','CARRIAGE-L','CARRIAGE-R'],'camera':['MAST-L','MAST-R']}.get(slug,[])
-                picture(over,prior+extra,[],(22,-62));files.append('drawings/'+over+'.png')
+            cumulative=''
+            over=f'{file}-so-far'
+            if over in diagrams:
                 cumulative='<details><summary>See the module so far</summary>'+fig(over,title,'Parts shown together in their modeled colors.')+'</details>'
             actions=''.join('<li>'+h(x)+'</li>' for x in s['actions'])
             articles.append(f'<article id="step-{i}"><div class="kicker">{h(s["status"])}</div><h2><span class="stepnum">{i:02}</span>{h(s["title"])}</h2>'+
@@ -92,7 +92,7 @@ def main():
             'camera':'<p class="hold"><a href="model.html?module=Mindsensors%20NXTCam-v5">Inspect the camera in 3D</a> · <a href="model.html?module=09%20Camera%20mount">See its assembled mount</a></p><p><b>Check your camera first.</b> The <a href="https://mindsensors.com/pdfs/NXTCam5-User-Guide.pdf">Mindsensors guide</a> shows the board and connection. The 32 mm horizontal pitch, 8 mm vertical pitch, 5.1 mm bores and 12 mm housing depth in this model are estimates. Compare the lower mounting holes with a 7-hole beam. Leave the axles out if the fit differs.</p><p>Use the camera to acquire the cube ahead of the jaws. The bracket aims down about 37° and may lose sight of the cube at close range. Check the actual view at driving and pickup distances.</p>',
             'jaws':'<p>Bring motor lead D and your measured test cube. Keep the motor off during assembly.</p>',
             'combine':'<p class="hold"><b>Start unloaded.</b> Hold the frame while joining it to the mast. Keep separate support under the carriage when power is off.</p>'}.get(slug,'')
-        body='<nav>'+nav+' · '+link('parts.csv','Kit ledger (CSV)')+'</nav>'+f'<header><div class="kicker">EV3 G1 / Guide {idx:02} of {len(GUIDES):02}</div><h1>{h(title)}</h1><p>{h(summary)}</p>{extras}<p>The wheel end is the front. Find left and right by looking from the caster toward the wheels. Count the first hole as 1.</p>'+f'<details><summary>Gather this tray · {sum(tray.values())} pieces</summary><p>Remaining stock assumes you have reserved the preceding trays.</p>{stock_table}</details><ol class="toc">{"".join(toc)}</ol></header>'+''.join(articles)
+        body='<nav>'+nav+' · '+link('parts.html','Parts catalog')+'</nav>'+f'<header><div class="kicker">EV3 G1 / Guide {idx:02} of {len(GUIDES):02}</div><h1>{h(title)}</h1><p>{h(summary)}</p>{extras}<p>The wheel end is the front. Find left and right by looking from the caster toward the wheels. Count the first hole as 1.</p>'+f'<details><summary>Gather this tray · {sum(tray.values())} pieces</summary><p>Remaining stock assumes you have reserved the preceding trays.</p>{stock_table}</details><ol class="toc">{"".join(toc)}</ol></header>'+''.join(articles)
         if slug=='combine':
             ports=table(['Port','Device','Job','Check'],PORTS)
             body+=(CAD/'continuation_wiring.html').read_text(encoding='utf-8').replace('__PORTS__',ports)
@@ -117,6 +117,8 @@ def main():
     chapter_list='<ol class="chapters">'+''.join(f'<li>{link(g+".html",name)}<small>{sum(trays[g].values())} pieces · {h(desc)}</small></li>' for g,name,desc in GUIDES)+'</ol>'
     home=(CAD/'continuation_home.html').read_text(encoding='utf-8').replace('__CHAPTERS__',chapter_list).replace('__LAYOUT__',fig('layout','Integrated robot with the angled NXTCam-v5','The finished layout on the released 83-piece drive base. The lens looks down the approach to the jaws.')).replace('__LATER__',str(sum(total.values())-len(base))).replace('__TOTAL__',str(sum(total.values())))
     write('index.html',page('After the drive base',home))
+    make_inventory()
+    files.append('parts.html')
     (OUT/'browser-checks.json').unlink(missing_ok=True)
     package(files)
     print(f'{sum(total.values())} LEGO pieces + camera; {len(checks["passed_checks"])} targeted checks; {len(files)} offline files.')
