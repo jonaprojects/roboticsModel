@@ -786,7 +786,19 @@
     {
       "page": "camera.html",
       "width": 390,
+      "diagram": "camera-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "camera.html",
+      "width": 390,
       "diagram": "camera-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "camera.html",
+      "width": 390,
+      "diagram": "camera-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -798,7 +810,19 @@
     {
       "page": "camera.html",
       "width": 390,
+      "diagram": "camera-4-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "camera.html",
+      "width": 390,
       "diagram": "camera-5",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "camera.html",
+      "width": 390,
+      "diagram": "camera-5-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -816,13 +840,31 @@
     {
       "page": "carriage.html",
       "width": 390,
+      "diagram": "carriage-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "carriage.html",
+      "width": 390,
       "diagram": "carriage-3",
       "canvas_pixels_changed": true
     },
     {
       "page": "carriage.html",
       "width": 390,
+      "diagram": "carriage-3-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "carriage.html",
+      "width": 390,
       "diagram": "carriage-4",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "carriage.html",
+      "width": 390,
+      "diagram": "carriage-4-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -852,7 +894,19 @@
     {
       "page": "frame.html",
       "width": 390,
+      "diagram": "frame-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "frame.html",
+      "width": 390,
       "diagram": "frame-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "frame.html",
+      "width": 390,
+      "diagram": "frame-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -870,7 +924,19 @@
     {
       "page": "jaws.html",
       "width": 390,
+      "diagram": "jaws-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "jaws.html",
+      "width": 390,
       "diagram": "jaws-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "jaws.html",
+      "width": 390,
+      "diagram": "jaws-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -888,7 +954,19 @@
     {
       "page": "lift.html",
       "width": 390,
+      "diagram": "lift-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "lift.html",
+      "width": 390,
       "diagram": "lift-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "lift.html",
+      "width": 390,
+      "diagram": "lift-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -906,7 +984,19 @@
     {
       "page": "mast.html",
       "width": 390,
+      "diagram": "mast-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "mast.html",
+      "width": 390,
       "diagram": "mast-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "mast.html",
+      "width": 390,
+      "diagram": "mast-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -942,7 +1032,19 @@
     {
       "page": "camera.html",
       "width": 1280,
+      "diagram": "camera-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "camera.html",
+      "width": 1280,
       "diagram": "camera-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "camera.html",
+      "width": 1280,
+      "diagram": "camera-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -954,7 +1056,19 @@
     {
       "page": "camera.html",
       "width": 1280,
+      "diagram": "camera-4-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "camera.html",
+      "width": 1280,
       "diagram": "camera-5",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "camera.html",
+      "width": 1280,
+      "diagram": "camera-5-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -972,13 +1086,31 @@
     {
       "page": "carriage.html",
       "width": 1280,
+      "diagram": "carriage-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "carriage.html",
+      "width": 1280,
       "diagram": "carriage-3",
       "canvas_pixels_changed": true
     },
     {
       "page": "carriage.html",
       "width": 1280,
+      "diagram": "carriage-3-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "carriage.html",
+      "width": 1280,
       "diagram": "carriage-4",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "carriage.html",
+      "width": 1280,
+      "diagram": "carriage-4-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -1008,7 +1140,19 @@
     {
       "page": "frame.html",
       "width": 1280,
+      "diagram": "frame-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "frame.html",
+      "width": 1280,
       "diagram": "frame-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "frame.html",
+      "width": 1280,
+      "diagram": "frame-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -1026,7 +1170,19 @@
     {
       "page": "jaws.html",
       "width": 1280,
+      "diagram": "jaws-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "jaws.html",
+      "width": 1280,
       "diagram": "jaws-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "jaws.html",
+      "width": 1280,
+      "diagram": "jaws-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -1044,7 +1200,19 @@
     {
       "page": "lift.html",
       "width": 1280,
+      "diagram": "lift-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "lift.html",
+      "width": 1280,
       "diagram": "lift-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "lift.html",
+      "width": 1280,
+      "diagram": "lift-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -1062,7 +1230,19 @@
     {
       "page": "mast.html",
       "width": 1280,
+      "diagram": "mast-2-so-far",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "mast.html",
+      "width": 1280,
       "diagram": "mast-3",
+      "canvas_pixels_changed": true
+    },
+    {
+      "page": "mast.html",
+      "width": 1280,
+      "diagram": "mast-3-so-far",
       "canvas_pixels_changed": true
     },
     {
@@ -1086,35 +1266,42 @@
   ],
   "sha256": {
     "assembly.json": "dd00c5ee6abc6a220d8b3edface67c53bebe87465f89acc19aad2a5b05ba801b",
-    "camera.html": "1b1eba3d7cf7d07f7af4be688b42d246c9cb04bf0b81e725f9559a858cde4de5",
-    "carriage.html": "b5e81bd075dda0a9c725311e148ba0635740726c875eceb30034b52e7eb4c703",
+    "camera.html": "02701c8d8aa332aac241f12f7adf36be40121404956a671d1340c2996e5bc82c",
+    "carriage.html": "d96c43e0e91be8f9585a609028db1b36d46bd9243e5a09196c8790864e98fc4e",
     "checks.json": "f2994ce8ffc5d67c34b60e0f43d3bde7587b74867bf788977a61e05088a11a7f",
     "combine.html": "2aa9d6663902867422b0caf3b761209899f41cb401eea78c6d7f383531481e8e",
     "credits.txt": "48541ca7e7535976e1ee10975178f05318fa21d8b853c67d94efb595881c881e",
     "drawings/camera-1-original.png": "28b13eec9e25ec7c773f8d9eb5ee2cf5c9c9cf1f4a87ddbeb89b67ea58800aa0",
     "drawings/camera-1.png": "9196b58d93c9f80ccc568a11795ccab0b9c70b719b79962d066459f648e4a0a2",
     "drawings/camera-2-original.png": "e689bb9382e4c9b1400f0660ed16e4a188ebc3ea263ea1d375c079a1f8b571b8",
-    "drawings/camera-2-so-far.png": "67d291abd6110122e1ff6735a43ec5e3c36708b1df32aa66f6de63c6bed9f5d4",
+    "drawings/camera-2-so-far-original.png": "67d291abd6110122e1ff6735a43ec5e3c36708b1df32aa66f6de63c6bed9f5d4",
+    "drawings/camera-2-so-far.png": "5513ad648289c3e08afa4b7abca1e38a1c9ad2c203b72b10d81d6b3a6da9b4a0",
     "drawings/camera-2.png": "2ae62999fff4b67408bc5ae595397aac7f4456710f57f1558a29213012c34633",
     "drawings/camera-3-original.png": "0ca083746f3b67069e3363eb87a94fe513f3ae83dddd8ab560d24b689ef5ed3d",
-    "drawings/camera-3-so-far.png": "f02af13aaa09bbdb79355de567cb4540f12c29cb1a134e87072da1e0eeec9b73",
+    "drawings/camera-3-so-far-original.png": "f02af13aaa09bbdb79355de567cb4540f12c29cb1a134e87072da1e0eeec9b73",
+    "drawings/camera-3-so-far.png": "8424740dad668080a0df937bc5f3e70acba89531de8934212a7e3d66f8d0ce43",
     "drawings/camera-3.png": "3bd59fa8935012ba71b22046ba2dfa96f75472c4cd39237f1c312abb1bcc236d",
     "drawings/camera-4-original.png": "155909983b64165331ef0a2a7009769a92fb3dd37e6c10b49390b8d49f2669bf",
-    "drawings/camera-4-so-far.png": "1bcffbca40ff33de113ce21a799d200f7c1ffd2fb21b2e7e6efb812025c4e710",
+    "drawings/camera-4-so-far-original.png": "1bcffbca40ff33de113ce21a799d200f7c1ffd2fb21b2e7e6efb812025c4e710",
+    "drawings/camera-4-so-far.png": "9a289fb5c15b067dabc1d9bc54cf39cbdb815cb2dee4ca855886209acddcc858",
     "drawings/camera-4.png": "49833c61fc14b114712b219e13213acda8b9b8079713d56e022308965da1a579",
     "drawings/camera-5-original.png": "926c2c078592e5adb8dd7d99410fc93fa5fcf86069253636452419acec44e99c",
-    "drawings/camera-5-so-far.png": "10124699a640b68dc86235fcfff64d5e80bf6086e8e97c2f07b05d1783e5af9e",
+    "drawings/camera-5-so-far-original.png": "10124699a640b68dc86235fcfff64d5e80bf6086e8e97c2f07b05d1783e5af9e",
+    "drawings/camera-5-so-far.png": "91da20569a368dc5681524cc8fa47290d8d20cf8e13230984433d1353d96346c",
     "drawings/camera-5.png": "72a920a00f318344f1477ea09e11cc099ccea8ee5d9e860786254d98065172bb",
     "drawings/carriage-1-original.png": "03b545bb23fcc4644b6ffea769effbcbb28f3286e5051c92c6beb68c6d5de713",
     "drawings/carriage-1.png": "1d8b5cde2f2f21c65dd7e5040951aa5d89794fed96bd30f653e63b871032a04c",
     "drawings/carriage-2-original.png": "7ba78cb674ad80051af898697259d70e039871bcc83fe6f83e5d796f3e19c5f6",
-    "drawings/carriage-2-so-far.png": "514bf7c01302ffc83e5ecc8e1b69ac2965de162b1c359a333f8ea4a7c8ddb3dc",
+    "drawings/carriage-2-so-far-original.png": "514bf7c01302ffc83e5ecc8e1b69ac2965de162b1c359a333f8ea4a7c8ddb3dc",
+    "drawings/carriage-2-so-far.png": "76300c9eeaa9efde905f6a31332eda53410e4201894133924aeb63e019df8f9d",
     "drawings/carriage-2.png": "2e696aecc26131d097705d3b81bbf3cd1cd4743cd1d1ef0b64c75113d284f38a",
     "drawings/carriage-3-original.png": "3187eb9f372e4b7ab021058f20624d079b245802f22c6997432db5ec90d2d369",
-    "drawings/carriage-3-so-far.png": "7da3b62a424c8f644d135fc73d1d8e53a96bcc0abf427e1b48b09ed9f70be7a7",
+    "drawings/carriage-3-so-far-original.png": "7da3b62a424c8f644d135fc73d1d8e53a96bcc0abf427e1b48b09ed9f70be7a7",
+    "drawings/carriage-3-so-far.png": "e60252f16551829cf7ca1757546ff05d985348e2a8e97b096af5cda626fa079a",
     "drawings/carriage-3.png": "51b64255bd329666d74abbf6be42950715ae53095246133e0fc2f0e3ddd45d25",
     "drawings/carriage-4-original.png": "7de4456399948a1a990d03bc2c1d3ee65930bfa600d4742a896d9d3bc4effd21",
-    "drawings/carriage-4-so-far.png": "47d2fd6b5a3bee8dd7322eb7a78a4fcdf490704c4db025acd4babb9c75ae5525",
+    "drawings/carriage-4-so-far-original.png": "47d2fd6b5a3bee8dd7322eb7a78a4fcdf490704c4db025acd4babb9c75ae5525",
+    "drawings/carriage-4-so-far.png": "f9237d3764cc2560da10d2007d92e017ef1f53f59012246242a25d846461a391",
     "drawings/carriage-4.png": "fa4ee66de11825b96e19ec792a3656d5cd317d17f295126156fbeaf3819a578a",
     "drawings/combine-1-original.png": "08b35e1faae5a0f3511d2c4a3ba737c931bb9bd23131a5193f87e65e2c9d51ae",
     "drawings/combine-1.png": "9257974ddbfdaaa24bced5a77a1490ec4d113181d3b3fb12910e01fd59dbcc31",
@@ -1123,35 +1310,43 @@
     "drawings/frame-1-original.png": "0713bdac726e13ea27f1d8ccf3a6e5437a3345d44dd05e16f0173f4b4435a683",
     "drawings/frame-1.png": "6e7d7222a9edbfa1c300b4b286e4ccdfe89661dc09ccffe396c46c7f4296b768",
     "drawings/frame-2-original.png": "d2b2cb2763c7cc432b05bd4abc924ae89f90269b18d94b7f969290020e4046eb",
-    "drawings/frame-2-so-far.png": "3e29cea26835017f3f930b743ca1c8932c33d37db5003eaa53915ec5a451ec4a",
+    "drawings/frame-2-so-far-original.png": "3e29cea26835017f3f930b743ca1c8932c33d37db5003eaa53915ec5a451ec4a",
+    "drawings/frame-2-so-far.png": "75a7114e3c825e3b70eb01c37699afd55b74534727a2ec8dac570843ce07e0fe",
     "drawings/frame-2.png": "dd66173411c62298e1616b797a9a716eb14ac8ce01d6c41e3b602e2f8bdb8350",
     "drawings/frame-3-original.png": "eadefcd5f6320661cff0362c6a695608be43bf7c3a5a57d0883f4c9dceb6d86e",
-    "drawings/frame-3-so-far.png": "3bcf224ce49f376df53774d410ad4e166c3d2dfc2391ecbc866478ac0afa5cc8",
+    "drawings/frame-3-so-far-original.png": "3bcf224ce49f376df53774d410ad4e166c3d2dfc2391ecbc866478ac0afa5cc8",
+    "drawings/frame-3-so-far.png": "551039a049acf9aab38a8edb358dd3a1f14c62acff89fbf5620096caad635a1f",
     "drawings/frame-3.png": "b97059c8f1cded86d793f0b6760b11f3547211a798b043fc3967aa4e2c5a40bc",
     "drawings/jaws-1-original.png": "b709dfa087f0c0e5908c83d8380a974141b0a40f635c5d92cb9fa279570f6364",
     "drawings/jaws-1.png": "6418a56e4757490516954b231b27e6d0316196b0ecabba7c22defdb7721c6131",
     "drawings/jaws-2-original.png": "ff162c6a0d2c2e30225425ada126328dcbcd1cf033c8cefc267b723949afd72f",
-    "drawings/jaws-2-so-far.png": "142449d8cea5850a0cc5e127fc268863ed8edff9cc72093a7e588284e69965d5",
+    "drawings/jaws-2-so-far-original.png": "142449d8cea5850a0cc5e127fc268863ed8edff9cc72093a7e588284e69965d5",
+    "drawings/jaws-2-so-far.png": "a80f0c1c61a3143a9430a93c5ce7cf2ff619df3a0a16a541fa673e4ba5a4b877",
     "drawings/jaws-2.png": "c17b2a5472d9d76ce4307af35cf1fd61e2e9bc0372b7aaea88ca9b8fbc0f0c42",
     "drawings/jaws-3-original.png": "e1bd720f414d6be5551f149a7b12c4e5e16915c36cff8cae0176dea37c40c291",
-    "drawings/jaws-3-so-far.png": "46db973d73e5d76d9ab0ba727b0634d40e796ab6496ad8408dc078fa99119fc9",
+    "drawings/jaws-3-so-far-original.png": "46db973d73e5d76d9ab0ba727b0634d40e796ab6496ad8408dc078fa99119fc9",
+    "drawings/jaws-3-so-far.png": "1780e98119c101c4231fd20e0effacdd82f08645ba21fcd47c060295e5a2e233",
     "drawings/jaws-3.png": "dfd134a4ffb935e88014e1d49d474878796c2e23991dcbfbc2230bd72dc5b2fa",
     "drawings/layout.png": "7d84d87637b79fcd29078ce746dbcf6bed02cca35d4d03323ec385cfebc775c6",
     "drawings/lift-1-original.png": "403d632d8f9fbc3eb806f6fdf68b6e9df898b650db0b40ec85a7ab5fea250c60",
     "drawings/lift-1.png": "8220d9113f1b3c6b14bd71c21f5f770b4bd8a3653fc887100962e73b5b656849",
     "drawings/lift-2-original.png": "db9217c9442a961852a38d5fa4e55444d88390b9b1a949d4762df8be102d3b41",
-    "drawings/lift-2-so-far.png": "1012e11621d1899c29d7974018f07c63bcb77eb9010172d88856a52bdc980088",
+    "drawings/lift-2-so-far-original.png": "1012e11621d1899c29d7974018f07c63bcb77eb9010172d88856a52bdc980088",
+    "drawings/lift-2-so-far.png": "d5c3243d2fe0ee6f96fc6eb526ee3bffb9a6b491edfe71010904e7b524d89764",
     "drawings/lift-2.png": "049366422e6e6eee4602c4f0354016f175911e7dbf37e419ca746ace4f09a2cb",
     "drawings/lift-3-original.png": "62a901e65de9008f385e9ded1a88a3d5057943db54cdfeb0f175744e17d8d0ca",
-    "drawings/lift-3-so-far.png": "4db27f07e0fc9c96eed396a4e8248acffb590529c14b83b19e3eabf918f215fb",
+    "drawings/lift-3-so-far-original.png": "4db27f07e0fc9c96eed396a4e8248acffb590529c14b83b19e3eabf918f215fb",
+    "drawings/lift-3-so-far.png": "ad338d1b8ac9988ae63f36922241c3e0e595b25522614e06cfc5f8f2174328ff",
     "drawings/lift-3.png": "c578b3bb946ec02285df5cadca4b79572d1c0c95c62e68f9e887b5384102cfb7",
     "drawings/mast-1-original.png": "c8e286d811ff718753cf0455aea970393c91b21bb3511723ca47662047a834e1",
     "drawings/mast-1.png": "437111c8fbc8f423f46b9b52896983b2465bbb4115809d2b2a5e45f4ca6fa965",
     "drawings/mast-2-original.png": "c231c0c10d86c3d50aa3f41e2e547d4a599621d52bca017a443b7b7d1235150e",
-    "drawings/mast-2-so-far.png": "080ee4def2a08449df175bd111835ce61f406a9f99cd7863843a78984f22cbc2",
+    "drawings/mast-2-so-far-original.png": "080ee4def2a08449df175bd111835ce61f406a9f99cd7863843a78984f22cbc2",
+    "drawings/mast-2-so-far.png": "59c61f522b1e59ddcd9349f96c8a8178b33c0869cf258b532bbc42f168d90fbd",
     "drawings/mast-2.png": "037ac1356a720232439d5b5bd47bdb07817f1573ef997d15e7e2e289d0f28991",
     "drawings/mast-3-original.png": "a0785408dcb5f9f2872a8a2a9609105a83f97119de6190b397f57a63177a50e2",
-    "drawings/mast-3-so-far.png": "1881a01561472020d3aeeff9da24cf0a02f68e2a83c9efa06d30516d96b4dcd7",
+    "drawings/mast-3-so-far-original.png": "1881a01561472020d3aeeff9da24cf0a02f68e2a83c9efa06d30516d96b4dcd7",
+    "drawings/mast-3-so-far.png": "79c6afca1d957937b0fd6b770652af621459383838ff3f9b594dcc3211d8d45d",
     "drawings/mast-3.png": "1afc3f03137321802381c7067992abe61a90f35a5d7aa08372007bd834aff6c3",
     "drawings/part-2780.png": "595581dd2ed6773c8b7435638b3617aae43543680bd363749da50171c3d9d2ad",
     "drawings/part-32062.png": "f8642870b6fee3ab0d1c7410c0df6ba90483602e5ddd8f1244bdee1a1d77ea0f",
@@ -1194,21 +1389,21 @@
     "drawings/sensors-3-original.png": "49d6546e4fb83b9136318a8c59e29ee123d15f0fbb9da19f0c54e2ecf5d5e3ec",
     "drawings/sensors-3.png": "ea482dd7116170825123c24e623afd358f9ad329b60cb4249a98007a05c7be9b",
     "export-checks.json": "921ca7f81b9fea63d675feeb6dbdf2bef3f878bc2718e6ec1b0abc22cc5595f4",
-    "frame.html": "2fdca2467986db8b02138ec36fd1ce2b6896d5861f0af1ce98fa386d563f2526",
+    "frame.html": "0ecbe8771cdde6c088fdb29301307f565f562aa623e61c3920dd1aec373d7a94",
     "gripper-g1.glb": "226f50152797959a6a6e556fcf345da0f612209d165321ff5e539188bd9d941b",
     "gripper-g1.ldr": "2e61d88347a9f14b343bbec96d0541229e7f6181db98a4c26bdc1544be42facb",
     "gripper-g1.mpd": "1e0388bd28547af73275f14ae9f34429701f03def9c6cf5824103ed4c252ac42",
     "guide.css": "05c0d7995ecdbbc6fd4098849577d51c0d83ff6c538780331efe09ab44bf5f95",
     "index.html": "ca7982a0fefe2e988d07ecc6f976f5d9ee8a2ecc1f7bd0c0b2f68f7c24b9d118",
-    "jaws.html": "1433e6fc022fac20d29a68931a763a484771b008424cb9c0a4076545a52b6593",
-    "lift.html": "2a39d639672bf7705fe2fda28fb6728c99fae83d7eecc8399bc3ca557b12d0b9",
-    "mast.html": "fc80560cbd801fedb4797a3485bf7b0999fe649908fc798668fff4c1454fc6a3",
+    "jaws.html": "6a08f00140a910be7d02d778e65df1dd6e715fc3fad099a25bd4ba82a412099e",
+    "lift.html": "a9a60be6f6f2390f894a41b47361ec3fcfda991f4aabaaed5ba0e70242976ae6",
+    "mast.html": "5184f04dc29fe3b323a71774f66f4e646fc66554a63c15ce642966a0339cdbd4",
     "model.html": "ae691f66a0ce4f668119453d73c34c1fa77f67a073045f5bf7b787da66d29693",
     "parts.csv": "df12b8eb18ec50f023d7f35c573d18448aff65c6084d3d592e651dc04941de57",
     "parts.html": "8c829c35746382428a3ea5596fad9ee468123b481f03ec4698afc568b9c2f674",
     "placements.json": "95b05a419c08251b1dfbab8984ebe96610af158a7c7fed8b24679317afe5d899",
     "sensors.html": "b1fb954aeb1d2459b396f3665bc51f1f7d5c5d029f5ad037c00836ba5cf412ee",
-    "step-meshes.js": "a929fd40ddf302240f4cfdfcabe09ccc7471f669640b046104b1122c7dffb07b",
+    "step-meshes.js": "91b58bcaf7e5fba64947d6c48cd11c4c37a73a8478984e371ba997eb5492eb04",
     "step-viewer.js": "f6b4e797b070c3e7f99b7828162d20fd2d87f24914d3d5f8753f0bca9ec2c306",
     "steps.json": "3050cc13523f82b034c4989f842e7e3e6e576b03aaf4e4fbb2b686fd3ad212a5"
   },

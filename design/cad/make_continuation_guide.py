@@ -99,7 +99,7 @@ def main():
             cumulative=''
             over=f'{file}-so-far'
             if over in diagrams:
-                cumulative='<details><summary>See the module so far</summary>'+fig(over,title,'Parts shown together in their modeled colors.')+'</details>'
+                cumulative='<details><summary>See the module so far</summary>'+fig(over,title,'Blue highlights the pieces added in this step.',highlight=True)+'</details>'
             actions=''.join('<li>'+h(x)+'</li>' for x in s['actions'])
             articles.append(f'<article id="step-{i}"><div class="kicker">{h(s["status"])}</div><h2><span class="stepnum">{i:02}</span>{h(s["title"])}</h2>'+
                             ('<h3>Pick from this tray</h3>'+pick(s['ids']) if c else '<p><b>No new LEGO pieces.</b></p>')+external+image+f'<ol>{actions}</ol><p class="{("hold" if s["status"]=="Final assembly" else "check")}"><b>Check before continuing.</b> {h(s["check"])}</p>'+cumulative+'</article>')

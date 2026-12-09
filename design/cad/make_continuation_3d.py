@@ -29,7 +29,7 @@ def scenes(parts, chapters):
             prior.extend(fresh)
             if fresh and slug not in ('sensors', 'combine') and i > 1:
                 visible = list(dict.fromkeys(prior + anchors.get(slug, [])))
-                result[name + '-so-far'] = (visible, [], (22, -62), [])
+                result[name + '-so-far'] = (visible, fresh, (22, -62), [])
     return result
 
 
