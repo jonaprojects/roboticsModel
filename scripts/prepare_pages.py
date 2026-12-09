@@ -81,7 +81,7 @@ class Links(HTMLParser):
     def __init__(self):super().__init__();self.refs=[]
     def handle_starttag(self,tag,attrs):
         for name,value in attrs:
-            if name in ('href','src') and value:self.refs.append(value)
+            if name in ('href','src','data-original-src') and value:self.refs.append(value)
 bad=[]
 for name in files:
     if not name.endswith('.html'):continue

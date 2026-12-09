@@ -6,6 +6,8 @@ figure{margin:1rem 0}figure img{width:100%;height:auto;display:block;background:
 .tray li{display:flex;align-items:center;gap:5px}.tray img{width:42px;height:30px;object-fit:contain}
 .diagram-toggle,.step-viewer button{font:inherit;font-size:.875rem;color:#005c74;background:white;border:1px solid #a7bdc6;border-radius:5px;padding:6px 10px;cursor:pointer}
 .diagram-toggle{margin-bottom:6px}
+[data-view-toggle]+[data-color-toggle]{margin-inline-start:6px}
+[data-color-toggle][aria-pressed="true"]{background:#005c74;border-color:#005c74;color:white}
 .step-viewer{margin-bottom:5px}
 .step-viewer-stage{position:relative}
 .step-viewer canvas{display:block;width:100%;height:clamp(250px,47vw,455px);border:1px solid #d6e0e1;border-radius:6px;background:#f7fafc;touch-action:none;cursor:grab}

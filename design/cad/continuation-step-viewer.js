@@ -1,9 +1,34 @@
 (() => {
   'use strict';
   const D = window.continuationSteps;
-  if (!D) return;
   const diagrams = [...document.querySelectorAll('figure[data-diagram]')];
   if (!diagrams.length) return;
+  const originalColors = new Set();
+  let openFigure;
+  let redraw = () => {};
+  for (const figure of diagrams) {
+    const image = figure.querySelector('img[data-original-src]');
+    if (!image) continue;
+    const caption = figure.querySelector('figcaption');
+    const highlightedSrc = image.getAttribute('src');
+    const highlightedCaption = caption.textContent;
+    const colorToggle = document.createElement('button');
+    colorToggle.type = 'button';
+    colorToggle.className = 'diagram-toggle';
+    colorToggle.dataset.colorToggle = '';
+    colorToggle.textContent = 'Original colors';
+    colorToggle.setAttribute('aria-pressed', 'false');
+    colorToggle.onclick = () => {
+      const useOriginal = !originalColors.delete(figure);
+      if (useOriginal) originalColors.add(figure);
+      colorToggle.setAttribute('aria-pressed', String(useOriginal));
+      image.src = useOriginal ? image.dataset.originalSrc : highlightedSrc;
+      caption.textContent = useOriginal ? 'Parts shown in their modeled colors.' : highlightedCaption;
+      if (figure === openFigure) redraw();
+    };
+    image.before(colorToggle);
+  }
+  if (!D) return;
 
   // One WebGL context per chapter, even when every cumulative diagram is open.
   const panel = document.createElement('div');
@@ -23,7 +48,6 @@
   const canvas = panel.querySelector('canvas');
   const svg = panel.querySelector('svg');
   const callouts = panel.querySelector('input');
-  let openFigure;
   let show;
   const buttons = new Map();
   const setOpen = (figure, open) => {
@@ -58,6 +82,7 @@
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'diagram-toggle';
+    button.dataset.viewToggle = '';
     button.onclick = () => activate(figure, true);
     figure.prepend(button);
     buttons.set(figure, button);
@@ -97,6 +122,7 @@
         draw();
       });
     }
+    redraw = scheduleDraw;
     function draw() {
       const w = canvas.clientWidth, h = canvas.clientHeight;
       if (!w || !h || !visible) return;
@@ -122,12 +148,15 @@
         ...axes.map((axis, i) => -dot(axis, centre) * scales[i]), 1,
       ]);
       gl.uniformMatrix4fv(uniforms.vp, false, vp);
+      const useOriginal = originalColors.has(openFigure);
       for (const id of visible) {
         const part = D.parts[id];
         const mesh = buffers[part.file];
         gl.uniformMatrix4fv(uniforms.model, false, matrices[id]);
         gl.uniform3fv(uniforms.partColor, D.palette[part.color]);
-        gl.uniform4fv(uniforms.tint, fresh.has(id) ? [.20, .66, .95, .55] : [.92, .94, .96, fresh.size ? .72 : 0]);
+        const tint = useOriginal || !fresh.size ? [0, 0, 0, 0]
+          : fresh.has(id) ? [.20, .66, .95, .55] : [.92, .94, .96, .72];
+        gl.uniform4fv(uniforms.tint, tint);
         for (const attr of ['position', 'normal', 'color']) {
           gl.bindBuffer(gl.ARRAY_BUFFER, mesh[attr]);
           gl.enableVertexAttribArray(attrs[attr]);
@@ -154,6 +183,7 @@
       }
       Object.assign(canvas.dataset, {
         diagram: openFigure.dataset.diagram, parts: visible.length, glError: gl.getError(), yaw, pitch, zoom,
+        colors: useOriginal || !fresh.size ? 'original' : 'highlighted',
       });
     }
     function reset() {

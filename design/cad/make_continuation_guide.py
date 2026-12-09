@@ -27,8 +27,9 @@ VIEWER_SCRIPTS='<script defer src="step-meshes.js"></script><script defer src="s
 def page(title,body):
     return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+h(title)+' · EV3 G1</title><link rel="stylesheet" href="guide.css">'+VIEWER_SCRIPTS+'</head><body><main>'+body+'</main></body></html>'
 def link(url,title):return f'<a href="{url}">{h(title)}</a>'
-def fig(file,alt,caption):
-    return f'<figure data-diagram="{file}"><img src="drawings/{file}.png" alt="{h(alt)}"><figcaption>{h(caption)}</figcaption></figure>'
+def fig(file,alt,caption,highlight=False):
+    colors=f' data-original-src="drawings/{file}-original.png"' if highlight else ''
+    return f'<figure data-diagram="{file}"><img src="drawings/{file}.png" alt="{h(alt)}"{colors}><figcaption>{h(caption)}</figcaption></figure>'
 def main():
     make_camera()
     p,base,stock=model(); chapters=sequence(p)
@@ -51,6 +52,11 @@ def main():
     left={k:available[k]-now[k] for k in stock}
     files=['index.html','guide.css','placements.json','steps.json','parts.csv','checks.json','credits.txt',*ASSETS]
     files.extend(f'drawings/{name}.png' for name in diagrams)
+    for file,(ids,fresh,view,marks) in diagrams.items():
+        if fresh:
+            name=f'{file}-original.png'
+            draw([p[n] for n in ids],set(),drawings/name,view,marks)
+            files.append(f'drawings/{name}')
     files.extend(publish(p))
     for k in sorted(sum(trays.values(),Counter())):
         n=next(n for n,q in p.items() if q['file']==k+'.dat')
@@ -74,7 +80,7 @@ def main():
             toc.append('<li>'+link(f'#step-{i}',s['title'])+'</li>')
             file=f'{slug}-{i}'
             if file in diagrams:
-                image=fig(file,s['title'],('Blue highlights this step’s pieces. Pale parts show where they fit.' if s['ids'] else 'Use the numbered holes as reference.'))
+                image=fig(file,s['title'],('Blue highlights this step’s pieces. Pale parts show where they fit.' if s['ids'] else 'Use the numbered holes as reference.'),highlight=bool(s['ids']))
             elif slug=='combine': image=fig('layout','Assembled G1 robot','The crank, guide rods, moving jaw motor and camera mount are in their installed positions.')
             else:image=''
             cumulative=''

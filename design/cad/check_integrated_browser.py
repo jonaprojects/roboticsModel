@@ -3,11 +3,12 @@ from make_continuation_guide import DESIGN, OUT, package
 from pathlib import Path
 from zipfile import ZipFile
 from tempfile import TemporaryDirectory, gettempdir
+from PIL import Image, ImageChops
 import hashlib,json,os,subprocess,time,urllib.request,base64
 import websocket
 archive=DESIGN/'EV3-G1-Continuation-Guide.zip'
 chrome=os.environ.get('CHROME',r'C:\Program Files\Google\Chrome\Application\chrome.exe')
-evidence={'viewports': [390,1280], 'height':850, 'pages':[], 'WebGL':[], 'build_diagrams':[]}
+evidence={'viewports': [390,1280], 'height':850, 'pages':[], 'WebGL':[], 'build_diagrams':[], 'original_colors':[]}
 with TemporaryDirectory(prefix='g1-pages-') as tmp:
  root=Path(tmp)
  extracted=root/'guide'
@@ -77,19 +78,46 @@ with TemporaryDirectory(prefix='g1-pages-') as tmp:
     if diagrams:
      wait_for("document.querySelector('.step-viewer canvas')?.dataset.diagram")
      assert ev("document.querySelector('figure[data-diagram]').classList.contains('diagram-open')")
+     assert ev("!document.querySelector('header [data-color-toggle]')")
      for position, name in enumerate(diagrams):
       figure=f"document.querySelectorAll('figure[data-diagram]')[{position}]"
+      toggle=figure+".querySelector('[data-color-toggle]')"
+      image=figure+".querySelector('img')"
       if position:
-       ev(figure+".querySelector('button').click()")
+       ev(figure+".querySelector('[data-view-toggle]').click()")
       wait_for(figure+""".querySelector('canvas')?.dataset.diagram === """+json.dumps(name))
       state=ev("({..."+figure+".querySelector('canvas').dataset})")
       assert int(state['parts'])==ev(f"continuationSteps.diagrams[{json.dumps(name)}][0].length"), state
       assert state['glError']=='0' and ev("document.querySelectorAll('.step-viewer canvas').length")==1, state
+      original=ev(f"{image}.dataset.originalSrc")
+      assert ev(f"Boolean({toggle})")==bool(original), name
+      if original:
+       assert state['colors']=='highlighted' and ev(f"{toggle}.getAttribute('aria-pressed')")=='false'
+       highlighted=ev(f"{image}.getAttribute('src')")
+       with Image.open(extracted/highlighted) as a, Image.open(extracted/original) as b:
+        assert a.size==b.size and ImageChops.difference(a.convert('RGB'),b.convert('RGB')).getbbox(),original
+       shot=figure+".querySelector('canvas').toDataURL()"
+       before_pixels=ev(shot)
+       ev(f"{toggle}.click()")
+       wait_for(f"{figure}.querySelector('canvas').dataset.colors==='original' && {image}.complete && {image}.naturalWidth && {image}.getAttribute('src')==={image}.dataset.originalSrc")
+       assert before_pixels!=ev(shot), (page,width,name)
+       assert ev("document.querySelectorAll('[data-color-toggle][aria-pressed=true]').length")==1
+       ev(f"{toggle}.click()")
+       wait_for(f"{figure}.querySelector('canvas').dataset.colors==='highlighted'")
+       assert ev(shot)==before_pixels and ev(f"{image}.getAttribute('src')")==highlighted
+       evidence['original_colors'].append(dict(page=page.name,width=width,diagram=name,canvas_pixels_changed=True))
+      else:
+       assert state['colors']=='original', state
       assert ev("document.documentElement.scrollWidth<=innerWidth"), (page,width,name)
       labels=ev(figure+""".querySelectorAll('svg text').length""")
       assert labels==ev(f"continuationSteps.diagrams[{json.dumps(name)}][3].length"), (page,width,name,labels)
       evidence['build_diagrams'].append(dict(width=width,page=page.name,diagram=name,parts=int(state['parts']),callouts=labels))
      if page.name=='mast.html':
+      toggle="document.querySelector('[data-diagram=mast-1] [data-color-toggle]')"
+      ev("""if (!document.querySelector('[data-diagram=mast-1].diagram-open')) {
+       document.querySelector('[data-diagram=mast-1] > .diagram-toggle').click();
+      }""")
+      wait_for("document.querySelector('.step-viewer canvas')?.dataset.diagram==='mast-1'")
       ev("document.querySelector('.step-viewer canvas').focus()")
       before=ev("({...document.querySelector('.step-viewer canvas').dataset})")
       for key in ['ArrowLeft','+']:
@@ -98,12 +126,32 @@ with TemporaryDirectory(prefix='g1-pages-') as tmp:
       wait_for("Number(document.querySelector('.step-viewer canvas').dataset.zoom)>1")
       after=ev("({...document.querySelector('.step-viewer canvas').dataset})")
       assert float(after['yaw'])>float(before['yaw']), (before,after)
+      labels_before=ev("document.querySelector('.step-viewer svg').innerHTML")
+      ev(f"{toggle}.focus()")
+      for event in ['keyDown','keyUp']:
+       call('Input.dispatchKeyEvent',dict(type=event,key=' ',code='Space',windowsVirtualKeyCode=32))
+      wait_for("document.querySelector('.step-viewer canvas').dataset.colors==='original'")
+      after_toggle=ev("({...document.querySelector('.step-viewer canvas').dataset})")
+      assert all(after_toggle[k]==after[k] for k in ('yaw','pitch','zoom','diagram','parts'))
+      assert labels_before==ev("document.querySelector('.step-viewer svg').innerHTML")
+      call('Emulation.setEmulatedMedia', {'media':'print'})
+      assert ev("""(() => {
+        const figure=document.querySelector('.diagram-open');
+        return getComputedStyle(figure.querySelector('img')).display!=='none' &&
+               getComputedStyle(figure.querySelector('.step-viewer')).display==='none';
+      })()""")
+      call('Emulation.setEmulatedMedia', {'media':'screen'})
       ev("document.querySelector('[data-reset]').click()")
       wait_for("document.querySelector('.step-viewer canvas').dataset.zoom==='1'")
-      ev("document.querySelector('.diagram-open>button').click()")
+      ev("document.querySelector('.diagram-open>[data-view-toggle]').click()")
       assert ev("!document.querySelector('.step-viewer') && !document.querySelector('.diagram-open')")
-      ev("document.querySelector('[data-diagram=mast-1]>button').click()")
+      assert ev("document.querySelector('[data-diagram=mast-1] img').getAttribute('src')")== 'drawings/mast-1-original.png'
+      ev("document.querySelector('[data-diagram=mast-2]>[data-view-toggle]').click()")
+      wait_for("document.querySelector('.step-viewer canvas')?.dataset.diagram==='mast-2'")
+      assert ev("document.querySelector('.step-viewer canvas').dataset.colors")== 'highlighted'
+      ev("document.querySelector('[data-diagram=mast-1]>[data-view-toggle]').click()")
       wait_for("document.querySelector('.step-viewer canvas')?.dataset.diagram==='mast-1'")
+      assert ev("document.querySelector('.step-viewer canvas').dataset.colors")== 'original'
       ev("document.querySelector('.step-viewer input').click()")
       wait_for("!document.querySelector('.step-viewer svg text')")
       ev("document.querySelector('.step-viewer input').click()")
@@ -113,13 +161,32 @@ with TemporaryDirectory(prefix='g1-pages-') as tmp:
       (Path(gettempdir())/f'g1-build-step-{width}.png').write_bytes(base64.b64decode(snap['data']))
     evidence['pages'].append(dict(width=width,page=page.name))
     print(width,page.name,'OK')
+  # Exercise the actual fallback with WebGL disabled before the document loads.
+  call('Page.addScriptToEvaluateOnNewDocument', {'source': """
+   const getContext = HTMLCanvasElement.prototype.getContext;
+   HTMLCanvasElement.prototype.getContext = function(type, ...options) {
+    return type.startsWith('webgl') ? null : getContext.call(this, type, ...options);
+   };
+  """})
+  call('Page.navigate', {'url': (extracted/'mast.html').as_uri()})
+  wait_for("location.pathname.endsWith('/mast.html') && document.readyState==='complete'")
+  assert ev("!document.querySelector('.step-viewer') && !document.querySelector('[data-color-toggle]').hidden")
+  ev("document.querySelector('[data-color-toggle]').click()")
+  call('Emulation.setEmulatedMedia', {'media':'print'})
+  wait_for("""(() => {
+   const img=document.querySelector('[data-diagram=mast-1] img');
+   return img.complete && img.naturalWidth && img.src.endsWith('-original.png') &&
+          getComputedStyle(img).display!=='none' &&
+          getComputedStyle(document.querySelector('[data-color-toggle]')).display==='none';
+  })()""")
+  evidence['original_colors_fallback']='Verified with WebGL disabled and print media enabled'
  finally:
   try:call('Browser.close')
   except Exception:pass
   try:proc.wait(timeout=10)
   except subprocess.TimeoutExpired:proc.terminate();proc.wait()
 
-evidence['passed']=['Offline ZIP content','All images loaded','Local anchor targets','No horizontal overflow','Lift and jaw positions','Module isolation and reset','Keyboard orbit and zoom','All build diagrams and callouts','Build diagram reset and drawing fallback','WebGL error checks']
+evidence['passed']=['Offline ZIP content','All images loaded','Local anchor targets','No horizontal overflow','Lift and jaw positions','Module isolation and reset','Keyboard orbit and zoom','All build diagrams and callouts','Build diagram reset and drawing fallback','Original CAD colors in drawings, WebGL and print','WebGL error checks']
 (OUT/'browser-checks.json').write_bytes(json.dumps(evidence,indent=2).encode('utf-8'))
 package(names+['browser-checks.json'])
 print('Browser evidence saved and ZIP verified.')
